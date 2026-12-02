@@ -2,11 +2,11 @@
 
 import numpy as np
 from pymachdm import run_machdm
-from pymachdm.problems.problem_factory import WAVY_3Obj
+from pymachdm.problems.problem_factory import Car_Side
 # from pymachdm.problems.symbolic_problem_factory import get_symbolic_problem
 
 # Start Point
-Start_X = np.array([1.0, 1.0, 0.5, 0.5, 0.5])
+Start_X = np.array([0.7097, 1.0684, 1.228 , 0.9453, 1.2939, 0.4431, 0.5364])
 
 # Select interactive MCDM method
 # Interactive MCDM methods
@@ -24,7 +24,7 @@ for method in methods:
     print(f"{'='*55}")
 
     results = run_machdm(
-        problem_name="wavy_3obj",
+        problem_name="carside_1",
         method=method,
         x_start=Start_X,
         n_iter=15,
