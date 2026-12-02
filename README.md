@@ -33,7 +33,7 @@ The library currently provides the following procedures:
 
 ### Prerequisites
 
-- Python 3.9 or later
+- Python 3.8.1 or later
 - Git
 
 ### Install from GitHub
