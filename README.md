@@ -67,6 +67,7 @@ The following example demonstrates how to run Machine-DM using the GUESS procedu
 ```python
 import numpy as np
 from pymachdm import run_machdm
+from pymachdm.problems.problem_factory import Welded_Beam
 
 # Define the initial design
 x_start = np.array([0.4, 0.4, 2.5, 9.0])

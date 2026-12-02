@@ -3,13 +3,11 @@
 import numpy as np
 from pymachdm import run_machdm
 from pymachdm.problems.problem_factory import Car_Side
-# from pymachdm.problems.symbolic_problem_factory import get_symbolic_problem
 
 # Start Point
 Start_X = np.array([0.7097, 1.0684, 1.228 , 0.9453, 1.2939, 0.4431, 0.5364])
 
 # Select interactive MCDM method
-# Interactive MCDM methods
 # methods = ["guess", "stom", "stem", "nimbus", "mod_guess"]
 methods = ["mod_guess"]
 
