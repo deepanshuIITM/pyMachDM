@@ -2,6 +2,7 @@
 
 # Import main modules/submodules for easy access
 from .problems import problem_factory, symbolic_problem_factory
+from .run_machdm import run_machdm
 from .pareto import pareto_analyser
 from .ann import multioutput_class, multioutput_reg
 from .machdm_imcdm import machdm_all, machine_dm
@@ -30,6 +31,7 @@ from .utils import (
 __all__ = [
     "problem_factory",
     "symbolic_problem_factory",
+    "run_machdm",
     "pareto_analyser",
     "multioutput_class",
     "multioutput_reg",

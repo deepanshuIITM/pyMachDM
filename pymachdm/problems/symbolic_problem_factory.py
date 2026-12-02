@@ -1,4 +1,5 @@
 import sympy as sp
+import math as ma
 
 # ============================================================
 # ========== Symbolic Problem Definitions ====================
@@ -589,7 +590,10 @@ def get_symbolic_problem(name: str):
     elif name == "sym_osy_2obj":
         return Symbolic_OSY_2Obj()
     
-    elif name == "sym_wavy_2obj":
+    elif name == "sym_wavy_2obj_1":
+        return Symbolic_WAVY_2Obj()
+    
+    elif name == "sym_wavy_2obj_2":
         return Symbolic_WAVY_2Obj()
     
     elif name == "sym_wavy_3obj":
@@ -616,45 +620,71 @@ def get_symbolic_problem(name: str):
     elif name == "sym_dtlz1_3d":
         return Symbolic_DTLZ1_3Obj()
     
-    elif name == "sym_mw8":
+    elif name == "sym_mw8_1":
+        return Symbolic_MW8_Problem()
+    
+    elif name == "sym_mw8_2":
         return Symbolic_MW8_Problem()
 
     elif name == "sym_crash":
         return Symbolic_Crash_Worth()
     
-    elif name == "sym_carside":
+    elif name == "sym_carside_1":
+        return Symbolic_Car_Side()
+    
+    elif name == "sym_carside_2":
         return Symbolic_Car_Side()
     
     elif name == "sym_c2dtlz2":
         return Symbolic_C2DTLZ2()
     
-    elif name == "sym_dtlz7":
+    elif name == "sym_dtlz7_1":
         return Symbolic_DTLZ7()
     
-    elif name == "sym_dpf4":
+    elif name == "sym_dtlz7_2":
+        return Symbolic_DTLZ7()
+    
+    elif name == "sym_dpf4_ex1":
+        return Symbolic_DPF4()
+
+    elif name == "sym_dpf4_ex2":
         return Symbolic_DPF4()
     
-    elif name == "sym_c2dtlz2_5obj":
+    elif name == "sym_c2dtlz2_5obj_ex1":
+        return Symbolic_C2DTLZ2_5Obj()
+    
+    elif name == "sym_c2dtlz2_5obj_ex2":
         return Symbolic_C2DTLZ2_5Obj()
     
     elif name == "sym_knee_5obj":
         return Symbolic_Knee_5Obj()
     
-    elif name == "sym_nimbus_bench":
+    elif name == "sym_nimbus_bench1":
         return Symbolic_NIMBUS_Bench()
 
-    elif name == "sym_river":
+    elif name == "sym_nimbus_bench2":
+        return Symbolic_NIMBUS_Bench()
+
+    elif name == "sym_river_ex1":
         return Symbolic_River()
     
-    elif name == "sym_water":
+    elif name == "sym_river_ex2":
+        return Symbolic_River()
+
+    elif name == "sym_water_ex1":
         return Symbolic_WATER()
     
-    elif name == "sym_clutch":
+    elif name == "sym_water_ex2":
+        return Symbolic_WATER()
+    
+    elif name == "sym_clutch_ex1":
+        return Symbolic_Clutch()
+
+    elif name == "sym_clutch_ex2":
         return Symbolic_Clutch()
     
     elif name == "sym_dtlz2_8obj":
         return Symbolic_DTLZ2_8obj()
-    
     
     elif name == "sym_dtlz2_15obj":
         return Symbolic_DTLZ2_15Obj()

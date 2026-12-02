@@ -1,5 +1,6 @@
 # problem_factory.py
 import numpy as np
+import math as ma
 from pymoo.core.problem import ElementwiseProblem
 
 
@@ -782,7 +783,10 @@ def get_Myproblem(name: str):
     elif name == "zdt3_example":
         return ZDT3_Problem()
     
-    elif name == "wavy_2obj":
+    elif name == "wavy_2obj_1":
+        return WAVY_2Obj()
+
+    elif name == "wavy_2obj_2":
         return WAVY_2Obj()
     
     elif name == "wavy_3obj":
@@ -806,37 +810,64 @@ def get_Myproblem(name: str):
     elif name == "crash":
         return Crash_Worth()
    
-    elif name == "carside":
+    elif name == "carside_1":
+        return Car_Side()
+
+    elif name == "carside_2":
         return Car_Side()
     
     elif name == "c2dtlz2":
         return C2DTLZ2()
     
-    elif name == "mw8_problem":
+    elif name == "mw8_1":
+        return MW8_Problem()
+
+    elif name == "mw8_2":
         return MW8_Problem()
     
-    elif name == "dtlz7":
+    elif name == "dtlz7_1":
         return DTLZ7()
     
-    elif name == "dpf4_ex":
+    elif name == "dtlz7_2":
+        return DTLZ7()
+    
+    elif name == "dpf4_ex1":
         return DPF4_Example()
     
-    elif name == "river":
+    elif name == "dpf4_ex2":
+        return DPF4_Example()
+    
+    elif name == "river_ex1":
         return River()
     
-    elif name == "c2dtlz2_5obj":
+    elif name == "river_ex2":
+        return River()
+    
+    elif name == "c2dtlz2_5obj_ex1":
         return C2DTLZ2_5Obj()
     
+    elif name == "c2dtlz2_5obj_ex2":
+        return C2DTLZ2_5Obj()
+
     elif name == "knee_5obj":
         return Knee_5obj()
     
-    elif name == "water":
+    elif name == "water_ex1":
+        return WATER()
+
+    elif name == "water_ex2":
         return WATER()
     
-    elif name == "clutch":
+    elif name == "clutch_ex1":
+        return Clutch_Brake()
+
+    elif name == "clutch_ex2":
         return Clutch_Brake()
     
-    elif name == "nimbus_bench":
+    elif name == "nimbus_bench1":
+        return NIMBUS_Bench()
+
+    elif name == "nimbus_bench2":
         return NIMBUS_Bench()
    
     elif name == "dtlz2_15obj":
