@@ -40,7 +40,7 @@ Furthermore, our framework offers a variety of different features which cover va
     ![Logo](assets/images/logo1.png){ width="50"} Release of **pyMachDM** 
 
     <span style="margin-left: 15px;">
-    <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-1.0.0-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+    <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.0-blue.svg" style="vertical-align: middle;" alt="Version"></a>
     <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
   </span>
 </div>
