@@ -5,5 +5,9 @@ jupyter-app/build/
 
 # Ignore Python environment and caches
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+build/
+dist/
+*.egg-info/
