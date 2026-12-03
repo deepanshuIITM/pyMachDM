@@ -3,7 +3,7 @@
 
 
 <div class="sidebar-badges">
-  <a href="https://github.com/deepanshuIITM/pyMachDM"><img src="https://img.shields.io/badge/version-1.0.0-blue.svg" alt="Version"></a>
+  <a href="https://github.com/deepanshuIITM/pyMachDM"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" alt="Version"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
 </div>
 
