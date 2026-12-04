@@ -3,7 +3,7 @@
 **A Python Library for Benchmarking interactive MCDM using Machine-based DM**
 
 <p align="center">
-  <img src="pyMachDM_logo.jpg" alt="pyMachDM logo" width="80">
+  <img src="pyMachDM_logo.jpg" alt="pyMachDM logo" width="200">
 </p>
 
 
