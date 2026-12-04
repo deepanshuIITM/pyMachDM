@@ -1,3 +1,5 @@
+import numpy as np
+
 def predict_best_class_params(X_input, ANN_1, ANN_2):
     """
     For a given input X_input, predict:

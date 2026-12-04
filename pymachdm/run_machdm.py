@@ -26,7 +26,7 @@ __main__.R2_Score = R2_Score
 # Problem-to-model mapping
 MODEL_FILES = {
     "welded_beam": "1.Weld_Beam_MachineDM.joblib",
-    "osy_2Obj": "2.OSY_2Obj_MachineDM.joblib",
+    "osy_2obj": "2.OSY_2Obj_MachineDM.joblib",
     "zdt2_pow": "3.ZDT2_MachineDM.joblib",
     "zdt3_example": "4.ZDT3_2Obj_MachineDM.joblib",
     "wavy_2obj_1": "5.Wavy_2Obj_MachineDM.joblib",
@@ -225,7 +225,7 @@ def run_machdm(
         "Ranks": Ranks,
         "Classes": Classes,
         "Pref_Vals": Pref_Vals,
-        "MachineDM": machine_dm
+        "MachineDM": machdm
     })
 
     return output

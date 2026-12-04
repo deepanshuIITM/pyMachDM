@@ -6,16 +6,28 @@ import matplotlib.pyplot as plt
 # 1. 2D Scatter Plot for MCDM Iterations
 # ============================================================
 
-def plot_2D(pf,idx, NIM_Start_F1,NIM_iter_F,NIM_inter_F,NIM_F,ref_point,Delta,location):
+def plot_2D(res, Start_F,iter_F,inter_F,F_all,location, figsize=(9, 9)):
+    # --- Helper: ensure 2D arrays ---
+    def to_2d(arr):
+        arr = np.array(arr)
+        if arr.ndim == 1:
+            arr = arr.reshape(1, -1)
+        return arr
+    
+    pf = to_2d(res.F)
+    idx = res.idx
+    ref_point = res.ref_point
+    Delta = res.Delta
     ideal_point = np.min(pf,axis=0); nadir_point = np.max(pf,axis=0);
     eps = ref_point; delta = Delta*(nadir_point-ideal_point); d = pf[idx,:]; Fin_F = d;
-    fig, ax = plt.subplots(figsize=(5, 5))
-    plt.scatter(pf[:, 0], pf[:, 1], s=10, label='Pareto Front', edgecolor='k', facecolor='w', alpha=1)
-    plt.scatter(NIM_Start_F1[:,0], NIM_Start_F1[:,1], s=75, label='Start Point', edgecolor='k', facecolor='k', alpha=1)
     
-    plt.scatter(NIM_iter_F[:,0], NIM_iter_F[:,1], s=75, edgecolor='k', facecolor='g', alpha=1)
-    if(np.size(NIM_inter_F,0)>0):
-        plt.scatter(NIM_inter_F[:,0], NIM_inter_F[:,1], s=75, edgecolor='k', facecolor='m', alpha=1)
+    fig, ax = plt.subplots(figsize=figsize)
+    plt.scatter(pf[:, 0], pf[:, 1], s=10, label='Pareto Front', edgecolor='k', facecolor='w', alpha=1)
+    plt.scatter(Start_F[:,0], Start_F[:,1], s=75, label='Start Point', edgecolor='k', facecolor='k', alpha=1)
+    
+    plt.scatter(iter_F[:,0], iter_F[:,1], s=75, edgecolor='k', facecolor='g', alpha=1)
+    if(np.size(inter_F,0)>0):
+        plt.scatter(inter_F[:,0], inter_F[:,1], s=75, edgecolor='k', facecolor='m', alpha=1)
     plt.scatter(pf[idx, 0], pf[idx, 1], s=75, label='Target Solution', edgecolor='k', facecolor='r', alpha=1)
 
     plt.axvline(x=eps[0], color='r', linewidth=1.5, linestyle=':')
@@ -37,14 +49,14 @@ def plot_2D(pf,idx, NIM_Start_F1,NIM_iter_F,NIM_inter_F,NIM_F,ref_point,Delta,lo
 
     plt.plot([ideal_point[0], ref_point[0]], [ideal_point[1], ref_point[1]], 'bo', linestyle="--", linewidth=0.75)
     plt.plot([ideal_point[0]], [ideal_point[1]], 'mo', linestyle="--")
-    plt.text(0.95*ref_point[0], 1.05*ref_point[1], "$R$", fontsize=14)
+    plt.text(ref_point[0],ref_point[1], "$R$", fontsize=14)
     plt.text(ideal_point[0],  ideal_point[1], "$O$", fontsize=14)
     
     c = 0.035*(nadir_point-ideal_point)
     labels = ['A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T']
-    for (x, y), label in zip(NIM_F, labels):
+    for (x, y), label in zip(F_all, labels):
         plt.text(x+c[0], y+c[1], label, fontsize=14, ha='center', va='center', color='blue')
-    if(len(NIM_inter_F)>0):
+    if(len(inter_F)>0):
         plt.legend(["Pareto Front", "Start Point", "Alter. Solns.", "Inter. Solns.", "Preferred Soln."], 
                loc ="upper center",fontsize=10)
     else:
@@ -54,4 +66,7 @@ def plot_2D(pf,idx, NIM_Start_F1,NIM_iter_F,NIM_inter_F,NIM_F,ref_point,Delta,lo
     plt.xlabel('$f_1$',fontsize=14)
     plt.ylabel('$f_2$',fontsize=14)
     plt.grid(color='k', linestyle='--', linewidth=1, alpha=0.15)
+
+    plt.tight_layout()
+    plt.show()
     return fig, ax

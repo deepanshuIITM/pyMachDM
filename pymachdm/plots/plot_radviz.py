@@ -34,14 +34,12 @@ def get_labels(n):
 # 2. Main RadViz function
 # ============================================================
 
-def make_radviz_iter(
-    pf,
-    idx,
-    STEM_Start_F,
-    STEM_iter_F,
-    NIM_F=None,
+def plot_radviz_highD(
+    res,
+    Start_F,
+    iter_F,
+    inter_F=None,
     figsize=(9, 9),
-    STEM_inter_F=None,
     c=None
 ):
     """
@@ -49,25 +47,25 @@ def make_radviz_iter(
 
     Parameters
     ----------
-    pf : ndarray
-        Pareto front (n_solutions, n_objectives).
+    res : object
+        Result object containing the Pareto front and preferred solution index.
 
-    idx : int
-        Index of final preferred solution in pf.
-
-    STEM_Start_F : ndarray
+    Start_F : ndarray
         Starting solution (n_objectives,).
 
-    STEM_iter_F : ndarray
+    iter_F : ndarray
         Alternate solutions (n_iterations, n_objectives).
 
-    NIM_F : ndarray, optional
-        Retained for compatibility.
+    Start_F : ndarray
+        Starting solution (n_objectives,).
+
+    iter_F : ndarray
+        Alternate solutions (n_iterations, n_objectives).
 
     figsize : tuple
         Figure size.
 
-    STEM_inter_F : ndarray, optional
+    inter_F : ndarray, optional
         Intermediate solutions.
 
     c : float or ndarray, optional
@@ -94,19 +92,27 @@ def make_radviz_iter(
     # 3. Convert inputs
     # ========================================================
 
-    pf = np.asarray(pf, dtype=float)
+    # --- Helper: ensure 2D arrays ---
+    def to_2d(arr):
+            arr = np.array(arr)
+            if arr.ndim == 1:
+                arr = arr.reshape(1, -1)
+            return arr
+    
+    pf = to_2d(res.F)
+    idx = res.idx
 
-    STEM_Start_F = np.asarray(
-        STEM_Start_F, dtype=float
+    Start_F = np.asarray(
+        Start_F, dtype=float
     ).reshape(1, -1)
 
-    STEM_iter_F = np.asarray(
-        STEM_iter_F, dtype=float
+    iter_F = np.asarray(
+        iter_F, dtype=float
     ).reshape(-1, pf.shape[1])
 
-    if STEM_inter_F is not None:
-        STEM_inter_F = np.asarray(
-            STEM_inter_F, dtype=float
+    if inter_F is not None:
+        inter_F = np.asarray(
+            inter_F, dtype=float
         ).reshape(-1, pf.shape[1])
 
     n_obj = pf.shape[1]
@@ -114,13 +120,13 @@ def make_radviz_iter(
     if not 0 <= idx < len(pf):
         raise IndexError("idx must be a valid index of pf.")
 
-    if STEM_Start_F.shape[1] != n_obj:
+    if Start_F.shape[1] != n_obj:
         raise ValueError("Starting solution has incorrect objective dimension.")
 
-    if STEM_iter_F.shape[1] != n_obj:
+    if iter_F.shape[1] != n_obj:
         raise ValueError("Alternate solutions have incorrect objective dimension.")
 
-    if STEM_inter_F is not None and STEM_inter_F.shape[1] != n_obj:
+    if inter_F is not None and inter_F.shape[1] != n_obj:
         raise ValueError("Intermediate solutions have incorrect objective dimension.")
 
     # ========================================================
@@ -129,12 +135,12 @@ def make_radviz_iter(
 
     datasets = [
         pf,
-        STEM_Start_F,
-        STEM_iter_F
+        Start_F,
+        iter_F
     ]
 
-    if STEM_inter_F is not None:
-        datasets.append(STEM_inter_F)
+    if inter_F is not None:
+        datasets.append(inter_F)
 
     data = np.vstack(datasets)
 
@@ -152,11 +158,11 @@ def make_radviz_iter(
         ) / safe_range
 
     pf_norm = normalize(pf)
-    start_norm = normalize(STEM_Start_F)
-    iter_norm = normalize(STEM_iter_F)
+    start_norm = normalize(Start_F)
+    iter_norm = normalize(iter_F)
 
-    if STEM_inter_F is not None:
-        inter_norm = normalize(STEM_inter_F)
+    if inter_F is not None:
+        inter_norm = normalize(inter_F)
 
     target_norm = pf_norm[idx]
 
@@ -196,7 +202,7 @@ def make_radviz_iter(
         target_norm.reshape(1, -1)
     )
 
-    if STEM_inter_F is not None:
+    if inter_F is not None:
         inter_2d = radviz_transform(inter_norm)
 
     # ========================================================
@@ -219,7 +225,7 @@ def make_radviz_iter(
         *list(iter_norm)
     ]
 
-    if STEM_inter_F is not None:
+    if inter_F is not None:
 
         all_points_2d.extend(list(inter_2d))
 
@@ -376,7 +382,7 @@ def make_radviz_iter(
     # 14. Intermediate solutions
     # ========================================================
 
-    if STEM_inter_F is not None:
+    if inter_F is not None:
 
         ax.scatter(
             inter_2d[:, 0],

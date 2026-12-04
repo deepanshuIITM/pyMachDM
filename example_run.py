@@ -2,14 +2,26 @@
 
 import numpy as np
 from pymachdm import run_machdm
-from pymachdm.problems.problem_factory import Car_Side
+from pymachdm.problems.problem_factory import (WATER, Welded_Beam, OSY_2Obj, FLOWER_3Obj, 
+                                               DTLZ7, FLOW_3Obj, C2DTLZ2_5Obj)
+from pymachdm.plots import plot_scatter_3D
+from pymachdm.plots import plot_2D
+from pymachdm.plots.plot_pcp import plot_pcp_highD
+from pymachdm.plots.plot_radviz import plot_radviz_highD, get_labels
+from pymachdm.plots.plot_tsne import plot_tsne_highD
+
+## Running Machine-DM
 
 # Start Point
-Start_X = np.array([0.7097, 1.0684, 1.228 , 0.9453, 1.2939, 0.4431, 0.5364])
+Start_X = np.array([0.0,0.0])
 
 # Select interactive MCDM method
 # methods = ["guess", "stom", "stem", "nimbus", "mod_guess"]
 methods = ["mod_guess"]
+
+highD_plot_method = ["pcp", "tsne", "radviz"]
+# highD_plot_method = ["pcp"]
+
 
 # Store results from all methods
 all_results = {}
@@ -22,7 +34,7 @@ for method in methods:
     print(f"{'='*55}")
 
     results = run_machdm(
-        problem_name="carside_1",
+        problem_name="flower_3obj",
         method=method,
         x_start=Start_X,
         n_iter=15,
@@ -48,6 +60,25 @@ for method in methods:
     print("\nRanks:")
     print(results["Ranks"])
 
+    MachDM = results["MachineDM"]
+
     print(f"\nCompleted: {method.upper()}")
 
+## Plotting results based on the number of objectives
+
+    if results["F"].shape[1] == 2:
+            plot_2D(MachDM, results["F0"], results["SubF"], [], results["F"],location=None, figsize=(6, 6))
+
+    elif results["F"].shape[1] == 3:
+        plot_scatter_3D(MachDM, results["F0"], results["SubF"], [], results["F"], location=None, elev=10, azim=-15, c=None, figsize=(6, 6))
+
+    elif results["F"].shape[1] >= 4:
+        if "pcp" in highD_plot_method:
+            plot_pcp_highD(MachDM, results["F0"], results["SubF"], results["F"], figsize=(6, 6))
+        if "tsne" in highD_plot_method:
+            plot_tsne_highD(MachDM, results["F0"], results["SubF"], [], figsize=(6, 6), perplexity=30, random_state=42, learning_rate="auto", n_iter=1000)
+        if "radviz" in highD_plot_method:
+            plot_radviz_highD(MachDM, results["F0"], results["SubF"], [], figsize=(6, 6))
+
 print("\nAll Machine-DM methods completed.")
+

@@ -1,8 +1,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-def plot_scatter_3D(res, idx, NIM_Start_F1, NIM_iter_F, NIM_inter_F, NIM_F, ref_point,
-                    location=None, elev=30, azim=45, c=None, figsize=(9, 9)):
+def plot_scatter_3D(res, Start_F, iter_F, inter_F, F_all, 
+                    location=None, elev=30, azim=45, c=None, figsize=(6, 6)):
     # --- Helper: ensure 2D arrays ---
     def to_2d(arr):
         arr = np.array(arr)
@@ -11,12 +11,13 @@ def plot_scatter_3D(res, idx, NIM_Start_F1, NIM_iter_F, NIM_inter_F, NIM_F, ref_
         return arr
 
     pf = to_2d(res.F)
+    idx = res.idx
     ideal_point = np.min(pf, axis=0)
-    NIM_Start_F1 = to_2d(NIM_Start_F1)
-    NIM_iter_F = to_2d(NIM_iter_F)
-    NIM_inter_F = to_2d(NIM_inter_F)
-    NIM_F = to_2d(NIM_F)
-    ref_point = np.array(ref_point).reshape(1, -1)
+    Start_F = to_2d(Start_F)
+    iter_F = to_2d(iter_F)
+    inter_F = to_2d(inter_F)
+    F_all = to_2d(F_all)
+    ref_point = to_2d(res.ref_point)
 
     # --- Create figure and 3D axis ---
     fig = plt.figure(figsize=figsize)
@@ -30,18 +31,18 @@ def plot_scatter_3D(res, idx, NIM_Start_F1, NIM_iter_F, NIM_inter_F, NIM_F, ref_
                    s=75, edgecolor='k', facecolor='r', alpha=1.0, label='Pref. Soln.')
 
     # --- Start Point ---
-    if NIM_Start_F1.size > 0:
-        ax.scatter(NIM_Start_F1[:, 0], NIM_Start_F1[:, 1], NIM_Start_F1[:, 2],
+    if Start_F.size > 0:
+        ax.scatter(Start_F[:, 0], Start_F[:, 1], Start_F[:, 2],
                    s=75, edgecolor='k', facecolor='k', alpha=1, label='Start Point')
 
     # --- Iterative/Subproblem Solutions ---
-    if NIM_iter_F.size > 0:
-        ax.scatter(NIM_iter_F[:, 0], NIM_iter_F[:, 1], NIM_iter_F[:, 2],
+    if iter_F.size > 0:
+        ax.scatter(iter_F[:, 0], iter_F[:, 1], iter_F[:, 2],
                    s=75, edgecolor='k', facecolor='g', alpha=1, label='Alt. Solns.')
 
     # --- Intermediate Solutions ---
-    if NIM_inter_F.size > 0:
-        ax.scatter(NIM_inter_F[:, 0], NIM_inter_F[:, 1], NIM_inter_F[:, 2],
+    if inter_F.size > 0:
+        ax.scatter(inter_F[:, 0], inter_F[:, 1], inter_F[:, 2],
                    s=75, edgecolor='k', facecolor='m', alpha=1, label='Inter. Solns.')
 
     # --- Ideal and Reference Points ---
@@ -52,17 +53,17 @@ def plot_scatter_3D(res, idx, NIM_Start_F1, NIM_iter_F, NIM_inter_F, NIM_F, ref_
 
     ax.scatter([ideal_point[0]], [ideal_point[1]], [ideal_point[2]], facecolor='m', edgecolor='k',
                marker='o', s=80, label='Ideal Point')
-    ax.text(ideal_point[0] - 0.02, ideal_point[1], ideal_point[2], "$O$", fontsize=14, color='k')
+    ax.text(ideal_point[0], ideal_point[1], ideal_point[2], "$O$", fontsize=14, color='k')
 
     ax.scatter(ref_point[:, 0], ref_point[:, 1], ref_point[:, 2], facecolor='b', edgecolor='k', 
                marker='*', s=150, label='Reference Point')
-    ax.text(ref_point[0, 0] + 0.02, ref_point[0, 1], ref_point[0, 2], "$R$", fontsize=14, color='k')
+    ax.text(ref_point[0, 0], ref_point[0, 1], ref_point[0, 2], "$R$", fontsize=14, color='k')
 
-    # --- Label NIM solutions ---
+    # --- Label solutions ---
     if c is None:
         c = np.array([0.02, 0.02, 0.02])  # default small offset
-    labels = [chr(i) for i in range(65, 65 + len(NIM_F))]  # A, B, C, ...
-    for (x, y, z), label in zip(NIM_F, labels):
+    labels = [chr(i) for i in range(65, 65 + len(F_all))]  # A, B, C, ...
+    for (x, y, z), label in zip(F_all, labels):
         ax.text(x + c[0], y + c[1], z + c[2], label,
                 fontsize=12, color="blue", ha='center', va='center')
 
