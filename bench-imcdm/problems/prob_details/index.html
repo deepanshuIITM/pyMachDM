@@ -1,0 +1,4518 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Machine Learning Assisted Interactive Multi-Criteria Decision Making (iMCDM) Framework">
+      
+      
+        <meta name="author" content="Deepanshu Yadav">
+      
+      
+        <link rel="canonical" href="https://deepanshuIITM.github.io/pyMachDM/bench-imcdm/problems/prob_details/">
+      
+      
+        <link rel="prev" href="../../overview/">
+      
+      
+        <link rel="next" href="../bench_probs/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/logo1.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Problem Details - pyMachDM</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#benchmark-optimization-problems" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="pyMachDM" class="md-header__button md-logo" aria-label="pyMachDM" data-md-component="logo">
+      
+  <img src="../../../assets/images/logo1.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            pyMachDM
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Problem Details
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light Mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Light Mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-label="Dark Mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Dark Mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/deepanshuIITM/pyMachDM/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Source Code
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../.." class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../installation/setup/" class="md-tabs__link">
+          
+  
+  
+  Installation
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../imcdm/overview/" class="md-tabs__link">
+          
+  
+  
+  Interactive MCDMs
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../mach-dm/machdm/" class="md-tabs__link">
+          
+  
+  
+  Machine-DM
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../overview/" class="md-tabs__link">
+          
+  
+  
+  Bench-iMCDM
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../visualization/overview/" class="md-tabs__link">
+          
+  
+  
+  Visualization
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../utility/overview/" class="md-tabs__link">
+          
+  
+  
+  Utilities
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../tutorials/tutorials/" class="md-tabs__link">
+          
+  
+  
+  Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../references/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  References
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="pyMachDM" class="md-nav__button md-logo" aria-label="pyMachDM" data-md-component="logo">
+      
+  <img src="../../../assets/images/logo1.png" alt="logo">
+
+    </a>
+    pyMachDM
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/deepanshuIITM/pyMachDM/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Source Code
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../home/features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Key Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../home/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Installation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../installation/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Configuration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../installation/requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../installation/steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation Steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../installation/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive MCDMs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Interactive MCDMs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preference Elicitation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Preference Elicitation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/preferences/obj_class/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objective Class
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/preferences/bounding_params/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bounding Parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/preferences/reference_points/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference Points
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/preferences/reference_directions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference Directions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/preferences/intermediate_solns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intermediate Solutions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/scalarization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scalarization Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    iMCDM Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    iMCDM Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/methods/start_point/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/methods/guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/methods/stem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    STEM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/methods/stom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    STOM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../imcdm/methods/nimbus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NIMBUS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine-DM
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machine-DM
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mach-dm/machdm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mach-dm/pareto_analyser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mach-dm/class_predictor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Predictor ANN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mach-dm/parameter_predictor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parameter Predictor ANN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../mach-dm/preference_evaluator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preference Evaluator Metric
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bench-iMCDM
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bench-iMCDM
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benchmark Problems
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Benchmark Problems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem Details
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem Details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#benchmark-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 Benchmark Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-dimensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Problem Dimensions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-welded-beam-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 🔩 Welded Beam: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-osy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 🎯 OSY: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-zdt2-pow-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 📉 ZDT2-POW: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-zdt3-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 🌐 ZDT3: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-wavy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 🌊 WAVY: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-car-side-impact-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 🚘 Car Side Impact: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-flower-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 🌸 FLOWER: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-dtlz7-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 📊 DTLZ7: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-mw8-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 🌐 MW8: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-wavy-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. 🌊 WAVY: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-flow-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. 🌊 FLOW: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-dpf4-four-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. 📍 DPF4: Four-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-river-four-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. 🌊 RIVER: Four-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-c2-dtlz2-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. 🌐 C2-DTLZ2: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-knee-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. 🦵 Knee: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-water-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. 💧 WATER: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-clutch-brake-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. ⚙️ Clutch-Brake: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-nimbus-benchmark-six-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. 🧭 NIMBUS Benchmark: Six-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-dtlz2-eight-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19. 🌐 DTLZ2: Eight-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ Implementation Notes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bench_probs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem Information
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pretrained/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pretrained ANNs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance Metrics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visualization
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visualization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/2d_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2D Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/3d_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3D Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/pcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parallel Coordinates Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/t_sne/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    t-SNE Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../visualization/rad_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RadViz Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utilities
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Utilities
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../utility/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../utility/predict_params/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Predict Class and Parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../utility/auto_trade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    STOM Auto Trade-off
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../utility/general_purpose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General Purpose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../tutorials/tutorials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../tutorials/core_idea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core Idea
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../tutorials/demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Demo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../tutorials/live_script/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Live Script
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../references/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#benchmark-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 Benchmark Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-dimensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Problem Dimensions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-welded-beam-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 🔩 Welded Beam: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-osy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 🎯 OSY: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-zdt2-pow-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 📉 ZDT2-POW: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-zdt3-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 🌐 ZDT3: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-wavy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 🌊 WAVY: Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-car-side-impact-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 🚘 Car Side Impact: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-flower-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 🌸 FLOWER: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-dtlz7-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 📊 DTLZ7: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-mw8-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 🌐 MW8: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-wavy-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. 🌊 WAVY: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-flow-three-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. 🌊 FLOW: Three-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-dpf4-four-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. 📍 DPF4: Four-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-river-four-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. 🌊 RIVER: Four-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-c2-dtlz2-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. 🌐 C2-DTLZ2: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-knee-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. 🦵 Knee: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-water-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. 💧 WATER: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-clutch-brake-five-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. ⚙️ Clutch-Brake: Five-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18-nimbus-benchmark-six-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. 🧭 NIMBUS Benchmark: Six-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#19-dtlz2-eight-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19. 🌐 DTLZ2: Eight-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ Implementation Notes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="benchmark-optimization-problems">🧩 Benchmark Optimization Problems</h1>
+<p>This page presents the mathematical formulations of the benchmark optimization problems implemented in <code>pyMachDM</code>. The formulations are derived directly from the corresponding Python problem classes.</p>
+<p>All problems are expressed as minimization problems. Unless otherwise stated, inequality constraints follow the convention used by <code>pymoo</code>:</p>
+<div class="arithmatex">\[
+g_j(\mathbf{x})\leq 0.
+\]</div>
+<h2 id="benchmark-summary">📚 Benchmark Summary</h2>
+<p>The following table maps the 29 benchmark IDs to their corresponding problem classes, problem descriptions, and pre-trained ANN files. Different instances of the same problem may use different pre-trained ANN files.</p>
+<table>
+<thead>
+<tr>
+<th>Benchmark ID</th>
+<th>Problem class</th>
+<th>Problem description</th>
+<th>Pre-trained ANN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MDMP01</td>
+<td><code>Welded_Beam</code></td>
+<td>Welded Beam design problem (2 objectives)</td>
+<td><code>1.Weld_Beam_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP02</td>
+<td><code>OSY_2Obj</code></td>
+<td>OSY constrained optimization problem (2 objectives)</td>
+<td><code>2.OSY_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP03</td>
+<td><code>ZDT2_POW</code></td>
+<td>ZDT2 benchmark problem (2 objectives)</td>
+<td><code>3.ZDT2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP04</td>
+<td><code>ZDT3_Problem</code></td>
+<td>ZDT3 benchmark problem (2 objectives)</td>
+<td><code>4.ZDT3_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP05</td>
+<td><code>WAVY_2Obj</code></td>
+<td>Wavy benchmark problem (2 objectives, instance 1)</td>
+<td><code>5.Wavy_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP06</td>
+<td><code>WAVY_2Obj</code></td>
+<td>Wavy benchmark problem (2 objectives, instance 2)</td>
+<td><code>6.Wavy_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP07</td>
+<td><code>Car_Side</code></td>
+<td>Car Side Impact problem (instance 1)</td>
+<td><code>7.CarSide_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP08</td>
+<td><code>Car_Side</code></td>
+<td>Car Side Impact problem (instance 2)</td>
+<td><code>8.CarSide_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP09</td>
+<td><code>FLOWER_3Obj</code></td>
+<td>FLOWER benchmark problem (3 objectives)</td>
+<td><code>9.FLOWER_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP10</td>
+<td><code>DTLZ7</code></td>
+<td>DTLZ7 benchmark problem (instance 1)</td>
+<td><code>10.DTLZ7_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP11</td>
+<td><code>DTLZ7</code></td>
+<td>DTLZ7 benchmark problem (instance 2)</td>
+<td><code>11.DTLZ7_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP12</td>
+<td><code>MW8_Problem</code></td>
+<td>MW8 benchmark problem (instance 1)</td>
+<td><code>12.MW8_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP13</td>
+<td><code>MW8_Problem</code></td>
+<td>MW8 benchmark problem (instance 2)</td>
+<td><code>13.MW8_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP14</td>
+<td><code>WAVY_3Obj</code></td>
+<td>Wavy benchmark problem (3 objectives)</td>
+<td><code>14.Wavy_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP15</td>
+<td><code>FLOW_3Obj</code></td>
+<td>FLOW benchmark problem (3 objectives)</td>
+<td><code>15.FLOW_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP16</td>
+<td><code>DPF4_Example</code></td>
+<td>DPF4 benchmark problem (instance 1)</td>
+<td><code>16.DPF4_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP17</td>
+<td><code>DPF4_Example</code></td>
+<td>DPF4 benchmark problem (instance 2)</td>
+<td><code>17.DPF4_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP18</td>
+<td><code>River</code></td>
+<td>RIVER benchmark problem (instance 1)</td>
+<td><code>18.RIVER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP19</td>
+<td><code>River</code></td>
+<td>RIVER benchmark problem (instance 2)</td>
+<td><code>19.RIVER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP20</td>
+<td><code>C2DTLZ2_5Obj</code></td>
+<td>C2-DTLZ2 benchmark problem (5 objectives, instance 1)</td>
+<td><code>20.C2DTLZ2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP21</td>
+<td><code>C2DTLZ2_5Obj</code></td>
+<td>C2-DTLZ2 benchmark problem (5 objectives, instance 2)</td>
+<td><code>21.C2DTLZ2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP22</td>
+<td><code>Knee_5obj</code></td>
+<td>Knee benchmark problem (5 objectives)</td>
+<td><code>22.Knee_5Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP23</td>
+<td><code>WATER</code></td>
+<td>WATER benchmark problem (instance 1)</td>
+<td><code>23.WATER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP24</td>
+<td><code>WATER</code></td>
+<td>WATER benchmark problem (instance 2)</td>
+<td><code>24.WATER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP25</td>
+<td><code>Clutch_Brake</code></td>
+<td>Clutch-Brake design problem (instance 1)</td>
+<td><code>25.Clutch_Brake_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP26</td>
+<td><code>Clutch_Brake</code></td>
+<td>Clutch-Brake design problem (instance 2)</td>
+<td><code>26.Clutch_Brake_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP27</td>
+<td><code>NIMBUS_Bench</code></td>
+<td>NIMBUS benchmark problem (instance 1)</td>
+<td><code>27.NIMBUS_Bench_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP28</td>
+<td><code>NIMBUS_Bench</code></td>
+<td>NIMBUS benchmark problem (instance 2)</td>
+<td><code>28.NIMBUS_Bench_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP29</td>
+<td><code>DTLZ2_8obj</code></td>
+<td>DTLZ2 benchmark problem (8 objectives)</td>
+<td><code>29.DTLZ2_8Obj_MachineDM.joblib</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="problem-dimensions">📊 Problem Dimensions</h2>
+<p>The following table summarizes the number of decision variables, objectives, and inequality constraints for each problem formulation. Repeated instances are listed separately where they have distinct benchmark IDs.</p>
+<table>
+<thead>
+<tr>
+<th>Benchmark ID(s)</th>
+<th>Problem</th>
+<th style="text-align: right;">Decision variables</th>
+<th style="text-align: right;">Objectives</th>
+<th style="text-align: right;">Inequality constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MDMP01</td>
+<td>Welded Beam</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>MDMP02</td>
+<td>OSY</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>MDMP03</td>
+<td>ZDT2-POW</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP04</td>
+<td>ZDT3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP05–MDMP06</td>
+<td>WAVY</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP07–MDMP08</td>
+<td>Car Side Impact</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>MDMP09</td>
+<td>FLOWER</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP10–MDMP11</td>
+<td>DTLZ7</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP12–MDMP13</td>
+<td>MW8</td>
+<td style="text-align: right;">15 (default)</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>MDMP14</td>
+<td>WAVY</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP15</td>
+<td>FLOW</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>MDMP16–MDMP17</td>
+<td>DPF4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>MDMP18–MDMP19</td>
+<td>RIVER</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP20–MDMP21</td>
+<td>C2-DTLZ2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>MDMP22</td>
+<td>Knee</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP23–MDMP24</td>
+<td>WATER</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>MDMP25–MDMP26</td>
+<td>Clutch-Brake</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>MDMP27–MDMP28</td>
+<td>NIMBUS Benchmark</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>MDMP29</td>
+<td>DTLZ2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="1-welded-beam-two-objective-problem">1. 🔩 <strong>Welded Beam: Two-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP01</p>
+<p><strong>Python class:</strong> <code>Welded_Beam</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=4\)</span>, <span class="arithmatex">\(M=2\)</span>, and 4 inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(h,b,l,t)^T
+\]</div>
+<p>where <span class="arithmatex">\(h\)</span>, <span class="arithmatex">\(b\)</span>, <span class="arithmatex">\(l\)</span>, and <span class="arithmatex">\(t\)</span> denote the design variables used in the implementation.</p>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+={}&amp;1.10471h^2l
++0.04811tb(14+l),\\
+\min\quad f_2(\mathbf{x})
+={}&amp;\frac{2.1952}{t^3b}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\sigma&amp;=\frac{504000}{t^2b},\\
+P_c&amp;=64746.022(1-0.0282346t)tb^3,\\
+\tau_1&amp;=\frac{6000}{\sqrt{2}hl},\\
+\tau_2&amp;=
+\frac{
+6000(14+0.5l)
+\sqrt{0.25(l^2+(h+t)^2)}
+}{
+2(0.707hl)
+\left[
+\frac{l^2}{12}+0.25(h+t)^2
+\right]
+},\\
+\tau&amp;=
+\sqrt{
+\tau_1^2+\tau_2^2+
+\frac{l\tau_1\tau_2}
+{\sqrt{0.25(l^2+(h+t)^2)}}
+}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraints</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})&amp;=\tau-13600\leq0,\\
+g_2(\mathbf{x})&amp;=\sigma-30000\leq0,\\
+g_3(\mathbf{x})&amp;=h-b\leq0,\\
+g_4(\mathbf{x})&amp;=6000-P_c\leq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+0.125&amp;\leq h\leq5,\\
+0.125&amp;\leq b\leq5,\\
+0.1&amp;\leq l\leq10,\\
+0.1&amp;\leq t\leq10.
+\end{aligned}
+\]</div>
+<hr />
+<h2 id="2-osy-two-objective-problem">2. 🎯 <strong>OSY: Two-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP02</p>
+<p><strong>Python class:</strong> <code>OSY_2Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=6\)</span>, <span class="arithmatex">\(M=2\)</span>, and 6 inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5,x_6)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})={}&amp;-
+\big[
+25(x_1-2)^2+(x_2-2)^2\\
+&amp;+(x_3-1)^2+(x_4-4)^2+(x_5-1)^2
+\big],
+\\[4pt]
+\min\quad f_2(\mathbf{x})={}&amp;
+x_1^2+x_2^2+x_3^2+x_4^2+x_5^2+x_6^2.
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraints</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})&amp;=\frac{2-x_1-x_2}{2}\leq0,\\
+g_2(\mathbf{x})&amp;=\frac{x_1+x_2-6}{6}\leq0,\\
+g_3(\mathbf{x})&amp;=\frac{x_1-x_2+2}{2}\leq0,\\
+g_4(\mathbf{x})&amp;=\frac{x_1-3x_2-2}{2}\leq0,\\
+g_5(\mathbf{x})&amp;=\frac{(x_3-3)^2+x_4-4}{4}\leq0,\\
+g_6(\mathbf{x})&amp;=\frac{4-(x_4-3)^2-x_5}{4}\leq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+0&amp;\leq x_1\leq10,\\
+0&amp;\leq x_2\leq10,\\
+1&amp;\leq x_3\leq5,\\
+0&amp;\leq x_4\leq6,\\
+1&amp;\leq x_5\leq5,\\
+0&amp;\leq x_6\leq10.
+\end{aligned}
+\]</div>
+<hr />
+<h2 id="3-zdt2-pow-two-objective-problem">3. 📉 <strong>ZDT2-POW: Two-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP03</p>
+<p><strong>Python class:</strong> <code>ZDT2_POW</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=2\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+f_1(\mathbf{x})&amp;=x_1,\\
+g(\mathbf{x})&amp;=1+\frac{9}{4}\sum_{i=2}^{5}x_i,\\
+h(\mathbf{x})&amp;=1-\left(\frac{f_1(\mathbf{x})}{g(\mathbf{x})}\right)^6.
+\end{aligned}
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=x_1,\\
+\min\quad f_2(\mathbf{x})&amp;=g(\mathbf{x})h(\mathbf{x}).
+\end{aligned}
+\]</div>
+<p>Equivalently,</p>
+<div class="arithmatex">\[
+f_2(\mathbf{x})=
+g(\mathbf{x})-
+\frac{x_1^6}{g(\mathbf{x})^5}.
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<p><strong>Implementation note:</strong> This implementation uses five decision variables and the exponent 6 in the shape function, as specified in the Python code.</p>
+<hr />
+<h2 id="4-zdt3-two-objective-problem">4. 🌐 <strong>ZDT3: Two-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP04</p>
+<p><strong>Python class:</strong> <code>ZDT3_Problem</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=2\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+f_1(\mathbf{x})&amp;=x_1,\\
+g(\mathbf{x})&amp;=1+\frac{9}{4}\sum_{i=2}^{5}x_i,\\
+h(\mathbf{x})&amp;=
+1-\sqrt{\frac{f_1(\mathbf{x})}{g(\mathbf{x})}}
+-\frac{f_1(\mathbf{x})}{g(\mathbf{x})}
+\sin(10\pi f_1(\mathbf{x})).
+\end{aligned}
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=x_1,\\
+\min\quad f_2(\mathbf{x})&amp;=g(\mathbf{x})h(\mathbf{x}).
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<hr />
+<h2 id="5-wavy-two-objective-problem">5. 🌊 <strong>WAVY: Two-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP05 and MDMP06</p>
+<p><strong>Python class:</strong> <code>WAVY_2Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=2\)</span>, with no inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the two-objective WAVY problem, each associated with its own pre-trained ANN.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+g(\mathbf{x})=
+10\sum_{i=2}^{5}(x_i-0.5)^2.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=(1+g(\mathbf{x}))x_1,\\
+\min\quad f_2(\mathbf{x})
+&amp;=(1+g(\mathbf{x}))
+\left[
+1-\sqrt{x_1}
+-0.115\sin(1.75\pi x_1)
+\right].
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<hr />
+<h2 id="6-car-side-impact-three-objective-problem">6. 🚘 <strong>Car Side Impact: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP07 and MDMP08</p>
+<p><strong>Python class:</strong> <code>Car_Side</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=7\)</span>, <span class="arithmatex">\(M=3\)</span>, and 10 inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the Car Side Impact problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5,x_6,x_7)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})={}&amp;
+1.98+4.9x_1+6.67x_2+6.98x_3\\
+&amp;+4.01x_4+1.78x_5+10^{-5}x_6+2.73x_7,
+\end{aligned}
+\]</div>
+<div class="arithmatex">\[
+\min\quad f_2(\mathbf{x})
+=4.72-0.5x_4-0.19x_2x_3.
+\]</div>
+<p>Define the auxiliary functions</p>
+<div class="arithmatex">\[
+\begin{aligned}
+V_{\mathrm{MBP}}&amp;=
+10.58-0.674x_1x_2-0.67275x_2,\\
+V_{\mathrm{FD}}&amp;=
+16.45-0.489x_3x_7-0.843x_5x_6.
+\end{aligned}
+\]</div>
+<p>The third objective is</p>
+<div class="arithmatex">\[
+\min\quad
+f_3(\mathbf{x})=
+0.5V_{\mathrm{MBP}}V_{\mathrm{FD}}.
+\]</div>
+<ul>
+<li>Inequality Constraints</li>
+</ul>
+<p>The ten constraints are</p>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})={}&amp;
+0.3717x_2x_4+0.0092928x_3-0.16\geq0,\\
+g_2(\mathbf{x})={}&amp;
+0.059+0.0159x_1x_2+0.06486x_1\\
+&amp;+0.019x_2x_7-0.0144x_3x_5-0.0154464x_6
+\geq0,\\
+g_3(\mathbf{x})={}&amp;
+0.106-0.00817x_5+0.045195x_1
++0.0135168x_1\\
+&amp;-0.03099x_2x_6+0.018x_2x_7
+-0.007176x_3\\
+&amp;-0.023232x_3+0.00364x_5x_6
++0.018x_2^2\geq0,\\
+g_4(\mathbf{x})={}&amp;
+-0.42+0.61x_2+0.031296x_3
++0.031872x_7\\
+&amp;-0.227x_2^2\geq0,\\
+g_5(\mathbf{x})={}&amp;
+3.02-3.818x_3+4.2x_1x_2
+-1.27296x_6+2.68065x_7\geq0,\\
+g_6(\mathbf{x})={}&amp;
+-1.86-2.95x_3+5.057x_1x_2
++3.795x_2\\
+&amp;+3.4431x_7-1.45728\geq0,\\
+g_7(\mathbf{x})={}&amp;
+-14.36+9.9x_2+4.4505x_1\geq0,\\
+g_8(\mathbf{x})={}&amp;
+4-f_2(\mathbf{x})\geq0,\\
+g_9(\mathbf{x})={}&amp;
+9.9-V_{\mathrm{MBP}}\geq0,\\
+g_{10}(\mathbf{x})={}&amp;
+15.7-V_{\mathrm{FD}}\geq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+0.5&amp;\leq x_1\leq1.5,\\
+0.45&amp;\leq x_2\leq1.35,\\
+0.5&amp;\leq x_3\leq1.5,\\
+0.5&amp;\leq x_4\leq1.5,\\
+0.875&amp;\leq x_5\leq2.625,\\
+0.4&amp;\leq x_6\leq1.2,\\
+0.4&amp;\leq x_7\leq1.2.
+\end{aligned}
+\]</div>
+<hr />
+<h2 id="7-flower-three-objective-problem">7. 🌸 <strong>FLOWER: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP09</p>
+<p><strong>Python class:</strong> <code>FLOWER_3Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(M=3\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2)^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+g(\mathbf{x})=
+\exp(x_2(x_2-5))
+-\frac{6}{5}\sin(2x_2)-2x_2-1.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=
+\frac{g(\mathbf{x})\sin(x_1)}{10},\\
+\min\quad f_2(\mathbf{x})&amp;=
+\frac{g(\mathbf{x})\cos(x_1)}{10},\\
+\min\quad f_3(\mathbf{x})&amp;=
+\frac{x_2^2}{20}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_1\leq1.57,
+\qquad
+0\leq x_2\leq4.52.
+\]</div>
+<hr />
+<h2 id="8-dtlz7-three-objective-problem">8. 📊 <strong>DTLZ7: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP10 and MDMP11</p>
+<p><strong>Python class:</strong> <code>DTLZ7</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=3\)</span>, with no inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the DTLZ7 problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+f_1(\mathbf{x})&amp;=x_1,\\
+f_2(\mathbf{x})&amp;=x_2,\\
+g(\mathbf{x})&amp;=
+1+\frac{9}{3}\sum_{i=3}^{5}x_i.
+\end{aligned}
+\]</div>
+<p>The shape function is</p>
+<div class="arithmatex">\[
+h(\mathbf{x})=
+3-\frac{f_1}{1+g}
+\left[1+\sin(3\pi f_1)\right]
+-\frac{f_2}{1+g}
+\left[1+\sin(3\pi f_2)\right].
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=x_1,\\
+\min\quad f_2(\mathbf{x})&amp;=x_2,\\
+\min\quad f_3(\mathbf{x})&amp;=(1+g(\mathbf{x}))h(\mathbf{x}).
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<hr />
+<h2 id="9-mw8-three-objective-problem">9. 🌐 <strong>MW8: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP12 and MDMP13</p>
+<p><strong>Python class:</strong> <code>MW8_Problem</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=15\)</span> by default, <span class="arithmatex">\(M=3\)</span>, and 1 inequality constraint.</p>
+<p>The two benchmark IDs correspond to separate instances of the MW8 problem. The implementation permits a different number of decision variables through the <code>n_var</code> constructor argument.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,\ldots,x_n)^T.
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<p>For <span class="arithmatex">\(i=3,\ldots,n\)</span>, define</p>
+<div class="arithmatex">\[
+z_i=1-\exp\left[-10(x_i-0.5)^2\right].
+\]</div>
+<p>The distance function is</p>
+<div class="arithmatex">\[
+G(\mathbf{x})=
+\sum_{i=3}^{n}
+\left[
+0.1z_i^2+1.5-1.5\cos(2\pi z_i)
+\right].
+\]</div>
+<p>Define</p>
+<div class="arithmatex">\[
+r(\mathbf{x})=1+G(\mathbf{x}).
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=r\cos\left(\frac{\pi x_1}{2}\right)
+\cos\left(\frac{\pi x_2}{2}\right),\\
+\min\quad f_2(\mathbf{x})
+&amp;=r\cos\left(\frac{\pi x_1}{2}\right)
+\sin\left(\frac{\pi x_2}{2}\right),\\
+\min\quad f_3(\mathbf{x})
+&amp;=r\sin\left(\frac{\pi x_1}{2}\right).
+\end{aligned}
+\]</div>
+<ul>
+<li>Auxiliary Functions for the Constraint</li>
+</ul>
+<p>Define</p>
+<div class="arithmatex">\[
+R(\mathbf{x})=
+\sqrt{f_1^2+f_2^2+f_3^2}
+\]</div>
+<p>and</p>
+<div class="arithmatex">\[
+\theta(\mathbf{x})=
+\arcsin\left(\frac{f_3}{R(\mathbf{x})}\right).
+\]</div>
+<p>The constraint boundary is</p>
+<div class="arithmatex">\[
+B(\mathbf{x})=
+1.25-0.5\sin^2(6\theta(\mathbf{x})).
+\]</div>
+<ul>
+<li>Inequality Constraint</li>
+</ul>
+<div class="arithmatex">\[
+g_1(\mathbf{x})=
+R(\mathbf{x})^2-B(\mathbf{x})^2
+\leq0.
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,n.
+\]</div>
+<hr />
+<h2 id="10-wavy-three-objective-problem">10. 🌊 <strong>WAVY: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP14</p>
+<p><strong>Python class:</strong> <code>WAVY_3Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=3\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+g(\mathbf{x})=
+10\sum_{i=3}^{5}(x_i-0.5)^2.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=x_1,\\
+\min\quad f_2(\mathbf{x})&amp;=x_2,\\
+\min\quad f_3(\mathbf{x})
+&amp;=(1+g(\mathbf{x}))
+\Big[
+2-\sqrt{x_1}-0.115\sin(1.75\pi x_1)\\
+&amp;\qquad\qquad\qquad
+-\sqrt{x_2}-0.115\sin(1.75\pi x_2)
+\Big].
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<hr />
+<h2 id="11-flow-three-objective-problem">11. 🌊 <strong>FLOW: Three-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP15</p>
+<p><strong>Python class:</strong> <code>FLOW_3Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=3\)</span>, and 1 inequality constraint.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+g(\mathbf{x})=
+10\sum_{i=3}^{5}(x_i-0.5)^2.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=x_1,\\
+\min\quad f_2(\mathbf{x})&amp;=x_2,\\
+\min\quad f_3(\mathbf{x})
+&amp;=(1+g(\mathbf{x}))
+\left[
+1-(x_1+x_2)
+-0.15\sin(2\pi(x_1+x_2))
+\right].
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraint</li>
+</ul>
+<div class="arithmatex">\[
+g_1(\mathbf{x})=x_1+x_2-1\leq0.
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,5.
+\]</div>
+<hr />
+<h2 id="12-dpf4-four-objective-problem">12. 📍 <strong>DPF4: Four-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP16 and MDMP17</p>
+<p><strong>Python class:</strong> <code>DPF4_Example</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(M=4\)</span>, and 1 inequality constraint.</p>
+<p>The two benchmark IDs correspond to separate instances of the DPF4 problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=\sqrt{(x_1-50)^2+(x_2-50)^2},\\
+\min\quad f_2(\mathbf{x})
+&amp;=\sqrt{(x_1-50)^2+(x_2-150)^2},\\
+\min\quad f_3(\mathbf{x})
+&amp;=\sqrt{(x_1-150)^2+(x_2-50)^2},\\
+\min\quad f_4(\mathbf{x})
+&amp;=\sqrt{(x_1-150)^2+(x_2-150)^2}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})
+&amp;=\frac{(x_1-100)^2+(x_2-100)^2}{400}-1,\\
+g_2(\mathbf{x})
+&amp;=1-\frac{(x_1-100)^2+(x_2-100)^2}{3025}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraint</li>
+</ul>
+<div class="arithmatex">\[
+g(\mathbf{x})=g_1(\mathbf{x})g_2(\mathbf{x})\leq0.
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+50\leq x_1\leq150,
+\qquad
+50\leq x_2\leq150.
+\]</div>
+<hr />
+<h2 id="13-river-four-objective-problem">13. 🌊 <strong>RIVER: Four-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP18 and MDMP19</p>
+<p><strong>Python class:</strong> <code>River</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(M=4\)</span>, with no inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the RIVER problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=-(4.07+2.27x_1),\\
+\min\quad f_2(\mathbf{x})
+&amp;=-\left(
+2.60+0.03x_1+0.02x_2
++\frac{0.01}{1.39-x_1^2}
++\frac{0.30}{1.39-x_2^2}
+\right),\\
+\min\quad f_3(\mathbf{x})
+&amp;=-8.21+\frac{0.71}{1.09-x_1^2},\\
+\min\quad f_4(\mathbf{x})
+&amp;=-0.96+\frac{0.96}{1.09-x_2^2}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0.3\leq x_1\leq1.0,
+\qquad
+0.3\leq x_2\leq1.0.
+\]</div>
+<hr />
+<h2 id="14-c2-dtlz2-five-objective-problem">14. 🌐 <strong>C2-DTLZ2: Five-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP20 and MDMP21</p>
+<p><strong>Python class:</strong> <code>C2DTLZ2_5Obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=10\)</span>, <span class="arithmatex">\(M=5\)</span>, and 1 inequality constraint.</p>
+<p>The two benchmark IDs correspond to separate instances of the five-objective C2-DTLZ2 problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,\ldots,x_{10})^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+G(\mathbf{x})=
+\sum_{i=5}^{10}(x_i-0.5)^2.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+={}&amp;(1+G)
+\cos\left(\frac{\pi x_1}{2}\right)
+\cos\left(\frac{\pi x_2}{2}\right)
+\cos\left(\frac{\pi x_3}{2}\right)
+\cos\left(\frac{\pi x_4}{2}\right),\\
+\min\quad f_2(\mathbf{x})
+={}&amp;(1+G)
+\cos\left(\frac{\pi x_1}{2}\right)
+\cos\left(\frac{\pi x_2}{2}\right)
+\cos\left(\frac{\pi x_3}{2}\right)
+\sin\left(\frac{\pi x_4}{2}\right),\\
+\min\quad f_3(\mathbf{x})
+={}&amp;(1+G)
+\cos\left(\frac{\pi x_1}{2}\right)
+\cos\left(\frac{\pi x_2}{2}\right)
+\sin\left(\frac{\pi x_3}{2}\right),\\
+\min\quad f_4(\mathbf{x})
+={}&amp;(1+G)
+\cos\left(\frac{\pi x_1}{2}\right)
+\sin\left(\frac{\pi x_2}{2}\right),\\
+\min\quad f_5(\mathbf{x})
+={}&amp;(1+G)
+\sin\left(\frac{\pi x_1}{2}\right).
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraint</li>
+</ul>
+<p>The constraint is defined using five axis-centered spherical regions and one central spherical region:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})=\min\{&amp;
+(f_1-1)^2+f_2^2+f_3^2+f_4^2+f_5^2-0.16,\\
+&amp;f_1^2+(f_2-1)^2+f_3^2+f_4^2+f_5^2-0.16,\\
+&amp;f_1^2+f_2^2+(f_3-1)^2+f_4^2+f_5^2-0.16,\\
+&amp;f_1^2+f_2^2+f_3^2+(f_4-1)^2+f_5^2-0.16,\\
+&amp;f_1^2+f_2^2+f_3^2+f_4^2+(f_5-1)^2-0.16,\\
+&amp;\sum_{i=1}^{5}\left(f_i-\frac{1}{\sqrt{5}}\right)^2-0.16
+\}\leq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,10.
+\]</div>
+<hr />
+<h2 id="15-knee-five-objective-problem">15. 🦵 <strong>Knee: Five-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP22</p>
+<p><strong>Python class:</strong> <code>Knee_5obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=8\)</span>, <span class="arithmatex">\(M=5\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,\ldots,x_8)^T
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+K=2.
+\]</div>
+<div class="arithmatex">\[
+\begin{aligned}
+r_1&amp;=5+10(x_1-0.5)^2+
+\frac{2\cos(2K\pi x_1)}{K},\\
+r_2&amp;=5+10(x_2-0.5)^2+
+\frac{2\cos(2K\pi x_2)}{K},\\
+r&amp;=\frac{r_1+r_2}{2},\\
+g(\mathbf{x})&amp;=1+\frac{9}{6}\sum_{i=5}^{8}x_i.
+\end{aligned}
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+={}&amp;gr
+\sin\left(\frac{\pi x_1}{2}\right)
+\sin\left(\frac{\pi x_2}{2}\right)
+\sin\left(\frac{\pi x_3}{2}\right)
+\sin\left(\frac{\pi x_4}{2}\right),\\
+\min\quad f_2(\mathbf{x})
+={}&amp;gr
+\sin\left(\frac{\pi x_1}{2}\right)
+\sin\left(\frac{\pi x_2}{2}\right)
+\sin\left(\frac{\pi x_3}{2}\right)
+\cos\left(\frac{\pi x_4}{2}\right),\\
+\min\quad f_3(\mathbf{x})
+={}&amp;gr
+\sin\left(\frac{\pi x_1}{2}\right)
+\sin\left(\frac{\pi x_2}{2}\right)
+\cos\left(\frac{\pi x_3}{2}\right),\\
+\min\quad f_4(\mathbf{x})
+={}&amp;gr
+\sin\left(\frac{\pi x_1}{2}\right)
+\cos\left(\frac{\pi x_2}{2}\right),\\
+\min\quad f_5(\mathbf{x})
+={}&amp;gr
+\cos\left(\frac{\pi x_1}{2}\right).
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,8.
+\]</div>
+<hr />
+<h2 id="16-water-five-objective-problem">16. 💧 <strong>WATER: Five-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP23 and MDMP24</p>
+<p><strong>Python class:</strong> <code>WATER</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=3\)</span>, <span class="arithmatex">\(M=5\)</span>, and 7 inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the WATER problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=106780.37(x_2+x_3)+61704.67,\\
+\min\quad f_2(\mathbf{x})
+&amp;=3000x_1,\\
+\min\quad f_3(\mathbf{x})
+&amp;=\frac{305700(2289)x_2}{(0.06(2289))^{0.65}},\\
+\min\quad f_4(\mathbf{x})
+&amp;=250(2289)\exp(-39.75x_2+9.9x_3+2.74),\\
+\min\quad f_5(\mathbf{x})
+&amp;=25\left[
+\frac{1.39}{x_1x_2}+4940x_3-80
+\right].
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraints</li>
+</ul>
+<p>The seven constraints are</p>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})
+&amp;=\frac{0.00139}{x_1x_2}-4.94x_3+0.08-1
+\leq0,\\
+g_2(\mathbf{x})
+&amp;=\frac{0.000306}{x_1x_2}-1.082x_3+0.0986-1
+\leq0,\\
+g_3(\mathbf{x})
+&amp;=\frac{12.307}{x_1x_2}-49408.24x_3-4051.02-50000
+\leq0,\\
+g_4(\mathbf{x})
+&amp;=\frac{2.098}{x_1x_2}-8046.33x_3+696.71-16000
+\leq0,\\
+g_5(\mathbf{x})
+&amp;=\frac{2.138}{x_1x_2}-7883.39x_3+705.04-10000
+\leq0,\\
+g_6(\mathbf{x})
+&amp;=0.417x_1x_2+1721.26x_3-136.54-2000
+\leq0,\\
+g_7(\mathbf{x})
+&amp;=0.164x_1x_2+631.13x_3-54.48-550
+\leq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+0.01&amp;\leq x_1\leq0.45,\\
+0.01&amp;\leq x_2\leq0.1,\\
+0.01&amp;\leq x_3\leq0.1.
+\end{aligned}
+\]</div>
+<hr />
+<h2 id="17-clutch-brake-five-objective-problem">17. ⚙️ <strong>Clutch-Brake: Five-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP25 and MDMP26</p>
+<p><strong>Python class:</strong> <code>Clutch_Brake</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=5\)</span>, <span class="arithmatex">\(M=5\)</span>, and 16 inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the Clutch-Brake design problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,x_3,x_4,x_5)^T
+\]</div>
+<ul>
+<li>Fixed Parameters</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+J_z&amp;=55, &amp; \rho&amp;=0.0000078,\\
+M_f&amp;=3, &amp; n&amp;=250,\\
+\mu&amp;=0.5, &amp; P_{\max}&amp;=10,\\
+V_{\max}&amp;=2000, &amp; T_{\max}&amp;=15,\\
+s&amp;=1.5, &amp; F_{\max}&amp;=1000.
+\end{aligned}
+\]</div>
+<ul>
+<li>Auxiliary Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\omega&amp;=\frac{3.14n}{30},\\
+M_h&amp;=\frac{2}{3}\mu x_4x_5
+\frac{x_2^3-x_1^3}{x_2^2-x_1^2},\\
+R_{sr}&amp;=\frac{2}{3}
+\frac{x_2^3-x_1^3}{x_2^2-x_1^2},\\
+S&amp;=3.14(x_2^2-x_1^2),\\
+F&amp;=\frac{M_h}{R_{sr}},\\
+P_{rz}&amp;=\frac{x_4}{S},\\
+V_{sr}&amp;=\frac{3.14R_{sr}n}{30}.
+\end{aligned}
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+&amp;=3.14(x_2^2-x_1^2)x_3(x_5+1)\rho,\\
+\min\quad f_2(\mathbf{x})
+&amp;=\frac{J_z\omega}{M_h+M_f},\\
+\min\quad f_3(\mathbf{x})&amp;=x_5,\\
+\min\quad f_4(\mathbf{x})&amp;=x_2,\\
+\min\quad f_5(\mathbf{x})&amp;=x_4.
+\end{aligned}
+\]</div>
+<ul>
+<li>Inequality Constraints</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})&amp;=55-x_1\leq0,\\
+g_2(\mathbf{x})&amp;=x_2-110\leq0,\\
+g_3(\mathbf{x})&amp;=20-(x_2-x_1)\leq0,\\
+g_4(\mathbf{x})&amp;=1.5-x_3\leq0,\\
+g_5(\mathbf{x})&amp;=x_3-3\leq0,\\
+g_6(\mathbf{x})&amp;=(x_5+1)(x_3+0.5)-30\leq0,\\
+g_7(\mathbf{x})&amp;=x_5-9\leq0,\\
+g_8(\mathbf{x})&amp;=1-x_5\leq0,\\
+g_9(\mathbf{x})&amp;=P_{rz}-P_{\max}\leq0,\\
+g_{10}(\mathbf{x})&amp;=P_{rz}V_{sr}-P_{\max}V_{\max}\leq0,\\
+g_{11}(\mathbf{x})&amp;=V_{sr}-V_{\max}\leq0,\\
+g_{12}(\mathbf{x})&amp;=f_2-T_{\max}\leq0,\\
+g_{13}(\mathbf{x})&amp;=-M_hsM_f\leq0,\\
+g_{14}(\mathbf{x})&amp;=-f_2\leq0,\\
+g_{15}(\mathbf{x})&amp;=-x_4\leq0,\\
+g_{16}(\mathbf{x})&amp;=x_4-F_{\max}\leq0.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+55&amp;\leq x_1\leq80,\\
+75&amp;\leq x_2\leq110,\\
+1.5&amp;\leq x_3\leq3,\\
+300&amp;\leq x_4\leq1000,\\
+2&amp;\leq x_5\leq10.
+\end{aligned}
+\]</div>
+<hr />
+<h2 id="18-nimbus-benchmark-six-objective-problem">18. 🧭 <strong>NIMBUS Benchmark: Six-Objective Problem</strong></h2>
+<p><strong>Benchmark IDs:</strong> MDMP27 and MDMP28</p>
+<p><strong>Python class:</strong> <code>NIMBUS_Bench</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(M=6\)</span>, with no inequality constraints.</p>
+<p>The two benchmark IDs correspond to separate instances of the NIMBUS benchmark problem.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2)^T
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})&amp;=-x_1x_2,\\
+\min\quad f_2(\mathbf{x})&amp;=(x_1-4)^2+x_2^2,\\
+\min\quad f_3(\mathbf{x})&amp;=-(x_1+x_2),\\
+\min\quad f_4(\mathbf{x})&amp;=x_1-x_2,\\
+\min\quad f_5(\mathbf{x})&amp;=50x_1^4+10x_2^4,\\
+\min\quad f_6(\mathbf{x})&amp;=30(x_1-5)^4+100(x_2-3)^4.
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+1\leq x_1\leq3,
+\qquad
+1\leq x_2\leq3.
+\]</div>
+<hr />
+<h2 id="19-dtlz2-eight-objective-problem">19. 🌐 <strong>DTLZ2: Eight-Objective Problem</strong></h2>
+<p><strong>Benchmark ID:</strong> MDMP29</p>
+<p><strong>Python class:</strong> <code>DTLZ2_8obj</code></p>
+<p><strong>Problem dimensions:</strong> <span class="arithmatex">\(n=10\)</span>, <span class="arithmatex">\(M=8\)</span>, with no inequality constraints.</p>
+<ul>
+<li>Decision Variables</li>
+</ul>
+<div class="arithmatex">\[
+\mathbf{x}=(x_1,x_2,\ldots,x_{10})^T
+\]</div>
+<ul>
+<li>Auxiliary Function</li>
+</ul>
+<div class="arithmatex">\[
+G(\mathbf{x})=
+(x_8-0.5)^2+(x_9-0.5)^2+(x_{10}-0.5)^2.
+\]</div>
+<p>Define</p>
+<div class="arithmatex">\[
+r(\mathbf{x})=1+G(\mathbf{x})
+\]</div>
+<p>and the angular variables</p>
+<div class="arithmatex">\[
+\theta_i=\frac{11x_i}{7},
+\qquad i=1,\ldots,7.
+\]</div>
+<ul>
+<li>Objective Functions</li>
+</ul>
+<div class="arithmatex">\[
+\begin{aligned}
+\min\quad f_1(\mathbf{x})
+={}&amp;r\prod_{j=1}^{7}\cos(\theta_j),\\
+\min\quad f_2(\mathbf{x})
+={}&amp;r\left(\prod_{j=1}^{6}\cos(\theta_j)\right)
+\sin(\theta_7),\\
+\min\quad f_3(\mathbf{x})
+={}&amp;r\left(\prod_{j=1}^{5}\cos(\theta_j)\right)
+\sin(\theta_6),\\
+\min\quad f_4(\mathbf{x})
+={}&amp;r\left(\prod_{j=1}^{4}\cos(\theta_j)\right)
+\sin(\theta_5),\\
+\min\quad f_5(\mathbf{x})
+={}&amp;r\left(\prod_{j=1}^{3}\cos(\theta_j)\right)
+\sin(\theta_4),\\
+\min\quad f_6(\mathbf{x})
+={}&amp;r\left(\prod_{j=1}^{2}\cos(\theta_j)\right)
+\sin(\theta_3),\\
+\min\quad f_7(\mathbf{x})
+={}&amp;r\cos(\theta_1)\sin(\theta_2),\\
+\min\quad f_8(\mathbf{x})
+={}&amp;r\sin(\theta_1).
+\end{aligned}
+\]</div>
+<ul>
+<li>Variable Bounds</li>
+</ul>
+<div class="arithmatex">\[
+0\leq x_i\leq1,\qquad i=1,\ldots,10.
+\]</div>
+<p><strong>Implementation note:</strong> The angular mapping in this implementation is <span class="arithmatex">\(\theta_i=11x_i/7\)</span>, as specified in the Python code.</p>
+<hr />
+<h2 id="implementation-notes">⚠️ <strong>Implementation Notes</strong></h2>
+<ol>
+<li>
+<p><strong>Benchmark instances:</strong> MDMP05–MDMP06, MDMP07–MDMP08, MDMP10–MDMP13, MDMP16–MDMP21, and MDMP23–MDMP28 refer to separate instances of the corresponding problem formulations. Each benchmark ID has its own pre-trained ANN file.</p>
+</li>
+<li>
+<p><strong>Constraint conventions:</strong> Some implementations define intermediate constraint expressions using a non-positive or non-negative feasibility convention and then transform them before storing them in the <code>pymoo</code> output. The mathematical inequalities above reproduce the equivalent constraints as presented for each implementation. In particular, the OSY and Car Side Impact formulations use non-negative intermediate expressions, whereas the <code>pymoo</code> output follows its standard <span class="arithmatex">\(G\leq0\)</span> convention.</p>
+</li>
+<li>
+<p><strong>MW8:</strong> The default number of decision variables is 15, but the class accepts a user-specified <code>n_var</code>. Its distance function is evaluated using all decision variables from <span class="arithmatex">\(x_3\)</span> onward.</p>
+</li>
+<li>
+<p><strong>DTLZ2 variant:</strong> The angular mapping and distance function are reproduced exactly as implemented. They should not automatically be assumed to match every standard DTLZ2 formulation.</p>
+</li>
+<li>
+<p><strong>Repeated problem classes:</strong> Where two benchmark IDs share a problem class, the mathematical formulation is shown once to avoid duplication. The corresponding ANN files remain distinct.</p>
+</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../overview/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Overview
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../bench_probs/" class="md-footer__link md-footer__link--next" aria-label="Next: Problem Information">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Problem Information
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Deepanshu Yadav.  All rights reserved. <span style="margin-left: 15px;">
+  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+  <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
+</span>
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "navigation.expand", "navigation.footer", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+      
+    
+  </body>
+</html>

@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://deepanshuIITM.github.io/pyMachDM/bench-imcdm/pretrained/">
       
       
-        <link rel="prev" href="../problems/dtlz/">
+        <link rel="prev" href="../problems/bench_probs/">
       
       
         <link rel="next" href="../metrics/">
@@ -80,6 +80,11 @@
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
+      
+        
+        <a href="#machine-dm-benchmark-problems" class="md-skip">
+          Skip to content
+        </a>
       
     </div>
     <div data-md-component="announce">
@@ -1672,14 +1677,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../problems/bench_probs/" class="md-nav__link">
+      <a href="../problems/prob_details/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Problem Information
+    Problem Details
   
 
     
@@ -1700,14 +1705,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../problems/dtlz/" class="md-nav__link">
+      <a href="../problems/bench_probs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    DTLZ7
+    Problem Information
   
 
     
@@ -1742,6 +1747,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pretrained ANNs
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1759,6 +1784,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#pre-trained-anns-and-problem-mapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 Pre-trained ANNs and Problem Mapping
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 Usage
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -2413,6 +2479,38 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#pre-trained-anns-and-problem-mapping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 Pre-trained ANNs and Problem Mapping
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 Usage
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -2432,9 +2530,228 @@
   
 
 
-  <h1>Pretrained ANNs</h1>
-
-
+<h1 id="machine-dm-benchmark-problems">🧪 <strong>Machine-DM Benchmark Problems</strong></h1>
+<p>This page presents the 29 benchmark problems supported by <strong>Machine-DM</strong>, identified as <strong>MDMP01–MDMP29</strong>. Each benchmark is associated with a Python problem class, a problem name used by <code>get_Myproblem()</code>, and a corresponding pre-trained artificial neural network (ANN) model.</p>
+<p>The problem name is the string passed to <code>get_Myproblem()</code> to instantiate the corresponding problem. The ANN filename identifies the pre-trained model associated with that benchmark.</p>
+<h2 id="pre-trained-anns-and-problem-mapping">📚 <strong>Pre-trained ANNs and Problem Mapping</strong></h2>
+<table>
+<thead>
+<tr>
+<th>Benchmark ID</th>
+<th>Problem class (import)</th>
+<th>Problem name (<code>get_Myproblem</code>)</th>
+<th>Pre-trained ANN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MDMP01</td>
+<td><code>Welded_Beam</code></td>
+<td><code>"welded_beam"</code></td>
+<td><code>1.Weld_Beam_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP02</td>
+<td><code>OSY_2Obj</code></td>
+<td><code>"osy_2obj"</code></td>
+<td><code>2.OSY_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP03</td>
+<td><code>ZDT2_POW</code></td>
+<td><code>"zdt2_pow"</code></td>
+<td><code>3.ZDT2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP04</td>
+<td><code>ZDT3_Problem</code></td>
+<td><code>"zdt3_example"</code></td>
+<td><code>4.ZDT3_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP05</td>
+<td><code>WAVY_2Obj</code></td>
+<td><code>"wavy_2obj_1"</code></td>
+<td><code>5.Wavy_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP06</td>
+<td><code>WAVY_2Obj</code></td>
+<td><code>"wavy_2obj_2"</code></td>
+<td><code>6.Wavy_2Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP07</td>
+<td><code>Car_Side</code></td>
+<td><code>"carside_1"</code></td>
+<td><code>7.CarSide_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP08</td>
+<td><code>Car_Side</code></td>
+<td><code>"carside_2"</code></td>
+<td><code>8.CarSide_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP09</td>
+<td><code>FLOWER_3Obj</code></td>
+<td><code>"flower_3obj"</code></td>
+<td><code>9.FLOWER_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP10</td>
+<td><code>DTLZ7</code></td>
+<td><code>"dtlz7_1"</code></td>
+<td><code>10.DTLZ7_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP11</td>
+<td><code>DTLZ7</code></td>
+<td><code>"dtlz7_2"</code></td>
+<td><code>11.DTLZ7_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP12</td>
+<td><code>MW8_Problem</code></td>
+<td><code>"mw8_1"</code></td>
+<td><code>12.MW8_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP13</td>
+<td><code>MW8_Problem</code></td>
+<td><code>"mw8_2"</code></td>
+<td><code>13.MW8_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP14</td>
+<td><code>WAVY_3Obj</code></td>
+<td><code>"wavy_3obj"</code></td>
+<td><code>14.Wavy_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP15</td>
+<td><code>FLOW_3Obj</code></td>
+<td><code>"flow_3obj"</code></td>
+<td><code>15.FLOW_3Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP16</td>
+<td><code>DPF4_Example</code></td>
+<td><code>"dpf4_ex1"</code></td>
+<td><code>16.DPF4_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP17</td>
+<td><code>DPF4_Example</code></td>
+<td><code>"dpf4_ex2"</code></td>
+<td><code>17.DPF4_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP18</td>
+<td><code>River</code></td>
+<td><code>"river_ex1"</code></td>
+<td><code>18.RIVER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP19</td>
+<td><code>River</code></td>
+<td><code>"river_ex2"</code></td>
+<td><code>19.RIVER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP20</td>
+<td><code>C2DTLZ2_5Obj</code></td>
+<td><code>"c2dtlz2_5obj_ex1"</code></td>
+<td><code>20.C2DTLZ2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP21</td>
+<td><code>C2DTLZ2_5Obj</code></td>
+<td><code>"c2dtlz2_5obj_ex2"</code></td>
+<td><code>21.C2DTLZ2_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP22</td>
+<td><code>Knee_5obj</code></td>
+<td><code>"knee_5obj"</code></td>
+<td><code>22.Knee_5Obj_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP23</td>
+<td><code>WATER</code></td>
+<td><code>"water_ex1"</code></td>
+<td><code>23.WATER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP24</td>
+<td><code>WATER</code></td>
+<td><code>"water_ex2"</code></td>
+<td><code>24.WATER_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP25</td>
+<td><code>Clutch_Brake</code></td>
+<td><code>"clutch_ex1"</code></td>
+<td><code>25.Clutch_Brake_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP26</td>
+<td><code>Clutch_Brake</code></td>
+<td><code>"clutch_ex2"</code></td>
+<td><code>26.Clutch_Brake_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP27</td>
+<td><code>NIMBUS_Bench</code></td>
+<td><code>"nimbus_bench1"</code></td>
+<td><code>27.NIMBUS_Bench_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP28</td>
+<td><code>NIMBUS_Bench</code></td>
+<td><code>"nimbus_bench2"</code></td>
+<td><code>28.NIMBUS_Bench_MachineDM.joblib</code></td>
+</tr>
+<tr>
+<td>MDMP29</td>
+<td><code>DTLZ2_8obj</code></td>
+<td><code>"dtlz2_8obj"</code></td>
+<td><code>29.DTLZ2_8Obj_MachineDM.joblib</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="usage">💡 <strong>Usage</strong></h2>
+<p>To run Machine-DM, import the required problem classes, the problem factory function <code>get_Myproblem</code>, and <code>run_machdm</code>. The <code>problem_name</code> argument specifies the benchmark problem to be used.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># Import required packages</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm</span><span class="w"> </span><span class="kn">import</span> <span class="n">run_machdm</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm.problems.problem_factory</span><span class="w"> </span><span class="kn">import</span> <span class="n">River</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="c1"># Define the starting point</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">Start_X</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.35</span><span class="p">,</span> <span class="mf">0.35</span><span class="p">])</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># Select the interactive MCDM method</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">methods</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;mod_guess&quot;</span><span class="p">]</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">results</span> <span class="o">=</span> <span class="n">run_machdm</span><span class="p">(</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">problem_name</span><span class="o">=</span><span class="s2">&quot;river_ex2&quot;</span><span class="p">,</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="n">method</span><span class="o">=</span><span class="n">method</span><span class="p">,</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="n">x_start</span><span class="o">=</span><span class="n">Start_X</span><span class="p">,</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    <span class="n">n_iter</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>    <span class="n">ga_pop</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>    <span class="n">ga_gen</span><span class="o">=</span><span class="mi">200</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="p">)</span>
+</code></pre></div>
+<p>In this example:</p>
+<ul>
+<li><code>get_Myproblem</code> and the imported problem classes provide the problem definitions used by the problem factory.</li>
+<li><code>problem_name="river_ex2"</code> selects the RIVER benchmark instance corresponding to MDMP19.</li>
+<li><code>method</code> selects the interactive MCDM procedure. Available options include <code>"guess"</code>, <code>"stom"</code>, <code>"stem"</code>, <code>"nimbus"</code>, and <code>"mod_guess"</code>.</li>
+<li><code>x_start</code> specifies the initial decision vector.</li>
+<li><code>n_iter</code> specifies the number of interactive iterations.</li>
+<li><code>ga_pop</code> and <code>ga_gen</code> specify the genetic algorithm population size and number of generations, respectively.</li>
+<li><code>all_results</code> stores the results returned by each selected method.</li>
+</ul>
 
 
 
@@ -2470,7 +2787,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../problems/dtlz/" class="md-footer__link md-footer__link--prev" aria-label="Previous: DTLZ7">
+          <a href="../problems/bench_probs/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Problem Information">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2480,7 +2797,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                DTLZ7
+                Problem Information
               </div>
             </div>
           </a>

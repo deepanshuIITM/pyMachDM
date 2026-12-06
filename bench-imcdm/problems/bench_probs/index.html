@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://deepanshuIITM.github.io/pyMachDM/bench-imcdm/problems/bench_probs/">
       
       
-        <link rel="prev" href="../../overview/">
+        <link rel="prev" href="../prob_details/">
       
       
-        <link rel="next" href="../dtlz/">
+        <link rel="next" href="../../pretrained/">
       
       
         
@@ -80,6 +80,11 @@
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
+      
+        
+        <a href="#problem-information" class="md-skip">
+          Skip to content
+        </a>
       
     </div>
     <div data-md-component="announce">
@@ -1669,6 +1674,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../prob_details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem Details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1678,6 +1711,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem Information
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1696,34 +1749,75 @@
 
       </a>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../dtlz/" class="md-nav__link">
         
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
-  <span class="md-ellipsis">
+  
     
   
-    DTLZ7
   
-
-    
-  </span>
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#problem-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 Problem Class
+      
+    </span>
+  </a>
   
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#symbolic-problem-representation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📐 Symbolic Problem Representation
+      
+    </span>
+  </a>
   
-
-      </a>
+    <nav class="md-nav" aria-label="📐 Symbolic Problem Representation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-osy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💻 Example: OSY Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#starting-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Starting Point
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -2413,6 +2507,66 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#problem-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 Problem Class
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#symbolic-problem-representation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📐 Symbolic Problem Representation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📐 Symbolic Problem Representation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-osy-two-objective-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💻 Example: OSY Two-Objective Problem
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#starting-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Starting Point
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -2432,9 +2586,193 @@
   
 
 
-  <h1>Problem Information</h1>
-
-
+<h1 id="problem-information">🧩 <strong>Problem Information</strong></h1>
+<p>This page provides information about the optimization problem considered in a Machine-DM experiment, including its Python problem class, symbolic mathematical representation, and starting point.</p>
+<h2 id="problem-class">📌 <strong>Problem Class</strong></h2>
+<p>The optimization problem is defined using its corresponding Python problem class.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">ProblemName</span><span class="p">()</span>
+</code></pre></div>
+<ul>
+<li><strong>Parameters</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>n_var</code></td>
+<td><code>int</code></td>
+<td>Number of decision variables.</td>
+</tr>
+<tr>
+<td><code>n_obj</code></td>
+<td><code>int</code></td>
+<td>Number of objectives.</td>
+</tr>
+<tr>
+<td><code>n_ieq_constr</code></td>
+<td><code>int</code></td>
+<td>Number of inequality constraints.</td>
+</tr>
+<tr>
+<td><code>n_eq_constr</code></td>
+<td><code>int</code></td>
+<td>Number of equality constraints.</td>
+</tr>
+<tr>
+<td><code>xl</code></td>
+<td><code>np.array</code>, <code>float</code>, or <code>int</code></td>
+<td>Lower bounds of the decision variables. If a scalar is provided, the same lower bound is applied to all variables.</td>
+</tr>
+<tr>
+<td><code>xu</code></td>
+<td><code>np.array</code>, <code>float</code>, or <code>int</code></td>
+<td>Upper bounds of the decision variables. If a scalar is provided, the same upper bound is applied to all variables.</td>
+</tr>
+<tr>
+<td><code>vtype</code></td>
+<td><code>type</code></td>
+<td>Variable type, used as a type hint.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="symbolic-problem-representation">📐 <strong>Symbolic Problem Representation</strong></h2>
+<p>The selected optimization problem is represented mathematically as</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\min_{\mathbf{x}}\quad
+&amp; \mathbf{F}(\mathbf{x})
+=
+\left(f_1(\mathbf{x}),f_2(\mathbf{x}),\ldots,f_M(\mathbf{x})\right)\\
+\text{subject to}\quad
+&amp; g_j(\mathbf{x})\leq 0,
+\quad j=1,\ldots,n_{\mathrm{ieq}},\\
+&amp; h_k(\mathbf{x})=0,
+\quad k=1,\ldots,n_{\mathrm{eq}},\\
+&amp; \mathbf{x}^{L}\leq\mathbf{x}\leq\mathbf{x}^{U},
+\end{aligned}
+\]</div>
+<p>where:</p>
+<ul>
+<li><span class="arithmatex">\(\mathbf{x}\)</span> is the decision vector.</li>
+<li><span class="arithmatex">\(M\)</span> is the number of objectives.</li>
+<li><span class="arithmatex">\(f_i(\mathbf{x})\)</span> is the <span class="arithmatex">\(i\)</span>-th objective function.</li>
+<li><span class="arithmatex">\(g_j(\mathbf{x})\)</span> represents the inequality constraints.</li>
+<li><span class="arithmatex">\(h_k(\mathbf{x})\)</span> represents the equality constraints.</li>
+<li><span class="arithmatex">\(\mathbf{x}^{L}\)</span> and <span class="arithmatex">\(\mathbf{x}^{U}\)</span> denote the lower and upper bounds, respectively.</li>
+</ul>
+<p>The specific objective functions and constraints depend on the selected benchmark problem.</p>
+<h3 id="example-osy-two-objective-problem">💻 <strong>Example: OSY Two-Objective Problem</strong></h3>
+<p>The following example illustrates the implementation of the OSY problem using two Python classes:</p>
+<ol>
+<li><code>OSY_2Obj</code>: Defines the optimization problem for <code>pymoo</code>, including its objectives, inequality constraints, and variable bounds.</li>
+<li><code>Symbolic_OSY_2Obj</code>: Provides a symbolic representation of the objective functions for evaluating a decision vector.</li>
+</ol>
+<p><strong>1. Optimization problem class</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">OSY_2Obj</span><span class="p">(</span><span class="n">ElementwiseProblem</span><span class="p">):</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>            <span class="n">n_var</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>            <span class="n">n_obj</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>            <span class="n">n_ieq_constr</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>            <span class="n">xl</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]),</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>            <span class="n">xu</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">])</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>        <span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">_evaluate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">out</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        <span class="n">f1</span> <span class="o">=</span> <span class="o">-</span><span class="p">(</span><span class="mi">25</span><span class="o">*</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">-</span><span class="mi">2</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">-</span><span class="mi">2</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>               <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">-</span><span class="mi">4</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>        <span class="n">f2</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>              <span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>        <span class="n">g1</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>        <span class="n">g2</span> <span class="o">=</span> <span class="p">(</span><span class="mi">6</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mi">6</span>
+<a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>        <span class="n">g3</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>        <span class="n">g4</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>        <span class="n">g5</span> <span class="o">=</span> <span class="p">(</span><span class="mi">4</span> <span class="o">-</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span> <span class="o">/</span> <span class="mi">4</span>
+<a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>        <span class="n">g6</span> <span class="o">=</span> <span class="p">((</span><span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span> <span class="o">/</span> <span class="mi">4</span>
+<a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>
+<a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>        <span class="n">out</span><span class="p">[</span><span class="s2">&quot;F&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">f1</span><span class="p">,</span> <span class="n">f2</span><span class="p">]</span>
+<a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>        <span class="n">out</span><span class="p">[</span><span class="s2">&quot;G&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="o">-</span><span class="n">g1</span><span class="p">,</span> <span class="o">-</span><span class="n">g2</span><span class="p">,</span> <span class="o">-</span><span class="n">g3</span><span class="p">,</span> <span class="o">-</span><span class="n">g4</span><span class="p">,</span> <span class="o">-</span><span class="n">g5</span><span class="p">,</span> <span class="o">-</span><span class="n">g6</span><span class="p">]</span>
+</code></pre></div>
+<p><strong>2. Symbolic problem class</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Symbolic_OSY_2Obj</span><span class="p">:</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">n_var</span> <span class="o">=</span> <span class="mi">6</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">n_obj</span> <span class="o">=</span> <span class="mi">2</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">evaluate_symbolic</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>        <span class="n">f1</span> <span class="o">=</span> <span class="o">-</span><span class="p">(</span><span class="mi">25</span><span class="o">*</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">-</span><span class="mi">2</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">-</span><span class="mi">2</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>               <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">-</span><span class="mi">4</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="n">f2</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>              <span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>        <span class="n">g1</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>        <span class="n">g2</span> <span class="o">=</span> <span class="p">(</span><span class="mi">6</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mi">6</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>        <span class="n">g3</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>        <span class="n">g4</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="mi">3</span><span class="o">*</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>        <span class="n">g5</span> <span class="o">=</span> <span class="p">(</span><span class="mi">4</span> <span class="o">-</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span> <span class="o">/</span> <span class="mi">4</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>        <span class="n">g6</span> <span class="o">=</span> <span class="p">((</span><span class="n">x</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="o">-</span><span class="mi">3</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">x</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">-</span> <span class="mi">4</span><span class="p">)</span> <span class="o">/</span> <span class="mi">4</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>
+<a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>        <span class="k">return</span> <span class="p">[</span><span class="n">f1</span><span class="p">,</span> <span class="n">f2</span><span class="p">]</span>
+</code></pre></div>
+<p>For the OSY problem, the objective functions are</p>
+<div class="arithmatex">\[
+\begin{aligned}
+f_1(\mathbf{x})={}&amp;-
+\left[
+25(x_1-2)^2+(x_2-2)^2+(x_3-1)^2\right.\\
+&amp;\left.\qquad +(x_4-4)^2+(x_5-1)^2
+\right],\\
+f_2(\mathbf{x})={}&amp;
+\sum_{i=1}^{6}x_i^2.
+\end{aligned}
+\]</div>
+<p>The six inequality constraints are</p>
+<div class="arithmatex">\[
+\begin{aligned}
+g_1(\mathbf{x})&amp;=\frac{x_1+x_2-2}{2},\\
+g_2(\mathbf{x})&amp;=\frac{6-x_1-x_2}{6},\\
+g_3(\mathbf{x})&amp;=\frac{2-x_2+x_1}{2},\\
+g_4(\mathbf{x})&amp;=\frac{2-x_1+3x_2}{2},\\
+g_5(\mathbf{x})&amp;=\frac{4-(x_3-3)^2-x_4}{4},\\
+g_6(\mathbf{x})&amp;=\frac{(x_5-3)^2+x_6-4}{4}.
+\end{aligned}
+\]</div>
+<p>The feasible region is defined by</p>
+<div class="arithmatex">\[
+g_j(\mathbf{x})\geq0,\qquad j=1,\ldots,6,
+\]</div>
+<p>which is equivalent to the <code>pymoo</code> constraint convention because the optimization class assigns the negative of each expression to <code>out["G"]</code>.</p>
+<p>The variable bounds are</p>
+<div class="arithmatex">\[
+\begin{aligned}
+0&amp;\leq x_1,x_2\leq10,\\
+1&amp;\leq x_3\leq5,\\
+0&amp;\leq x_4\leq6,\\
+1&amp;\leq x_5\leq5,\\
+0&amp;\leq x_6\leq10.
+\end{aligned}
+\]</div>
+<p><strong>Important:</strong> The current <code>Symbolic_OSY_2Obj.evaluate_symbolic()</code> method returns only the two objective values. Although it calculates the six constraint expressions internally, it does not return them.</p>
+<h2 id="starting-point">🚀 Starting Point</h2>
+<p>The starting point specifies the initial decision vector used to initiate the Machine-DM procedure.</p>
+<div class="arithmatex">\[
+\mathbf{x}^{0} =
+[x_1^0,x_2^0,\ldots,x_{n_{\mathrm{var}}}^0]^T
+\]</div>
+<p>The starting point must satisfy the decision-variable bounds of the selected optimization problem.</p>
 
 
 
@@ -2470,7 +2808,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../overview/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
+          <a href="../prob_details/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Problem Details">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2480,20 +2818,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Overview
+                Problem Details
               </div>
             </div>
           </a>
         
         
           
-          <a href="../dtlz/" class="md-footer__link md-footer__link--next" aria-label="Next: DTLZ7">
+          <a href="../../pretrained/" class="md-footer__link md-footer__link--next" aria-label="Next: Pretrained ANNs">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                DTLZ7
+                Pretrained ANNs
               </div>
             </div>
             <div class="md-footer__button md-icon">
