@@ -3,7 +3,7 @@
 **A Python Library for Benchmarking Interactive MCDM using Machine-based DM**
 
 <p align="center">
-  <img src="pyMachDM_logo.jpg" alt="pyMachDM logo" width="500">
+  <img src="pyMachDM_logo_no_BG.jpg" alt="pyMachDM logo" width="500">
 </p>
 
 `pyMachDM` is a Python library for machine-based decision-making in multi-objective optimization. It provides implementations of Machine-DM procedures that use trained machine-learning models to emulate decision-making behavior and support the selection of preferred solutions from Pareto-optimal and non-Pareto-optimal regions.
