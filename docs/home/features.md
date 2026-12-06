@@ -6,7 +6,7 @@
 
 <div class="grid cards" markdown>
 
-- [:test_tube: <span style="color: inherit !important;">**Benchmark Problems**</span>](bench-imcdm/problems/bench_probs.md)
+- [:test_tube: <span style="color: inherit !important;">**Benchmark Problems**</span>](../bench-imcdm/problems/bench_probs.md)
 
     ---
 
@@ -15,47 +15,47 @@
     * **Bi-objective:** ZDT, Knee, etc.
     * **Multi-objective:** DTLZ, MW8, etc.
     * **Many-objective:** DTLZ, C2-DTLZ, etc.
-    * **Real-World:** GAA, Carside, etc.
+    * **Real-World:** WATER, Carside, etc.
 </div>
 
 <div class="grid cards" markdown>
 
-- [:balance_scale: <span style="color: inherit !important;"> **Interactive MCDMs**</span>](imcdm/overview.md)
+- [:balance_scale: <span style="color: inherit !important;"> **Interactive MCDMs**</span>](../imcdm/overview.md)
 
     ---
 
     List of interactive MCDM Methods:
 
-    * [NIMBUS Method](imcdm/methods/nimbus.md)
-    * [STEM Method](imcdm/methods/stem.md)
-    * [GUESS Method](imcdm/methods/guess.md)
-    * [STOM Method](imcdm/methods/stom.md)
+    * [NIMBUS Method](../imcdm/methods/nimbus.md)
+    * [STEM Method](../imcdm/methods/stem.md)
+    * [GUESS Method](../imcdm/methods/guess.md)
+    * [STOM Method](../imcdm/methods/stom.md)
 </div>
 </div>
 
 ## 🏗️ **Frameworks**
 <div class="grid card" markdown>
 <div class="grid cards" markdown>
--   [:robot: <span style="color: inherit !important;"> **Machine-DM**</span>](mach-dm/machdm.md)
+-   [:robot: <span style="color: inherit !important;"> **Machine-DM**</span>](../mach-dm/machdm.md)
 
     ---
 
     Components of Machine-DM:
 
-    * [Class Predictor ML](mach-dm/class_predictor.md)
-    * [Parameter Predictor ML](mach-dm/parameter_predictor.md)
-    * [Preference Evaluator Metric](mach-dm/preference_evaluator.md)
+    * [Class Predictor ML](../mach-dm/class_predictor.md)
+    * [Parameter Predictor ML](../mach-dm/parameter_predictor.md)
+    * [Preference Evaluator Metric](../mach-dm/preference_evaluator.md)
 </div>
 <div class="grid cards" markdown>
--   [🎯 <span style="color: inherit !important;"> **Bench-iMCDM**</span>](bench-imcdm/overview.md)
+-   [🎯 <span style="color: inherit !important;"> **Bench-iMCDM**</span>](../bench-imcdm/overview.md)
 
     ---
 
     Benchmarking iMCDM Methods:
 
-    * [Bench-iMCDM framework](bench-imcdm/overview.md)
-    * [Pre-trained ANNs](bench-imcdm/pretrained.md)
-    * [Performance Metrics](bench-imcdm/metrics.md)
+    * [Bench-iMCDM framework](../bench-imcdm/overview.md)
+    * [Pre-trained ANNs](../bench-imcdm/pretrained.md)
+    * [Performance Metrics](../bench-imcdm/metrics.md)
 </div>
 </div>
 
@@ -63,25 +63,25 @@
 
 <div class="grid card" markdown>
 <div class="grid cards" markdown>
--   [📊 <span style="color: inherit !important;">  **Visualization**</span>](visualization.md)
+-   [📊 <span style="color: inherit !important;">  **Visualization**</span>](../visualization.md)
 
     ---
 
     Visualization methods:
 
-    * [Two-dimensional](visualization.md/#bi-objective-problems)
-    * [Three-dimensional](visualization.md/#three-objective-problems)
-    * [More than three-dimensional](visualization.md/#many-objective-problems)
+    * [Two-dimensional](../visualization.md/#bi-objective-problems)
+    * [Three-dimensional](../visualization.md/#three-objective-problems)
+    * [More than three-dimensional](../visualization.md/#many-objective-problems)
 </div>
 <div class="grid cards" markdown>
--   [🎓 <span style="color: inherit !important;"> **Tutorial**</span>](tutorials/tutorials.md)
+-   [🎓 <span style="color: inherit !important;"> **Tutorial**</span>](../tutorials/tutorials.md)
 
     ---
 
     Tutorial on Basics:
 
-    * [Core Idea](tutorials/core_idea.md)
-    * [Demo](tutorials/demo.md)
-    * [Live Script](tutorials/live_script.md)
+    * [Core Idea](../tutorials/core_idea.md)
+    * [Demo](../tutorials/demo.md)
+    * [Live Script](../tutorials/live_script.md)
 </div>
 </div>

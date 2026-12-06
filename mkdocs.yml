@@ -125,9 +125,9 @@ nav:
 
   - Visualization: visualization.md
 
-  - Tutorials: 
-      - Overview: tutorials/tutorials.md
-      - Core Idea: tutorials/core_idea.md
-      - Demo: tutorials/demo.md
-      - Live Script: tutorials/live_script.md
+  # - Tutorials: 
+  #     - Overview: tutorials/tutorials.md
+  #     - Core Idea: tutorials/core_idea.md
+  #     - Demo: tutorials/demo.md
+  #     - Live Script: tutorials/live_script.md
   - References: references.md

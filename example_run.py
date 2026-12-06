@@ -2,8 +2,8 @@
 
 import numpy as np
 from pymachdm import run_machdm
-from pymachdm.problems.problem_factory import (WATER, Welded_Beam, OSY_2Obj, FLOWER_3Obj, 
-                                               DTLZ7, FLOW_3Obj, C2DTLZ2_5Obj)
+from pymachdm.problems.problem_factory import (WATER, Welded_Beam, OSY_2Obj, FLOWER_3Obj, MW8_Problem, Car_Side, C2DTLZ2_5Obj, Clutch_Brake,
+                                               DTLZ7, FLOW_3Obj, C2DTLZ2_5Obj, River, DPF4_Example, Clutch_Brake)
 from pymachdm.plots import plot_scatter_3D
 from pymachdm.plots import plot_2D
 from pymachdm.plots.plot_pcp import plot_pcp_highD
@@ -13,11 +13,11 @@ from pymachdm.plots.plot_tsne import plot_tsne_highD
 ## Running Machine-DM
 
 # Start Point
-Start_X = np.array([0.0,0.0])
+Start_X = np.array([50, 50])
 
 # Select interactive MCDM method
 # methods = ["guess", "stom", "stem", "nimbus", "mod_guess"]
-methods = ["mod_guess"]
+methods = ["nimbus"]
 
 highD_plot_method = ["pcp", "tsne", "radviz"]
 # highD_plot_method = ["pcp"]
@@ -34,7 +34,7 @@ for method in methods:
     print(f"{'='*55}")
 
     results = run_machdm(
-        problem_name="flower_3obj",
+        problem_name="dpf4_ex2",
         method=method,
         x_start=Start_X,
         n_iter=15,

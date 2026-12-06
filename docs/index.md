@@ -52,7 +52,7 @@ Furthermore, our framework offers a variety of different features which cover va
 
     Main entry point function to run your Machine-DM:
     
-    * **`machine_dm`**
+    * **`run_machdm`**
 </div>
 </div>
 
