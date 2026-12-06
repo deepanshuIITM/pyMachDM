@@ -133,6 +133,13 @@ nav:
       - t-SNE Plot: visualization/t_sne.md
       - RadViz Plot: visualization/rad_viz.md
 
+  - Utilities: 
+      - Overview: utility/overview.md
+      - Predict Class and Parameters: utility/predict_params.md
+      - STOM Auto Trade-off: utility/auto_trade.md
+      - General Purpose: utility/general_purpose.md
+      
+
   - Tutorials: 
       - Overview: tutorials/tutorials.md
       - Core Idea: tutorials/core_idea.md

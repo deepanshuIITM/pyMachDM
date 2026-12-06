@@ -1,6 +1,6 @@
 
 
-# Quick Start
+# **Quick Start**
 
 This guide demonstrates how to use **pyMachDM** to execute Machine-DM with a selected benchmark problem and interactive Multi-Criteria Decision-Making (iMCDM) procedure. It also illustrates how to retrieve the results and visualize solutions for bi-objective, three-objective, and many-objective problems.
 
