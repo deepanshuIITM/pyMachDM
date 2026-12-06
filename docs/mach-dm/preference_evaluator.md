@@ -81,9 +81,7 @@ Combining the inter-objective and intra-objective comparisons gives the overall 
 \begin{aligned}
 \mathcal{M}_{PE}
 ={}&
-\max_{m=1,\ldots,M}|3-I_m|\\
-&+
-\max\left(
+\max_{m=1,\ldots,M}|3-I_m| + \max\left(
 \left\{\bar{z}_i^n\mid i\in\mathbf{I}^{\leq}\right\}
 \cup
 \left\{\varepsilon_j^n\mid j\in\mathbf{I}^{\geq}\right\}

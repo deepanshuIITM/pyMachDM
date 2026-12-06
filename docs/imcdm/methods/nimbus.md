@@ -1,4 +1,4 @@
-## **NIMBUS Subproblem**
+# **NIMBUS Subproblem**
 
 The `NIMBUS_SubProblem()` function executes the optimization subproblem associated with the NIMBUS interactive MCDM procedure. It uses the current solutions, objective classifications, decision-maker preferences, problem-specific bounding information, and trained artificial neural networks to guide the search toward preferred regions of the objective space.
 

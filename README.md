@@ -1,17 +1,16 @@
 # pyMachDM
 
-**A Python Library for Benchmarking interactive MCDM using Machine-based DM**
+**A Python Library for Benchmarking Interactive MCDM using Machine-based DM**
 
 <p align="center">
   <img src="pyMachDM_logo.jpg" alt="pyMachDM logo" width="500">
 </p>
 
-
 `pyMachDM` is a Python library for machine-based decision-making in multi-objective optimization. It provides implementations of Machine-DM procedures that use trained machine-learning models to emulate decision-making behavior and support the selection of preferred solutions from Pareto-optimal and non-Pareto-optimal regions.
 
 The library aims to facilitate the application, evaluation, and benchmarking of machine-based interactive multi-criteria decision-making (iMCDM) procedures.
 
-## Features
+## ✨ Features
 
 - Machine-based implementations of multiple interactive MCDM procedures.
 - Support for preference-guided exploration of multi-objective optimization problems.
@@ -20,7 +19,7 @@ The library aims to facilitate the application, evaluation, and benchmarking of 
 - Support for different optimization problems through problem factories.
 - Integration with [pymoo](https://pymoo.org/) for multi-objective optimization.
 
-## Available Machine-DM Procedures
+## 🧠 Available Machine-DM Procedures
 
 The library currently provides the following procedures:
 
@@ -32,7 +31,7 @@ The library currently provides the following procedures:
 | **NIMBUS** | Machine-based implementation of the NIMBUS procedure. |
 | **MOD-GUESS** | Machine-based implementation of the modified GUESS procedure. |
 
-## Installation
+## 📦 Installation
 
 `pyMachDM` can be installed directly from its GitHub repository using `pip`.
 
@@ -65,7 +64,7 @@ To install the latest version from GitHub:
 pip install --upgrade --force-reinstall git+https://github.com/DeepanshuIITM/pyMachDM.git
 ```
 
-## Quick Start
+## 🚀 Quick Start
 
 The following example demonstrates how to run Machine-DM using the GUESS procedure for the welded-beam design problem.
 
@@ -104,7 +103,7 @@ print("Solution ranks:")
 print(results["Ranks"])
 ```
 
-## Running Different Machine-DM Procedures
+## 🔄 Running Different Machine-DM Procedures
 
 The `method` argument determines which Machine-DM procedure is executed.
 
@@ -112,7 +111,7 @@ The `method` argument determines which Machine-DM procedure is executed.
 methods = ["guess", "stem", "stom", "nimbus", "mod_guess"]
 ```
 
-For example:
+For example, to run the NIMBUS procedure:
 
 ```python
 results = run_machdm(
@@ -125,7 +124,7 @@ results = run_machdm(
 )
 ```
 
-## Repository Structure
+## 📁 Repository Structure
 
 ```text
 pyMachDM/
@@ -147,13 +146,13 @@ pyMachDM/
 └── example_run.py
 ```
 
-## Documentation
+## 📚 Documentation
 
 Detailed documentation, examples, and usage instructions are available at:
 
-[pyMachDM Documentation](https://deepanshuiitm.github.io/pyMachDM/)
+[**pyMachDM Documentation**](https://deepanshuiitm.github.io/pyMachDM/)
 
-## Dependencies
+## 🔧 Dependencies
 
 The library relies on scientific computing, machine learning, and multi-objective optimization packages, including:
 
@@ -169,11 +168,11 @@ The library relies on scientific computing, machine learning, and multi-objectiv
 
 Dependencies are installed automatically when installing the package through the GitHub installation command, provided they are specified in the package configuration.
 
-## Citation
+## 📝 Citation
 
 If you use `pyMachDM` in your research, please cite the associated research publications. Citation information will be provided here as the corresponding publications become available.
 
-## Author
+## 👨‍💻 Author
 
 **Deepanshu Yadav**
 
@@ -182,6 +181,8 @@ For further information, collaborations, or queries, please visit:
 - [Personal Website](https://deepanshuiitm.github.io/webpage/)
 - [GitHub Repository](https://github.com/DeepanshuIITM/pyMachDM)
 
-## License
+## 📄 License
 
-Please refer to the repository's `LICENSE` file for licensing information.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+This project is licensed under the MIT License. See the [`LICENSE`](LICENSE) file for details.

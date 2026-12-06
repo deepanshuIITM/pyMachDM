@@ -1,5 +1,5 @@
 
-## **ParetoAnalyzer**
+# **ParetoAnalyzer**
 
 The `ParetoAnalyzer` class is used for generating and analyzing Pareto-optimal solutions for a given multi-objective optimization problem. It provides an interface for configuring the optimization algorithm and its associated parameters, allowing users to generate Pareto-front data for subsequent analysis and machine-based decision-making.
 
