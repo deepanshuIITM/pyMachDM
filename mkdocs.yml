@@ -120,8 +120,8 @@ nav:
   - Bench-iMCDM:
       - Overview: bench-imcdm/overview.md
       - Benchmark Problems: 
+          - Problem Details: bench-imcdm/problems/prob_details.md
           - Problem Information: bench-imcdm/problems/bench_probs.md
-          - DTLZ7: bench-imcdm/problems/dtlz.md
       - Pretrained ANNs: bench-imcdm/pretrained.md
       - Performance Metrics: bench-imcdm/metrics.md
 
