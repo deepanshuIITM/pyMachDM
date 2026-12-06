@@ -174,7 +174,7 @@ If you use `pyMachDM` in your research, please cite the associated research publ
 
 ## 👨‍💻 Author
 
-**Deepanshu Yadav**
+**Deepanshu Yadav and Kalyanmoy Deb**
 
 For further information, collaborations, or queries, please visit:
 
