@@ -18,7 +18,7 @@
         <link rel="prev" href="../../imcdm/methods/nimbus/">
       
       
-        <link rel="next" href="../class_predictor/">
+        <link rel="next" href="../pareto_analyser/">
       
       
         
@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#challanges" class="md-skip">
+        <a href="#machine-dm" class="md-skip">
           Skip to content
         </a>
       
@@ -323,17 +323,18 @@
   
   
   
-    <li class="md-tabs__item">
-      <a href="../../visualization/" class="md-tabs__link">
-        
-  
-  
     
+    
+      <li class="md-tabs__item">
+        <a href="../../visualization/overview/" class="md-tabs__link">
+          
+  
   
   Visualization
 
-      </a>
-    </li>
+        </a>
+      </li>
+    
   
 
       
@@ -1383,6 +1384,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1425,6 +1428,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1433,10 +1438,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#challanges" class="md-nav__link">
+  <a href="#class-signature" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Challanges
+        📝 Class Signature
       
     </span>
   </a>
@@ -1444,10 +1449,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#emulating-human-preferences" class="md-nav__link">
+  <a href="#input-parameters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Emulating Human Preferences
+        📥 Input Parameters
       
     </span>
   </a>
@@ -1455,10 +1460,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pre-trained-anns" class="md-nav__link">
+  <a href="#creating-a-machine-dm-object" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pre-trained ANNs
+        🚀 Creating a Machine-DM Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 Notes
       
     </span>
   </a>
@@ -1469,6 +1485,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pareto_analyser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1830,9 +1874,25 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../../visualization/" class="md-nav__link">
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
         
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
   
   
   <span class="md-ellipsis">
@@ -1846,7 +1906,191 @@
   
   
 
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visualization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/2d_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2D Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/3d_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3D Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/pcp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parallel Coordinates Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/t_sne/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    t-SNE Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../visualization/rad_viz/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RadViz Plot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -2066,6 +2310,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -2074,10 +2320,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#challanges" class="md-nav__link">
+  <a href="#class-signature" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Challanges
+        📝 Class Signature
       
     </span>
   </a>
@@ -2085,10 +2331,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#emulating-human-preferences" class="md-nav__link">
+  <a href="#input-parameters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Emulating Human Preferences
+        📥 Input Parameters
       
     </span>
   </a>
@@ -2096,10 +2342,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#pre-trained-anns" class="md-nav__link">
+  <a href="#creating-a-machine-dm-object" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Pre-trained ANNs
+        🚀 Creating a Machine-DM Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 Notes
       
     </span>
   </a>
@@ -2126,23 +2383,210 @@
   
 
 
-  <h1>Overview</h1>
-
-<h3 id="challanges">Challanges</h3>
+<h1 id="machine-dm"><strong>Machine-DM</strong></h1>
+<p>The <code>MachineDM</code> class provides the main interface for configuring and executing the <strong>Machine-DM</strong> framework. It combines multi-objective optimization with machine learning models to support machine-based decision-making in interactive multi-criteria decision-making (iMCDM).</p>
+<p>The class allows users to specify the optimization problem, preference-related parameters, multi-objective optimization algorithm, and machine-learning configuration.</p>
+<h2 id="class-signature">📝 <strong>Class Signature</strong></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">MachineDM</span><span class="p">(</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">problem</span><span class="p">:</span> <span class="n">Any</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">Delta</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">Alpha</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">ref_point</span><span class="p">:</span> <span class="n">Any</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">file_path</span><span class="p">:</span> <span class="n">Any</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="n">MOO_algo</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;nsga3&quot;</span><span class="p">,</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="n">n_gen</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">200</span><span class="p">,</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="n">pop_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1000</span><span class="p">,</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n">parts</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">7</span><span class="p">,</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">epochs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">200</span><span class="p">,</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n">batch_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">32</span><span class="p">,</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">hidden_layers</span><span class="p">:</span> <span class="n">Any</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="n">learn_rate</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.001</span><span class="p">,</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="n">l2_reg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0001</span><span class="p">,</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    <span class="n">RNG</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">42</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="p">)</span>
+</code></pre></div>
+<h2 id="input-parameters">📥 <strong>Input Parameters</strong></h2>
 <ul>
-<li>
-<p><strong>Human-in-loop</strong></p>
-</li>
-<li>
-<p><strong>Non-unique preferences</strong></p>
-</li>
-<li>
-<p><strong>Non-unique scalarization</strong></p>
-</li>
+<li>🎯 Problem and Preference Parameters</li>
 </ul>
-<h3 id="emulating-human-preferences">Emulating Human Preferences</h3>
-<p><img alt="Neural Network Structure" src="../../assets/images/Bench-iMCDM%20Outline.png" width="800" /></p>
-<h3 id="pre-trained-anns">Pre-trained ANNs</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th style="text-align: right;">Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>problem</code></td>
+<td><code>Any \| None</code></td>
+<td style="text-align: right;"><code>None</code></td>
+<td>Multi-objective optimization problem supplied to Machine-DM.</td>
+</tr>
+<tr>
+<td><code>Delta</code></td>
+<td><code>float</code></td>
+<td style="text-align: right;"><code>0.1</code></td>
+<td>Preference-related parameter controlling the tolerance or relaxation associated with objective classification.</td>
+</tr>
+<tr>
+<td><code>Alpha</code></td>
+<td><code>float</code></td>
+<td style="text-align: right;"><code>0.1</code></td>
+<td>Preference-related parameter used by the Machine-DM framework.</td>
+</tr>
+<tr>
+<td><code>ref_point</code></td>
+<td><code>Any \| None</code></td>
+<td style="text-align: right;"><code>None</code></td>
+<td>Reference point supplied for the optimization or preference-learning procedure.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>⚙️ Optimization Parameters</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th style="text-align: right;">Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MOO_algo</code></td>
+<td><code>str</code></td>
+<td style="text-align: right;"><code>"nsga3"</code></td>
+<td>Multi-objective optimization algorithm used to generate solutions.</td>
+</tr>
+<tr>
+<td><code>n_gen</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>200</code></td>
+<td>Number of generations used by the optimization algorithm.</td>
+</tr>
+<tr>
+<td><code>pop_size</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>1000</code></td>
+<td>Population size used during optimization.</td>
+</tr>
+<tr>
+<td><code>parts</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>7</code></td>
+<td>Number of partitions used in the reference-direction or population-generation configuration.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>🧠 Machine-Learning Parameters</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th style="text-align: right;">Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>file_path</code></td>
+<td><code>Any \| None</code></td>
+<td style="text-align: right;"><code>None</code></td>
+<td>Path to the file containing pre-trained model data or other required model resources.</td>
+</tr>
+<tr>
+<td><code>epochs</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>200</code></td>
+<td>Number of training epochs for the machine-learning models.</td>
+</tr>
+<tr>
+<td><code>batch_size</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>32</code></td>
+<td>Number of samples processed in each training batch.</td>
+</tr>
+<tr>
+<td><code>hidden_layers</code></td>
+<td><code>Any \| None</code></td>
+<td style="text-align: right;"><code>None</code></td>
+<td>Configuration specifying the hidden-layer architecture of the neural network.</td>
+</tr>
+<tr>
+<td><code>learn_rate</code></td>
+<td><code>float</code></td>
+<td style="text-align: right;"><code>0.001</code></td>
+<td>Learning rate used during neural-network training.</td>
+</tr>
+<tr>
+<td><code>l2_reg</code></td>
+<td><code>float</code></td>
+<td style="text-align: right;"><code>0.0001</code></td>
+<td>L2 regularization coefficient used to control model complexity and reduce overfitting.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>🔢 Reproducibility Parameter</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th style="text-align: right;">Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RNG</code></td>
+<td><code>int</code></td>
+<td style="text-align: right;"><code>42</code></td>
+<td>Random seed used to control stochastic operations and improve reproducibility.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="creating-a-machine-dm-object">🚀 <strong>Creating a Machine-DM Object</strong></h2>
+<p>The following example illustrates how to initialize a <code>MachineDM</code> object:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm</span><span class="w"> </span><span class="kn">import</span> <span class="n">MachineDM</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">machdm</span> <span class="o">=</span> <span class="n">MachineDM</span><span class="p">(</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">problem</span><span class="o">=</span><span class="n">problem</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">Delta</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">Alpha</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">ref_point</span><span class="o">=</span><span class="n">ref_point</span><span class="p">,</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">MOO_algo</span><span class="o">=</span><span class="s2">&quot;nsga3&quot;</span><span class="p">,</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">n_gen</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">pop_size</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">parts</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="n">epochs</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="n">batch_size</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>    <span class="n">hidden_layers</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>    <span class="n">learn_rate</span><span class="o">=</span><span class="mf">0.001</span><span class="p">,</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    <span class="n">l2_reg</span><span class="o">=</span><span class="mf">0.0001</span><span class="p">,</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="n">RNG</span><span class="o">=</span><span class="mi">42</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="p">)</span>
+</code></pre></div>
+<p>Users can modify these parameters according to the characteristics of the optimization problem and the desired machine-learning configuration. Parameters with default values can be omitted when the default configuration is appropriate.</p>
+<h2 id="notes">💡 <strong>Notes</strong></h2>
+<ul>
+<li>The <code>problem</code> parameter specifies the optimization problem on which Machine-DM operates.</li>
+<li>The <code>MOO_algo</code>, <code>n_gen</code>, and <code>pop_size</code> parameters control the multi-objective optimization configuration.</li>
+<li>The machine-learning parameters control the neural-network architecture and training process.</li>
+<li>The <code>file_path</code> parameter can be used when model resources are supplied through external files.</li>
+<li>The <code>RNG</code> parameter supports reproducible computational experiments.</li>
+</ul>
+<p><strong>Note:</strong> The exact mathematical roles of <code>Delta</code> and <code>Alpha</code>, the accepted values of <code>MOO_algo</code>, the expected format of <code>ref_point</code> and <code>file_path</code>, and the structure of <code>hidden_layers</code> should be specified according to the class implementation.</p>
 
 
 
@@ -2195,13 +2639,13 @@
         
         
           
-          <a href="../class_predictor/" class="md-footer__link md-footer__link--next" aria-label="Next: Class Predictor ANN">
+          <a href="../pareto_analyser/" class="md-footer__link md-footer__link--next" aria-label="Next: Data Generation">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Class Predictor ANN
+                Data Generation
               </div>
             </div>
             <div class="md-footer__button md-icon">

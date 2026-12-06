@@ -9,10 +9,6 @@
          <lastmod>2026-12-06</lastmod>
     </url>
     <url>
-         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/</loc>
-         <lastmod>2026-12-06</lastmod>
-    </url>
-    <url>
          <loc>https://deepanshuIITM.github.io/pyMachDM/bench-imcdm/metrics/</loc>
          <lastmod>2026-12-06</lastmod>
     </url>
@@ -117,6 +113,10 @@
          <lastmod>2026-12-06</lastmod>
     </url>
     <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/mach-dm/pareto_analyser/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
          <loc>https://deepanshuIITM.github.io/pyMachDM/mach-dm/preference_evaluator/</loc>
          <lastmod>2026-12-06</lastmod>
     </url>
@@ -138,6 +138,30 @@
     </url>
     <url>
          <loc>https://deepanshuIITM.github.io/pyMachDM/tutorials/tutorials/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/2d_viz/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/3d_viz/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/overview/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/pcp/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/rad_viz/</loc>
+         <lastmod>2026-12-06</lastmod>
+    </url>
+    <url>
+         <loc>https://deepanshuIITM.github.io/pyMachDM/visualization/t_sne/</loc>
          <lastmod>2026-12-06</lastmod>
     </url>
 </urlset>
