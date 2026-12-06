@@ -1,4 +1,4 @@
-# 🧩 Benchmark Optimization Problems
+# 🧩 **Benchmark Optimization Problems**
 
 This page presents the mathematical formulations of the benchmark optimization problems implemented in `pyMachDM`. The formulations are derived directly from the corresponding Python problem classes.
 
@@ -8,7 +8,34 @@ All problems are expressed as minimization problems. Unless otherwise stated, in
 g_j(\mathbf{x})\leq 0.
 \]
 
-## 📚 Benchmark Summary
+##📊 **Problem Dimensions**
+
+The following table summarizes the number of decision variables, objectives, and inequality constraints for each problem formulation. Repeated instances are listed separately where they have distinct benchmark IDs.
+
+| Benchmark ID(s) | Problem | Decision variables | Objectives | Inequality constraints |
+|---|---|---:|---:|---:|
+| MDMP01 | Welded Beam | 4 | 2 | 4 |
+| MDMP02 | OSY | 6 | 2 | 6 |
+| MDMP03 | ZDT2-POW | 5 | 2 | 0 |
+| MDMP04 | ZDT3 | 5 | 2 | 0 |
+| MDMP05–MDMP06 | WAVY | 5 | 2 | 0 |
+| MDMP07–MDMP08 | Car Side Impact | 7 | 3 | 10 |
+| MDMP09 | FLOWER | 2 | 3 | 0 |
+| MDMP10–MDMP11 | DTLZ7 | 5 | 3 | 0 |
+| MDMP12–MDMP13 | MW8 | 15 (default) | 3 | 1 |
+| MDMP14 | WAVY | 5 | 3 | 0 |
+| MDMP15 | FLOW | 5 | 3 | 1 |
+| MDMP16–MDMP17 | DPF4 | 2 | 4 | 1 |
+| MDMP18–MDMP19 | RIVER | 2 | 4 | 0 |
+| MDMP20–MDMP21 | C2-DTLZ2 | 10 | 5 | 1 |
+| MDMP22 | Knee | 8 | 5 | 0 |
+| MDMP23–MDMP24 | WATER | 3 | 5 | 7 |
+| MDMP25–MDMP26 | Clutch-Brake | 5 | 5 | 16 |
+| MDMP27–MDMP28 | NIMBUS Benchmark | 2 | 6 | 0 |
+| MDMP29 | DTLZ2 | 10 | 8 | 0 |
+
+
+##📚 **Benchmark Summary**
 
 The following table maps the 29 benchmark IDs to their corresponding problem classes, problem descriptions, and pre-trained ANN files. Different instances of the same problem may use different pre-trained ANN files.
 
@@ -44,35 +71,9 @@ The following table maps the 29 benchmark IDs to their corresponding problem cla
 | MDMP28 | `NIMBUS_Bench` | NIMBUS benchmark problem (instance 2) | `28.NIMBUS_Bench_MachineDM.joblib` |
 | MDMP29 | `DTLZ2_8obj` | DTLZ2 benchmark problem (8 objectives) | `29.DTLZ2_8Obj_MachineDM.joblib` |
 
-## 📊 Problem Dimensions
-
-The following table summarizes the number of decision variables, objectives, and inequality constraints for each problem formulation. Repeated instances are listed separately where they have distinct benchmark IDs.
-
-| Benchmark ID(s) | Problem | Decision variables | Objectives | Inequality constraints |
-|---|---|---:|---:|---:|
-| MDMP01 | Welded Beam | 4 | 2 | 4 |
-| MDMP02 | OSY | 6 | 2 | 6 |
-| MDMP03 | ZDT2-POW | 5 | 2 | 0 |
-| MDMP04 | ZDT3 | 5 | 2 | 0 |
-| MDMP05–MDMP06 | WAVY | 5 | 2 | 0 |
-| MDMP07–MDMP08 | Car Side Impact | 7 | 3 | 10 |
-| MDMP09 | FLOWER | 2 | 3 | 0 |
-| MDMP10–MDMP11 | DTLZ7 | 5 | 3 | 0 |
-| MDMP12–MDMP13 | MW8 | 15 (default) | 3 | 1 |
-| MDMP14 | WAVY | 5 | 3 | 0 |
-| MDMP15 | FLOW | 5 | 3 | 1 |
-| MDMP16–MDMP17 | DPF4 | 2 | 4 | 1 |
-| MDMP18–MDMP19 | RIVER | 2 | 4 | 0 |
-| MDMP20–MDMP21 | C2-DTLZ2 | 10 | 5 | 1 |
-| MDMP22 | Knee | 8 | 5 | 0 |
-| MDMP23–MDMP24 | WATER | 3 | 5 | 7 |
-| MDMP25–MDMP26 | Clutch-Brake | 5 | 5 | 16 |
-| MDMP27–MDMP28 | NIMBUS Benchmark | 2 | 6 | 0 |
-| MDMP29 | DTLZ2 | 10 | 8 | 0 |
-
 ---
 
-## 1. 🔩 **Welded Beam: Two-Objective Problem**
+###1. 🔩 **Welded Beam: Two-Objective Problem**
 
 **Benchmark ID:** MDMP01
 
@@ -150,7 +151,7 @@ g_4(\mathbf{x})&=6000-P_c\leq0.
 
 ---
 
-## 2. 🎯 **OSY: Two-Objective Problem**
+###2. 🎯 **OSY: Two-Objective Problem**
 
 **Benchmark ID:** MDMP02
 
@@ -207,7 +208,7 @@ g_6(\mathbf{x})&=\frac{4-(x_4-3)^2-x_5}{4}\leq0.
 
 ---
 
-## 3. 📉 **ZDT2-POW: Two-Objective Problem**
+###3. 📉 **ZDT2-POW: Two-Objective Problem**
 
 **Benchmark ID:** MDMP03
 
@@ -258,7 +259,7 @@ g(\mathbf{x})-
 
 ---
 
-## 4. 🌐 **ZDT3: Two-Objective Problem**
+###4. 🌐 **ZDT3: Two-Objective Problem**
 
 **Benchmark ID:** MDMP04
 
@@ -302,7 +303,7 @@ h(\mathbf{x})&=
 
 ---
 
-## 5. 🌊 **WAVY: Two-Objective Problem**
+###5. 🌊 **WAVY: Two-Objective Problem**
 
 **Benchmark IDs:** MDMP05 and MDMP06
 
@@ -348,7 +349,7 @@ g(\mathbf{x})=
 
 ---
 
-## 6. 🚘 **Car Side Impact: Three-Objective Problem**
+###6. 🚘 **Car Side Impact: Three-Objective Problem**
 
 **Benchmark IDs:** MDMP07 and MDMP08
 
@@ -455,7 +456,7 @@ g_{10}(\mathbf{x})={}&
 
 ---
 
-## 7. 🌸 **FLOWER: Three-Objective Problem**
+###7. 🌸 **FLOWER: Three-Objective Problem**
 
 **Benchmark ID:** MDMP09
 
@@ -500,7 +501,7 @@ g(\mathbf{x})=
 
 ---
 
-## 8. 📊 **DTLZ7: Three-Objective Problem**
+###8. 📊 **DTLZ7: Three-Objective Problem**
 
 **Benchmark IDs:** MDMP10 and MDMP11
 
@@ -555,7 +556,7 @@ h(\mathbf{x})=
 
 ---
 
-## 9. 🌐 **MW8: Three-Objective Problem**
+###9. 🌐 **MW8: Three-Objective Problem**
 
 **Benchmark IDs:** MDMP12 and MDMP13
 
@@ -649,7 +650,7 @@ R(\mathbf{x})^2-B(\mathbf{x})^2
 
 ---
 
-## 10. 🌊 **WAVY: Three-Objective Problem**
+###10. 🌊 **WAVY: Three-Objective Problem**
 
 **Benchmark ID:** MDMP14
 
@@ -694,7 +695,7 @@ g(\mathbf{x})=
 
 ---
 
-## 11. 🌊 **FLOW: Three-Objective Problem**
+###11. 🌊 **FLOW: Three-Objective Problem**
 
 **Benchmark ID:** MDMP15
 
@@ -744,7 +745,7 @@ g_1(\mathbf{x})=x_1+x_2-1\leq0.
 
 ---
 
-## 12. 📍 **DPF4: Four-Objective Problem**
+###12. 📍 **DPF4: Four-Objective Problem**
 
 **Benchmark IDs:** MDMP16 and MDMP17
 
@@ -802,7 +803,7 @@ g(\mathbf{x})=g_1(\mathbf{x})g_2(\mathbf{x})\leq0.
 
 ---
 
-## 13. 🌊 **RIVER: Four-Objective Problem**
+###13. 🌊 **RIVER: Four-Objective Problem**
 
 **Benchmark IDs:** MDMP18 and MDMP19
 
@@ -847,7 +848,7 @@ The two benchmark IDs correspond to separate instances of the RIVER problem.
 
 ---
 
-## 14. 🌐 **C2-DTLZ2: Five-Objective Problem**
+###14. 🌐 **C2-DTLZ2: Five-Objective Problem**
 
 **Benchmark IDs:** MDMP20 and MDMP21
 
@@ -926,7 +927,7 @@ g_1(\mathbf{x})=\min\{&
 
 ---
 
-## 15. 🦵 **Knee: Five-Objective Problem**
+###15. 🦵 **Knee: Five-Objective Problem**
 
 **Benchmark ID:** MDMP22
 
@@ -996,7 +997,7 @@ g(\mathbf{x})&=1+\frac{9}{6}\sum_{i=5}^{8}x_i.
 
 ---
 
-## 16. 💧 **WATER: Five-Objective Problem**
+###16. 💧 **WATER: Five-Objective Problem**
 
 **Benchmark IDs:** MDMP23 and MDMP24
 
@@ -1073,7 +1074,7 @@ g_7(\mathbf{x})
 
 ---
 
-## 17. ⚙️ **Clutch-Brake: Five-Objective Problem**
+###17. ⚙️ **Clutch-Brake: Five-Objective Problem**
 
 **Benchmark IDs:** MDMP25 and MDMP26
 
@@ -1168,7 +1169,7 @@ g_{16}(\mathbf{x})&=x_4-F_{\max}\leq0.
 
 ---
 
-## 18. 🧭 **NIMBUS Benchmark: Six-Objective Problem**
+###18. 🧭 **NIMBUS Benchmark: Six-Objective Problem**
 
 **Benchmark IDs:** MDMP27 and MDMP28
 
@@ -1207,7 +1208,7 @@ The two benchmark IDs correspond to separate instances of the NIMBUS benchmark p
 
 ---
 
-## 19. 🌐 **DTLZ2: Eight-Objective Problem**
+###19. 🌐 **DTLZ2: Eight-Objective Problem**
 
 **Benchmark ID:** MDMP29
 
@@ -1279,7 +1280,7 @@ and the angular variables
 
 ---
 
-## ⚠️ **Implementation Notes**
+###⚠️ **Implementation Notes**
 
 1. **Benchmark instances:** MDMP05–MDMP06, MDMP07–MDMP08, MDMP10–MDMP13, MDMP16–MDMP21, and MDMP23–MDMP28 refer to separate instances of the corresponding problem formulations. Each benchmark ID has its own pre-trained ANN file.
 
