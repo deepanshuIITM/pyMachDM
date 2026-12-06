@@ -2,7 +2,7 @@
 
 import numpy as np
 from pymachdm import run_machdm
-from pymachdm.problems.problem_factory import (WATER, Welded_Beam, OSY_2Obj, FLOWER_3Obj, MW8_Problem, Car_Side, C2DTLZ2_5Obj, Clutch_Brake,
+from pymachdm.problems.problem_factory import (WATER, WAVY_2Obj, Welded_Beam, OSY_2Obj, FLOWER_3Obj, MW8_Problem, Car_Side, C2DTLZ2_5Obj, Clutch_Brake,
                                                DTLZ7, FLOW_3Obj, C2DTLZ2_5Obj, River, DPF4_Example, Clutch_Brake)
 from pymachdm.plots import plot_scatter_3D
 from pymachdm.plots import plot_2D
@@ -13,11 +13,11 @@ from pymachdm.plots.plot_tsne import plot_tsne_highD
 ## Running Machine-DM
 
 # Start Point
-Start_X = np.array([50, 50])
+Start_X = np.array([0.35,0.35])
 
 # Select interactive MCDM method
 # methods = ["guess", "stom", "stem", "nimbus", "mod_guess"]
-methods = ["nimbus"]
+methods = ["mod_guess"]
 
 highD_plot_method = ["pcp", "tsne", "radviz"]
 # highD_plot_method = ["pcp"]
@@ -34,7 +34,7 @@ for method in methods:
     print(f"{'='*55}")
 
     results = run_machdm(
-        problem_name="dpf4_ex2",
+        problem_name="river_ex2",
         method=method,
         x_start=Start_X,
         n_iter=15,
@@ -74,11 +74,11 @@ for method in methods:
 
     elif results["F"].shape[1] >= 4:
         if "pcp" in highD_plot_method:
-            plot_pcp_highD(MachDM, results["F0"], results["SubF"], results["F"], figsize=(6, 6))
+            plot_pcp_highD(MachDM, results["F0"], results["SubF"], results["F"], figsize=(4, 2.5))
         if "tsne" in highD_plot_method:
-            plot_tsne_highD(MachDM, results["F0"], results["SubF"], [], figsize=(6, 6), perplexity=30, random_state=42, learning_rate="auto", n_iter=1000)
+            plot_tsne_highD(MachDM, results["F0"], results["SubF"], [], figsize=(4, 4), perplexity=30, random_state=42, learning_rate="auto", n_iter=1000)
         if "radviz" in highD_plot_method:
-            plot_radviz_highD(MachDM, results["F0"], results["SubF"], [], figsize=(6, 6))
+            plot_radviz_highD(MachDM, results["F0"], results["SubF"], [], figsize=(4, 4))
 
 print("\nAll Machine-DM methods completed.")
 

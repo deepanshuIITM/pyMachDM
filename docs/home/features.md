@@ -63,15 +63,15 @@
 
 <div class="grid card" markdown>
 <div class="grid cards" markdown>
--   [📊 <span style="color: inherit !important;">  **Visualization**</span>](../visualization.md)
+-   [📊 <span style="color: inherit !important;">  **Visualization**</span>](../visualization/overview.md.md)
 
     ---
 
     Visualization methods:
 
-    * [Two-dimensional](../visualization.md/#bi-objective-problems)
-    * [Three-dimensional](../visualization.md/#three-objective-problems)
-    * [More than three-dimensional](../visualization.md/#many-objective-problems)
+    * [Two-dimensional](../visualization/2d_viz.md)
+    * [Three-dimensional](../visualization/3d_viz.md)
+    * [More than three-dimensional](../visualization/pcp.md)
 </div>
 <div class="grid cards" markdown>
 -   [🎓 <span style="color: inherit !important;"> **Tutorial**</span>](../tutorials/tutorials.md)

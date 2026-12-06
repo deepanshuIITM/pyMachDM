@@ -28,5 +28,5 @@ Class Predictor ML ($\mathcal{F}_{CL}$) takes Pareto-optimal solution $(\mathbf{
 
 ----
 
-### ANN1 Architecture
+### ANN1 Architecture 
 

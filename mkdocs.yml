@@ -112,6 +112,7 @@ nav:
       
   - Machine-DM: 
       - Overview: mach-dm/machdm.md
+      - Data Generation: mach-dm/pareto_analyser.md
       - Class Predictor ANN: mach-dm/class_predictor.md
       - Parameter Predictor ANN: mach-dm/parameter_predictor.md
       - Preference Evaluator Metric: mach-dm/preference_evaluator.md
@@ -124,7 +125,13 @@ nav:
       - Pretrained ANNs: bench-imcdm/pretrained.md
       - Performance Metrics: bench-imcdm/metrics.md
 
-  - Visualization: visualization.md
+  - Visualization: 
+      - Overview: visualization/overview.md
+      - 2D Plot: visualization/2d_viz.md
+      - 3D Plot: visualization/3d_viz.md
+      - Parallel Coordinates Plot: visualization/pcp.md
+      - t-SNE Plot: visualization/t_sne.md
+      - RadViz Plot: visualization/rad_viz.md
 
   - Tutorials: 
       - Overview: tutorials/tutorials.md
