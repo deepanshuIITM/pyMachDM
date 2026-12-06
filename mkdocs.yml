@@ -104,6 +104,7 @@ nav:
           - Intermediate Solutions: imcdm/preferences/intermediate_solns.md
       - Scalarization Methods: imcdm/scalarization.md
       - iMCDM Methods:
+          - Start Point: imcdm/methods/start_point.md
           - GUESS: imcdm/methods/guess.md
           - STEM: imcdm/methods/stem.md
           - STOM: imcdm/methods/stom.md
@@ -125,9 +126,9 @@ nav:
 
   - Visualization: visualization.md
 
-  # - Tutorials: 
-  #     - Overview: tutorials/tutorials.md
-  #     - Core Idea: tutorials/core_idea.md
-  #     - Demo: tutorials/demo.md
-  #     - Live Script: tutorials/live_script.md
+  - Tutorials: 
+      - Overview: tutorials/tutorials.md
+      - Core Idea: tutorials/core_idea.md
+      - Demo: tutorials/demo.md
+      - Live Script: tutorials/live_script.md
   - References: references.md

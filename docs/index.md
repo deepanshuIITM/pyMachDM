@@ -22,7 +22,7 @@
 
 ![pyMachDM Outline](assets/images/MachDM_Outline.png){ width="1500"}
 
-**Fig. Outline of Machine Learning-Based Decision-Makers**
+**Fig.: Outline of Machine Learning-Based Decision-Makers**
 
 ---
 

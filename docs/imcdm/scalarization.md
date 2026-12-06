@@ -1,4 +1,6 @@
-### Weighted-sum
+# **Scalarization Approaches**
+
+## **Weighted-sum**
 
 * **Mathematical Formulation:**
 
@@ -6,7 +8,7 @@
 
 * **Description:** Condenses multi-dimensional objectives into a single scalar score by multiplying each objective by an assigned weight ($w_i$). It is simple to compute but completely fails to identify or reach optimal solutions located in non-convex regions of the Pareto front.
 
-### Tchebycheff
+## **Tchebycheff**
 
 * **Mathematical Formulation:**
 
@@ -14,7 +16,7 @@
 
 * **Description:** Minimizes the maximum weighted distance between a solution and a theoretical ideal reference point ($\mathbf{z}^*$). While it can find solutions along any non-convex Pareto shape, its strict geometric boundaries can occasionally yield weakly Pareto-optimal points.
 
-### ASF 
+## **Achievement Scalarization Function**
 
 * **Mathematical Formulation:**
 
@@ -22,7 +24,7 @@
 
 * **Description:** A flexible variation of the Tchebycheff metric that replaces the absolute ideal bounds with an arbitrary, user-defined aspiration target ($\mathbf{\hat{z}}$). If the target is unfeasible, it finds the closest available alternative; if the target is easily reached, it continues to optimize past it.
 
-### AASF 
+## **Augmented Achievement Scalarization Function** 
 
 * **Mathematical Formulation:**
 
