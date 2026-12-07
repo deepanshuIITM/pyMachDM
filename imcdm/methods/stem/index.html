@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://deepanshuIITM.github.io/pyMachDM/imcdm/methods/stem/">
       
       
-        <link rel="prev" href="../guess/">
+        <link rel="prev" href="../mod_guess/">
       
       
         <link rel="next" href="../stom/">
@@ -1227,6 +1227,34 @@
     
   
     GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mod_guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modified GUESS
   
 
     
@@ -2671,19 +2699,64 @@
 <h2 id="return-values">📤 <strong>Return Values</strong></h2>
 <p>The function returns a tuple containing nine outputs:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">result_1</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">result_5</span><span class="p">,</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">result_6</span><span class="p">,</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">result_7</span><span class="p">,</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">result_8</span><span class="p">,</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">result_9</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">STEM_SubProb_X</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">STEM_SubProb_F</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">STEM_SubProb_G</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">I2</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="p">)</span> <span class="o">=</span> <span class="n">STEM_SubProblem</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
 </code></pre></div>
-<p>The returned values contain the optimization results and associated solution information generated during the STEM subproblem execution.</p>
-<p><strong>Note:</strong> The exact meaning and ordering of the nine return values should be confirmed from the function implementation.</p>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>STEM_SubProb_X</code></td>
+<td>Decision-variable vectors of the solutions obtained from the STEM subproblem.</td>
+</tr>
+<tr>
+<td><code>STEM_SubProb_F</code></td>
+<td>Objective-function values corresponding to the returned solutions.</td>
+</tr>
+<tr>
+<td><code>STEM_SubProb_G</code></td>
+<td>Constraint-function values corresponding to the returned solutions.</td>
+</tr>
+<tr>
+<td><code>Class1</code></td>
+<td>First set of objective classifications predicted using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param1</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the first classification set.</td>
+</tr>
+<tr>
+<td><code>I1</code></td>
+<td>Dictionary mapping the objective classifications in the first set to their corresponding objective indices.</td>
+</tr>
+<tr>
+<td><code>Class2</code></td>
+<td>Second set of objective classifications predicted using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param2</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the second classification set.</td>
+</tr>
+<tr>
+<td><code>I2</code></td>
+<td>Dictionary mapping the objective classifications in the second set to their corresponding objective indices.</td>
+</tr>
+</tbody>
+</table>
+<p><code>STEM_SubProb_X</code>, <code>STEM_SubProb_F</code>, and <code>STEM_SubProb_G</code> represent the decision variables, objective values, and constraint values, respectively. The remaining outputs provide the predicted preference classifications and their associated parameters and objective-index mappings.</p>
 
 
 
@@ -2719,7 +2792,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../guess/" class="md-footer__link md-footer__link--prev" aria-label="Previous: GUESS">
+          <a href="../mod_guess/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Modified GUESS">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2729,7 +2802,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                GUESS
+                Modified GUESS
               </div>
             </div>
           </a>

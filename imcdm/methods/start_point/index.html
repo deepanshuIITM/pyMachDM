@@ -1338,6 +1338,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../mod_guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modified GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../stem/" class="md-nav__link">
         
   
@@ -2575,10 +2603,10 @@
 
 
 <h1 id="common-starting-point"><strong>Common Starting Point</strong></h1>
-<p>The <code>GUESS_Start_Point()</code> function generates the initial set of solutions used to initialize the interactive MCDM process. It performs the initial optimization and prepares the solution information required by the subsequent iterations.</p>
-<p>This function is <strong>common to all interactive MCDM procedures</strong> implemented in pyMachDM, including GUESS, STEM, STOM, and NIMBUS. Therefore, the same starting-point generation procedure is used irrespective of the selected interactive MCDM method. Use <code>&lt;iMCDM_Name&gt;_Start_Point()</code> for a given iMCDM method.</p>
+<p>The <code>&lt;iMCDM_Name&gt;_Start_Point()</code> function generates the initial set of solutions used to initialize an interactive multi-criteria decision-making (MCDM) process. It performs the initial optimization and prepares the solution information required by subsequent decision-making iterations.</p>
+<p>This function is common to all interactive MCDM procedures implemented in pyMachDM, including GUESS, STEM, STOM, and NIMBUS. Therefore, the same starting-point generation procedure is used irrespective of the selected interactive MCDM method. The function name follows the convention <code>&lt;iMCDM_Name&gt;_Start_Point()</code>, where <code>&lt;iMCDM_Name&gt;</code> is replaced by the selected method name.</p>
 <h2 id="function-signature">📝 <strong>Function Signature</strong></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">GUESS_Start_Point</span><span class="p">(</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="o">&lt;</span><span class="n">iMCDM_Name</span><span class="o">&gt;</span><span class="n">_Start_Point</span><span class="p">(</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">problem</span><span class="p">,</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">Start_point_X</span><span class="p">,</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">pop_size</span><span class="p">,</span>
@@ -2592,7 +2620,8 @@
 <a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n">RNG</span>
 <a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="p">)</span>
 </code></pre></div>
-<h2 id="input-parameters"><strong>📥 Input Parameters</strong></h2>
+<p>For example, the corresponding function names are <code>GUESS_Start_Point()</code>, <code>STEM_Start_Point()</code>, <code>STOM_Start_Point()</code>, and <code>NIMBUS_Start_Point()</code>.</p>
+<h2 id="input-parameters">📥 <strong>Input Parameters</strong></h2>
 <table>
 <thead>
 <tr>
@@ -2647,7 +2676,8 @@
 </tr>
 </tbody>
 </table>
-<h2 id="calling-the-function"><strong>🚀 Calling the Function</strong></h2>
+<h2 id="calling-the-function">🚀 <strong>Calling the Function</strong></h2>
+<p>The following example illustrates the initialization procedure using GUESS. Replace <code>GUESS</code> with <code>STEM</code>, <code>STOM</code>, or <code>NIMBUS</code> to use the corresponding starting-point function.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">Start_Point</span> <span class="o">=</span> <span class="n">GUESS_Start_Point</span><span class="p">(</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">problem</span><span class="o">=</span><span class="n">problem</span><span class="p">,</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">Start_point_X</span><span class="o">=</span><span class="n">Start_X</span><span class="p">,</span>
@@ -2662,21 +2692,42 @@
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    <span class="n">RNG</span><span class="o">=</span><span class="n">RNG</span>
 <a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="p">)</span>
 </code></pre></div>
-<h2 id="return-values"><strong>📤 Return Values</strong></h2>
-<p>The function returns a tuple containing eight outputs:</p>
+<h2 id="return-values">📤 <strong>Return Values</strong></h2>
+<p>The starting-point function returns either eight or nine outputs, depending on the selected interactive MCDM procedure.</p>
+<ul>
+<li><strong>GUESS and STOM</strong></li>
+</ul>
+<p>The GUESS and STOM starting-point functions return eight outputs:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">result_1</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">result_5</span><span class="p">,</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">result_6</span><span class="p">,</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">result_7</span><span class="p">,</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">result_8</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">)</span> <span class="o">=</span> <span class="n">GUESS_Start_Point</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">Subprob_X</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">Subprob_F</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">I2</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">)</span> <span class="o">=</span> <span class="o">&lt;</span><span class="n">iMCDM_Name</span><span class="o">&gt;</span><span class="n">_Start_Point</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
 </code></pre></div>
-<p>These outputs contain the initial optimization and solution information required by the subsequent interactive decision-making iterations.</p>
-<p><strong>Note:</strong> <code>GUESS_Start_Point()</code> is a common initialization routine. Its name reflects its original implementation, but it is not exclusive to the GUESS procedure.</p>
+<ul>
+<li><strong>STEM and NIMBUS</strong></li>
+</ul>
+<p>The STEM and NIMBUS starting-point functions return nine outputs. The constraint-function values are included as the third output:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">(</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">Subprob_X</span><span class="p">,</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">Subprob_F</span><span class="p">,</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">Subprob_G</span><span class="p">,</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">I2</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="p">)</span> <span class="o">=</span> <span class="o">&lt;</span><span class="n">iMCDM_Name</span><span class="o">&gt;</span><span class="n">_Start_Point</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
+</code></pre></div>
+<p>For STEM and NIMBUS, <code>Subprob_X</code>, <code>Subprob_F</code>, and <code>Subprob_G</code> correspond to the decision-variable vectors, objective-function values, and constraint-function values, respectively.</p>
+<p>The remaining outputs contain the predicted objective classifications, associated preference-related parameters, and objective-index mappings required by subsequent interactive decision-making iterations.</p>
+<p><strong>Note:</strong> <code>GUESS_Start_Point()</code> is the original function name, but the starting-point generation procedure is common to all four interactive MCDM methods. Use the corresponding <code>&lt;iMCDM_Name&gt;_Start_Point()</code> function for the selected method.</p>
 
 
 

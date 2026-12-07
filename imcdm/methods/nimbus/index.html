@@ -1247,6 +1247,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../mod_guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modified GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../stem/" class="md-nav__link">
         
   
@@ -1385,10 +1413,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#function-calling" class="md-nav__link">
+  <a href="#calling-the-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🚀 Function Calling
+        🚀 Calling the Function
       
     </span>
   </a>
@@ -1403,67 +1431,6 @@
       
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#nimbus-intermediate-solutions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        NIMBUS Intermediate Solutions
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="NIMBUS Intermediate Solutions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#function-signature_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📝 Function Signature
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#input-parameters_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📥 Input Parameters
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#function-calling_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🚀 Function Calling
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#return-values_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📤 Return Values
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -2594,10 +2561,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#function-calling" class="md-nav__link">
+  <a href="#calling-the-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🚀 Function Calling
+        🚀 Calling the Function
       
     </span>
   </a>
@@ -2612,67 +2579,6 @@
       
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#nimbus-intermediate-solutions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        NIMBUS Intermediate Solutions
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="NIMBUS Intermediate Solutions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#function-signature_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📝 Function Signature
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#input-parameters_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📥 Input Parameters
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#function-calling_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🚀 Function Calling
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#return-values_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📤 Return Values
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -2697,9 +2603,9 @@
 
 
 <h1 id="nimbus-subproblem"><strong>NIMBUS Subproblem</strong></h1>
-<p>The <code>NIMBUS_SubProblem()</code> function executes the optimization subproblem associated with the NIMBUS interactive MCDM procedure. It uses the current solutions, objective classifications, decision-maker preferences, problem-specific bounding information, and trained artificial neural networks to guide the search toward preferred regions of the objective space.</p>
-<h3 id="function-signature">📝 <strong>Function Signature</strong></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">NIMBUS_SubProblem</span><span class="p">(</span>
+<p>The <code>NIM_SubProblem()</code> function executes the optimization subproblem associated with the NIMBUS interactive multi-criteria decision-making (MCDM) procedure. It uses the current solutions, objective classifications, preference-related parameters, ideal and nadir points, and trained artificial neural networks to guide the evolutionary search toward solutions that reflect the decision-maker's preferences.</p>
+<h2 id="function-signature">📝 <strong>Function Signature</strong></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">NIM_SubProblem</span><span class="p">(</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">problem</span><span class="p">,</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">pop_size</span><span class="p">,</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">n_gen</span><span class="p">,</span>
@@ -2714,7 +2620,7 @@
 <a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">RNG</span>
 <a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">)</span>
 </code></pre></div>
-<h3 id="input-parameters">📥 <strong>Input Parameters</strong></h3>
+<h2 id="input-parameters">📥 <strong>Input Parameters</strong></h2>
 <table>
 <thead>
 <tr>
@@ -2741,7 +2647,7 @@
 </tr>
 <tr>
 <td><code>NIM_Start_F</code></td>
-<td>Objective vectors corresponding to the starting solutions.</td>
+<td>Objective-function values corresponding to the starting solutions.</td>
 </tr>
 <tr>
 <td><code>parameters</code></td>
@@ -2765,7 +2671,7 @@
 </tr>
 <tr>
 <td><code>ANN_2</code></td>
-<td>Trained artificial neural network used for preference-related prediction.</td>
+<td>Trained artificial neural network used for preference-related parameter prediction.</td>
 </tr>
 <tr>
 <td><code>RNG</code></td>
@@ -2773,13 +2679,13 @@
 </tr>
 </tbody>
 </table>
-<h3 id="function-calling">🚀 <strong>Function Calling</strong></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">result</span> <span class="o">=</span> <span class="n">NIMBUS_SubProblem</span><span class="p">(</span>
+<h2 id="calling-the-function">🚀 <strong>Calling the Function</strong></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">result</span> <span class="o">=</span> <span class="n">NIM_SubProblem</span><span class="p">(</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">problem</span><span class="o">=</span><span class="n">problem</span><span class="p">,</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">pop_size</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">n_gen</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">NIM_Start_X</span><span class="o">=</span><span class="n">Start_X</span><span class="p">,</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">NIM_Start_F</span><span class="o">=</span><span class="n">Start_F</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">NIM_Start_X</span><span class="o">=</span><span class="n">NIM_Start_X</span><span class="p">,</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">NIM_Start_F</span><span class="o">=</span><span class="n">NIM_Start_F</span><span class="p">,</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">parameters</span><span class="o">=</span><span class="n">parameters</span><span class="p">,</span>
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">I</span><span class="o">=</span><span class="n">I</span><span class="p">,</span>
 <a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">ideal_point</span><span class="o">=</span><span class="n">ideal_point</span><span class="p">,</span>
@@ -2790,116 +2696,67 @@
 <a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="p">)</span>
 </code></pre></div>
 <p>Replace the example variables with the corresponding inputs from your optimization problem and NIMBUS configuration.</p>
-<h3 id="return-values">📤 <strong>Return Values</strong></h3>
+<h2 id="return-values">📤 <strong>Return Values</strong></h2>
 <p>The function returns a tuple containing nine outputs:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">result_1</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">result_5</span><span class="p">,</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">result_6</span><span class="p">,</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">result_7</span><span class="p">,</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">result_8</span><span class="p">,</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">result_9</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="p">)</span> <span class="o">=</span> <span class="n">NIMBUS_SubProblem</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">NIM_SubProb_X</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">NIM_SubProb_F</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">NIM_SubProb_G</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">I2</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="p">)</span> <span class="o">=</span> <span class="n">NIM_SubProblem</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
 </code></pre></div>
-<p>The returned values contain the optimization results and associated solution information generated during the NIMBUS subproblem execution.</p>
-<p><strong>Note:</strong> The exact meaning and ordering of the nine return values should be confirmed from the function implementation.</p>
-<h2 id="nimbus-intermediate-solutions"><strong>NIMBUS Intermediate Solutions</strong></h2>
-<p>The <code>NIMBUS_Intermediate()</code> function generates intermediate solutions for the NIMBUS interactive MCDM procedure. It uses the selected NIMBUS solutions as starting points and generates additional alternatives to facilitate the exploration of trade-offs between the preferred solutions.</p>
-<h3 id="function-signature_1">📝 <strong>Function Signature</strong></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">NIMBUS_Intermediate</span><span class="p">(</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">problem</span><span class="p">,</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">pop_size</span><span class="p">,</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">n_gen</span><span class="p">,</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="n">N_Soln</span><span class="p">,</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">NIM_Sol1_X</span><span class="p">,</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">NIM_Sol2_X</span><span class="p">,</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">ideal_point</span><span class="p">,</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">nadir_point</span><span class="p">,</span>
-<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">ANN_1</span><span class="p">,</span>
-<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>    <span class="n">ANN_2</span>
-<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="p">)</span>
-</code></pre></div>
-<h3 id="input-parameters_1">📥 <strong>Input Parameters</strong></h3>
 <table>
 <thead>
 <tr>
-<th>Parameter</th>
+<th>Output</th>
 <th>Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>problem</code></td>
-<td>Multi-objective optimization problem definition.</td>
+<td><code>NIM_SubProb_X</code></td>
+<td>Decision-variable vectors of the solutions obtained from the NIMBUS subproblem.</td>
 </tr>
 <tr>
-<td><code>pop_size</code></td>
-<td>Population size used by the evolutionary algorithm.</td>
+<td><code>NIM_SubProb_F</code></td>
+<td>Objective-function values corresponding to the returned solutions.</td>
 </tr>
 <tr>
-<td><code>n_gen</code></td>
-<td>Number of generations for the optimization process.</td>
+<td><code>NIM_SubProb_G</code></td>
+<td>Constraint-function values corresponding to the returned solutions.</td>
 </tr>
 <tr>
-<td><code>N_Soln</code></td>
-<td>Number of intermediate solutions to be generated.</td>
+<td><code>Class1</code></td>
+<td>First set of objective classifications predicted using <code>ANN_1</code>.</td>
 </tr>
 <tr>
-<td><code>NIM_Sol1_X</code></td>
-<td>Decision-variable vectors corresponding to the first selected NIMBUS solution.</td>
+<td><code>param1</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the first classification set.</td>
 </tr>
 <tr>
-<td><code>NIM_Sol2_X</code></td>
-<td>Decision-variable vectors corresponding to the second selected NIMBUS solution.</td>
+<td><code>I1</code></td>
+<td>Dictionary mapping the first set of objective classifications to their corresponding objective indices.</td>
 </tr>
 <tr>
-<td><code>ideal_point</code></td>
-<td>Ideal point of the multi-objective optimization problem.</td>
+<td><code>Class2</code></td>
+<td>Second set of objective classifications predicted using <code>ANN_1</code>.</td>
 </tr>
 <tr>
-<td><code>nadir_point</code></td>
-<td>Nadir point of the multi-objective optimization problem.</td>
+<td><code>param2</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the second classification set.</td>
 </tr>
 <tr>
-<td><code>ANN_1</code></td>
-<td>Trained artificial neural network used for objective classification prediction.</td>
-</tr>
-<tr>
-<td><code>ANN_2</code></td>
-<td>Trained artificial neural network used for preference-related prediction.</td>
+<td><code>I2</code></td>
+<td>Dictionary mapping the second set of objective classifications to their corresponding objective indices.</td>
 </tr>
 </tbody>
 </table>
-<h3 id="function-calling_1">🚀 <strong>Function Calling</strong></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">result</span> <span class="o">=</span> <span class="n">NIMBUS_Intermediate</span><span class="p">(</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="n">problem</span><span class="o">=</span><span class="n">problem</span><span class="p">,</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    <span class="n">pop_size</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="n">n_gen</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    <span class="n">N_Soln</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    <span class="n">NIM_Sol1_X</span><span class="o">=</span><span class="n">Sol1_X</span><span class="p">,</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    <span class="n">NIM_Sol2_X</span><span class="o">=</span><span class="n">Sol2_X</span><span class="p">,</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    <span class="n">ideal_point</span><span class="o">=</span><span class="n">ideal_point</span><span class="p">,</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>    <span class="n">nadir_point</span><span class="o">=</span><span class="n">nadir_point</span><span class="p">,</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>    <span class="n">ANN_1</span><span class="o">=</span><span class="n">ANN_1</span><span class="p">,</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>    <span class="n">ANN_2</span><span class="o">=</span><span class="n">ANN_2</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="p">)</span>
-</code></pre></div>
-<p>Replace the example variables with the corresponding inputs from your optimization problem and NIMBUS configuration.</p>
-<h3 id="return-values_1">📤 <strong>Return Values</strong></h3>
-<p>The function returns a tuple containing five outputs:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">(</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>    <span class="n">intermediate_F</span><span class="p">,</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>    <span class="n">result_5</span>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">)</span> <span class="o">=</span> <span class="n">NIMBUS_Intermediate</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
-</code></pre></div>
-<p>The first output, <code>intermediate_F</code>, represents the objective vectors of the generated intermediate solutions. The remaining outputs contain additional solution information produced during the intermediate-solution generation process.</p>
-<p><strong>Note:</strong> The exact meaning and ordering of the remaining four return values should be confirmed from the function implementation.</p>
+<p>The first three outputs represent the decision variables, objective-function values, and constraint-function values of the solutions generated by the NIMBUS subproblem. The remaining outputs provide the predicted objective classifications, associated preference-related parameters, and objective-index mappings.</p>
 
 
 

@@ -18,7 +18,7 @@
         <link rel="prev" href="../start_point/">
       
       
-        <link rel="next" href="../stem/">
+        <link rel="next" href="../mod_guess/">
       
       
         
@@ -1338,6 +1338,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../mod_guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modified GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../stem/" class="md-nav__link">
         
   
@@ -2575,7 +2603,8 @@
 
 
 <h1 id="guess-subproblem"><strong>GUESS Subproblem</strong></h1>
-<p>The <code>GUESS_SubProblem()</code> function executes the optimization subproblem associated with the GUESS interactive MCDM procedure. It takes the optimization problem, evolutionary algorithm settings, current and reference solutions, decision-maker preferences, objective classifications, bounding information, trained artificial neural networks, and random number generator as inputs.</p>
+<p>The <code>GUESS_SubProblem()</code> function executes the optimization subproblem associated with the GUESS interactive MCDM procedure. It uses the current solutions, reference solutions, decision-maker preferences, objective classifications, and trained artificial neural network models to guide the subproblem search.</p>
+<p>The function also uses the ideal and nadir points to support the optimization process and preference-related computations.</p>
 <h2 id="function-signature">📝 <strong>Function Signature</strong></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">GUESS_SubProblem</span><span class="p">(</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">problem</span><span class="p">,</span>
@@ -2604,55 +2633,55 @@
 <tbody>
 <tr>
 <td><code>problem</code></td>
-<td>Multi-objective optimization problem definition.</td>
+<td>Definition of the multi-objective optimization problem.</td>
 </tr>
 <tr>
 <td><code>pop_size</code></td>
-<td>Population size used by the evolutionary algorithm.</td>
+<td>Population size used by the evolutionary algorithm for solving the GUESS subproblem.</td>
 </tr>
 <tr>
 <td><code>n_gen</code></td>
-<td>Number of generations for the optimization process.</td>
+<td>Number of generations performed during the optimization process.</td>
 </tr>
 <tr>
 <td><code>GUESS_Start_X</code></td>
-<td>Initial decision-variable vectors.</td>
+<td>Decision-variable vectors of the starting solutions used to initialize the GUESS subproblem.</td>
 </tr>
 <tr>
 <td><code>GUESS_Start_F</code></td>
-<td>Objective vectors corresponding to the initial solutions.</td>
+<td>Objective vectors corresponding to the starting solutions in <code>GUESS_Start_X</code>.</td>
 </tr>
 <tr>
 <td><code>GUESS_Ref_F</code></td>
-<td>Reference objective vector used to guide the GUESS subproblem.</td>
+<td>Reference objective vector used to guide the GUESS subproblem search.</td>
 </tr>
 <tr>
 <td><code>parameters</code></td>
-<td>Collection of parameters required by the GUESS procedure.</td>
+<td>Preference-related parameters required by the GUESS procedure.</td>
 </tr>
 <tr>
 <td><code>I</code></td>
-<td>Objective classification information representing the decision-maker's preferences.</td>
+<td>Objective classification information representing the current preferences of the decision-maker.</td>
 </tr>
 <tr>
 <td><code>ideal_point</code></td>
-<td>Ideal point of the multi-objective optimization problem.</td>
+<td>Ideal objective vector, containing the best known value of each objective.</td>
 </tr>
 <tr>
 <td><code>nadir_point</code></td>
-<td>Nadir point of the multi-objective optimization problem.</td>
+<td>Nadir objective vector, containing the worst objective values on the considered Pareto-front approximation.</td>
 </tr>
 <tr>
 <td><code>ANN_1</code></td>
-<td>Trained artificial neural network used for objective classification prediction.</td>
+<td>Trained ANN model used to predict objective preference classifications.</td>
 </tr>
 <tr>
 <td><code>ANN_2</code></td>
-<td>Trained artificial neural network used for preference-related prediction.</td>
+<td>Trained ANN model used to predict preference-related parameters associated with the predicted classifications.</td>
 </tr>
 <tr>
 <td><code>RNG</code></td>
-<td>Random number generator used to control stochastic operations.</td>
+<td>Random number generator or seed used to control stochastic operations.</td>
 </tr>
 </tbody>
 </table>
@@ -2677,18 +2706,61 @@
 <h2 id="return-values">📤 <strong>Return Values</strong></h2>
 <p>The function returns a tuple containing eight outputs:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">result_1</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">result_5</span><span class="p">,</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">result_6</span><span class="p">,</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">result_7</span><span class="p">,</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">result_8</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">GUESS_SubProb_X</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">GUESS_SubProb_F</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">I2</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">)</span> <span class="o">=</span> <span class="n">GUESS_SubProblem</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
 </code></pre></div>
-<p>The returned values include optimization results and associated solution information, including integer-indexed dictionaries of solution indices.</p>
-<p><strong>Note:</strong> Refer to the function implementation for the exact meaning, structure, and ordering of the eight returned values.</p>
+<p>The returned values are described below.</p>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GUESS_SubProb_X</code></td>
+<td>Decision-variable vectors of the solutions obtained from the GUESS subproblem optimization.</td>
+</tr>
+<tr>
+<td><code>GUESS_SubProb_F</code></td>
+<td>Objective-function values corresponding to the solutions in <code>GUESS_SubProb_X</code>.</td>
+</tr>
+<tr>
+<td><code>Class1</code></td>
+<td>First set of predicted objective preference classifications obtained using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param1</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the first classification set.</td>
+</tr>
+<tr>
+<td><code>I1</code></td>
+<td>Dictionary containing the objective indices associated with the respective preference classes in <code>Class1</code>.</td>
+</tr>
+<tr>
+<td><code>Class2</code></td>
+<td>Second set of predicted objective preference classifications obtained using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param2</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the second classification set.</td>
+</tr>
+<tr>
+<td><code>I2</code></td>
+<td>Dictionary containing the objective indices associated with the respective preference classes in <code>Class2</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>The outputs <code>Class1</code> and <code>Class2</code>, together with their corresponding parameter values and objective-index dictionaries, provide two sets of preference information for subsequent decision-making operations.</p>
+<p><strong>Note:</strong> The precise distinction between the first and second classification sets, including how they are generated and selected, depends on the implementation of <code>GUESS_SubProblem()</code>. The descriptions above identify their roles without assuming a particular selection or ranking mechanism.</p>
 
 
 
@@ -2741,13 +2813,13 @@
         
         
           
-          <a href="../stem/" class="md-footer__link md-footer__link--next" aria-label="Next: STEM">
+          <a href="../mod_guess/" class="md-footer__link md-footer__link--next" aria-label="Next: Modified GUESS">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                STEM
+                Modified GUESS
               </div>
             </div>
             <div class="md-footer__button md-icon">

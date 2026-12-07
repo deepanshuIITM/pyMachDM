@@ -1247,6 +1247,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../mod_guess/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modified GUESS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../stem/" class="md-nav__link">
         
   
@@ -2575,7 +2603,7 @@
 
 
 <h1 id="stom-subproblem"><strong>STOM Subproblem</strong></h1>
-<p>The <code>STOM_SubProblem()</code> function executes the optimization subproblem associated with the STOM interactive MCDM procedure. It uses the current solutions, decision-maker preference information, problem-specific bounding information, and trained artificial neural networks to guide the search toward preferred regions of the objective space.</p>
+<p>The <code>STOM_SubProblem()</code> function executes the optimization subproblem associated with the STOM (Satisficing Trade-Off Method) interactive MCDM procedure. It uses the current solutions, objective classifications, preference-related parameters, ideal and nadir points, and trained artificial neural networks to guide the evolutionary search toward solutions that reflect the decision-maker's preferences.</p>
 <h2 id="function-signature">📝 <strong>Function Signature</strong></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">STOM_SubProblem</span><span class="p">(</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">problem</span><span class="p">,</span>
@@ -2619,7 +2647,7 @@
 </tr>
 <tr>
 <td><code>Start_Fa</code></td>
-<td>Objective vectors corresponding to the starting solutions.</td>
+<td>Objective-space information corresponding to the starting solutions, used in formulating the STOM subproblem.</td>
 </tr>
 <tr>
 <td><code>parameters</code></td>
@@ -2643,7 +2671,7 @@
 </tr>
 <tr>
 <td><code>ANN_2</code></td>
-<td>Trained artificial neural network used for preference-related prediction.</td>
+<td>Trained artificial neural network used for preference-related parameter prediction.</td>
 </tr>
 <tr>
 <td><code>RNG</code></td>
@@ -2656,7 +2684,7 @@
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">problem</span><span class="o">=</span><span class="n">problem</span><span class="p">,</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="n">pop_size</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">n_gen</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">STOM_Start_X</span><span class="o">=</span><span class="n">Start_X</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">STOM_Start_X</span><span class="o">=</span><span class="n">STOM_Start_X</span><span class="p">,</span>
 <a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">Start_Fa</span><span class="o">=</span><span class="n">Start_Fa</span><span class="p">,</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">parameters</span><span class="o">=</span><span class="n">parameters</span><span class="p">,</span>
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">I</span><span class="o">=</span><span class="n">I</span><span class="p">,</span>
@@ -2671,18 +2699,59 @@
 <h2 id="return-values">📤 <strong>Return Values</strong></h2>
 <p>The function returns a tuple containing eight outputs:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">result_1</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">result_2</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">result_3</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">result_4</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">result_5</span><span class="p">,</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">result_6</span><span class="p">,</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">result_7</span><span class="p">,</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">result_8</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">STOM_SubProb_X</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">STOM_SubProb_F</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">Class1</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">param1</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">I1</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">Class2</span><span class="p">,</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">param2</span><span class="p">,</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">I2</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">)</span> <span class="o">=</span> <span class="n">STOM_SubProblem</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
 </code></pre></div>
-<p>The returned values contain the optimization results and associated solution information generated during the STOM subproblem execution.</p>
-<p><strong>Note:</strong> The exact meaning and ordering of the eight return values should be confirmed from the function implementation.</p>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>STOM_SubProb_X</code></td>
+<td>Decision-variable vectors of the solutions obtained from the STOM subproblem.</td>
+</tr>
+<tr>
+<td><code>STOM_SubProb_F</code></td>
+<td>Objective-function values corresponding to the returned solutions.</td>
+</tr>
+<tr>
+<td><code>Class1</code></td>
+<td>First set of objective classifications predicted using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param1</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the first classification set.</td>
+</tr>
+<tr>
+<td><code>I1</code></td>
+<td>Dictionary mapping the objective classifications in the first set to their corresponding objective indices.</td>
+</tr>
+<tr>
+<td><code>Class2</code></td>
+<td>Second set of objective classifications predicted using <code>ANN_1</code>.</td>
+</tr>
+<tr>
+<td><code>param2</code></td>
+<td>Preference-related parameters predicted using <code>ANN_2</code> for the second classification set.</td>
+</tr>
+<tr>
+<td><code>I2</code></td>
+<td>Dictionary mapping the objective classifications in the second set to their corresponding objective indices.</td>
+</tr>
+</tbody>
+</table>
+<p>The returned decision and objective vectors represent the solutions obtained from the STOM optimization subproblem. The remaining outputs provide the predicted preference classifications, their associated parameters, and the corresponding objective-index mappings.</p>
 
 
 
