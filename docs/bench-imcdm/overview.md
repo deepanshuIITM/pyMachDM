@@ -70,7 +70,7 @@ The `problem` and `machdm` objects provide the optimization problem and machine-
 
 ## 💡 **Notes**
 
-- The `machd m` parameter should refer to the configured Machine-DM object used in the interactive procedure.
+- The `machdm` is pretarined MachineDM model in `<SN.ProblemClass_MachineDM>.joblib` format.
 - The `x_Start` parameter defines the starting point in the decision space.
 - Increasing `n_iter` allows more interactive decision-making iterations.
 - The `ga_pop` and `ga_gen` parameters control the computational effort allocated to the genetic algorithm.
