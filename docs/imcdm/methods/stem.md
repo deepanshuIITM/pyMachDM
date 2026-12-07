@@ -65,18 +65,28 @@ The function returns a tuple containing nine outputs:
 
 ```python
 (
-    result_1,
-    result_2,
-    result_3,
-    result_4,
-    result_5,
-    result_6,
-    result_7,
-    result_8,
-    result_9
+    STEM_SubProb_X,
+    STEM_SubProb_F,
+    STEM_SubProb_G,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
 ) = STEM_SubProblem(...)
 ```
 
-The returned values contain the optimization results and associated solution information generated during the STEM subproblem execution.
+| Output | Description |
+|---|---|
+| `STEM_SubProb_X` | Decision-variable vectors of the solutions obtained from the STEM subproblem. |
+| `STEM_SubProb_F` | Objective-function values corresponding to the returned solutions. |
+| `STEM_SubProb_G` | Constraint-function values corresponding to the returned solutions. |
+| `Class1` | First set of objective classifications predicted using `ANN_1`. |
+| `param1` | Preference-related parameters predicted using `ANN_2` for the first classification set. |
+| `I1` | Dictionary mapping the objective classifications in the first set to their corresponding objective indices. |
+| `Class2` | Second set of objective classifications predicted using `ANN_1`. |
+| `param2` | Preference-related parameters predicted using `ANN_2` for the second classification set. |
+| `I2` | Dictionary mapping the objective classifications in the second set to their corresponding objective indices. |
 
-**Note:** The exact meaning and ordering of the nine return values should be confirmed from the function implementation.
+`STEM_SubProb_X`, `STEM_SubProb_F`, and `STEM_SubProb_G` represent the decision variables, objective values, and constraint values, respectively. The remaining outputs provide the predicted preference classifications and their associated parameters and objective-index mappings.

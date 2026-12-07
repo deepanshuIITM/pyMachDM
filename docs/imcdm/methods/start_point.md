@@ -1,13 +1,13 @@
 # **Common Starting Point**
 
-The `GUESS_Start_Point()` function generates the initial set of solutions used to initialize the interactive MCDM process. It performs the initial optimization and prepares the solution information required by the subsequent iterations.
+The `<iMCDM_Name>_Start_Point()` function generates the initial set of solutions used to initialize an interactive multi-criteria decision-making (MCDM) process. It performs the initial optimization and prepares the solution information required by subsequent decision-making iterations.
 
-This function is **common to all interactive MCDM procedures** implemented in pyMachDM, including GUESS, STEM, STOM, and NIMBUS. Therefore, the same starting-point generation procedure is used irrespective of the selected interactive MCDM method. Use `<iMCDM_Name>_Start_Point()` for a given iMCDM method.
+This function is common to all interactive MCDM procedures implemented in pyMachDM, including GUESS, STEM, STOM, and NIMBUS. Therefore, the same starting-point generation procedure is used irrespective of the selected interactive MCDM method. The function name follows the convention `<iMCDM_Name>_Start_Point()`, where `<iMCDM_Name>` is replaced by the selected method name.
 
 ## 📝 **Function Signature**
 
 ```python
-GUESS_Start_Point(
+<iMCDM_Name>_Start_Point(
     problem,
     Start_point_X,
     pop_size,
@@ -22,7 +22,9 @@ GUESS_Start_Point(
 )
 ```
 
-## **📥 Input Parameters**
+For example, the corresponding function names are `GUESS_Start_Point()`, `STEM_Start_Point()`, `STOM_Start_Point()`, and `NIMBUS_Start_Point()`.
+
+## 📥 **Input Parameters**
 
 | Parameter | Description |
 |---|---|
@@ -38,7 +40,9 @@ GUESS_Start_Point(
 | `ANN_2` | Trained artificial neural network used for preference-related prediction. |
 | `RNG` | Random number generator used to control stochastic operations. |
 
-## **🚀 Calling the Function**
+## 🚀 **Calling the Function**
+
+The following example illustrates the initialization procedure using GUESS. Replace `GUESS` with `STEM`, `STOM`, or `NIMBUS` to use the corresponding starting-point function.
 
 ```python
 Start_Point = GUESS_Start_Point(
@@ -56,23 +60,47 @@ Start_Point = GUESS_Start_Point(
 )
 ```
 
-## **📤 Return Values**
+## 📤 **Return Values**
 
-The function returns a tuple containing eight outputs:
+The starting-point function returns either eight or nine outputs, depending on the selected interactive MCDM procedure.
+
+* **GUESS and STOM**
+
+The GUESS and STOM starting-point functions return eight outputs:
 
 ```python
 (
-    result_1,
-    result_2,
-    result_3,
-    result_4,
-    result_5,
-    result_6,
-    result_7,
-    result_8
-) = GUESS_Start_Point(...)
+    Subprob_X,
+    Subprob_F,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
+) = <iMCDM_Name>_Start_Point(...)
 ```
 
-These outputs contain the initial optimization and solution information required by the subsequent interactive decision-making iterations.
+* **STEM and NIMBUS**
 
-**Note:** `GUESS_Start_Point()` is a common initialization routine. Its name reflects its original implementation, but it is not exclusive to the GUESS procedure.
+The STEM and NIMBUS starting-point functions return nine outputs. The constraint-function values are included as the third output:
+
+```python
+(
+    Subprob_X,
+    Subprob_F,
+    Subprob_G,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
+) = <iMCDM_Name>_Start_Point(...)
+```
+
+For STEM and NIMBUS, `Subprob_X`, `Subprob_F`, and `Subprob_G` correspond to the decision-variable vectors, objective-function values, and constraint-function values, respectively.
+
+The remaining outputs contain the predicted objective classifications, associated preference-related parameters, and objective-index mappings required by subsequent interactive decision-making iterations.
+
+**Note:** `GUESS_Start_Point()` is the original function name, but the starting-point generation procedure is common to all four interactive MCDM methods. Use the corresponding `<iMCDM_Name>_Start_Point()` function for the selected method.

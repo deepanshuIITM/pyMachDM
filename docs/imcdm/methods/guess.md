@@ -1,6 +1,8 @@
 # **GUESS Subproblem**
 
-The `GUESS_SubProblem()` function executes the optimization subproblem associated with the GUESS interactive MCDM procedure. It takes the optimization problem, evolutionary algorithm settings, current and reference solutions, decision-maker preferences, objective classifications, bounding information, trained artificial neural networks, and random number generator as inputs.
+The `GUESS_SubProblem()` function executes the optimization subproblem associated with the GUESS interactive MCDM procedure. It uses the current solutions, reference solutions, decision-maker preferences, objective classifications, and trained artificial neural network models to guide the subproblem search.
+
+The function also uses the ideal and nadir points to support the optimization process and preference-related computations.
 
 ## 📝 **Function Signature**
 
@@ -26,19 +28,19 @@ GUESS_SubProblem(
 
 | Parameter | Description |
 |---|---|
-| `problem` | Multi-objective optimization problem definition. |
-| `pop_size` | Population size used by the evolutionary algorithm. |
-| `n_gen` | Number of generations for the optimization process. |
-| `GUESS_Start_X` | Initial decision-variable vectors. |
-| `GUESS_Start_F` | Objective vectors corresponding to the initial solutions. |
-| `GUESS_Ref_F` | Reference objective vector used to guide the GUESS subproblem. |
-| `parameters` | Collection of parameters required by the GUESS procedure. |
-| `I` | Objective classification information representing the decision-maker's preferences. |
-| `ideal_point` | Ideal point of the multi-objective optimization problem. |
-| `nadir_point` | Nadir point of the multi-objective optimization problem. |
-| `ANN_1` | Trained artificial neural network used for objective classification prediction. |
-| `ANN_2` | Trained artificial neural network used for preference-related prediction. |
-| `RNG` | Random number generator used to control stochastic operations. |
+| `problem` | Definition of the multi-objective optimization problem. |
+| `pop_size` | Population size used by the evolutionary algorithm for solving the GUESS subproblem. |
+| `n_gen` | Number of generations performed during the optimization process. |
+| `GUESS_Start_X` | Decision-variable vectors of the starting solutions used to initialize the GUESS subproblem. |
+| `GUESS_Start_F` | Objective vectors corresponding to the starting solutions in `GUESS_Start_X`. |
+| `GUESS_Ref_F` | Reference objective vector used to guide the GUESS subproblem search. |
+| `parameters` | Preference-related parameters required by the GUESS procedure. |
+| `I` | Objective classification information representing the current preferences of the decision-maker. |
+| `ideal_point` | Ideal objective vector, containing the best known value of each objective. |
+| `nadir_point` | Nadir objective vector, containing the worst objective values on the considered Pareto-front approximation. |
+| `ANN_1` | Trained ANN model used to predict objective preference classifications. |
+| `ANN_2` | Trained ANN model used to predict preference-related parameters associated with the predicted classifications. |
+| `RNG` | Random number generator or seed used to control stochastic operations. |
 
 ## 🚀 **Calling the Function**
 
@@ -68,17 +70,30 @@ The function returns a tuple containing eight outputs:
 
 ```python
 (
-    result_1,
-    result_2,
-    result_3,
-    result_4,
-    result_5,
-    result_6,
-    result_7,
-    result_8
+    GUESS_SubProb_X,
+    GUESS_SubProb_F,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
 ) = GUESS_SubProblem(...)
 ```
 
-The returned values include optimization results and associated solution information, including integer-indexed dictionaries of solution indices.
+The returned values are described below.
 
-**Note:** Refer to the function implementation for the exact meaning, structure, and ordering of the eight returned values.
+| Output | Description |
+|---|---|
+| `GUESS_SubProb_X` | Decision-variable vectors of the solutions obtained from the GUESS subproblem optimization. |
+| `GUESS_SubProb_F` | Objective-function values corresponding to the solutions in `GUESS_SubProb_X`. |
+| `Class1` | First set of predicted objective preference classifications obtained using `ANN_1`. |
+| `param1` | Preference-related parameters predicted using `ANN_2` for the first classification set. |
+| `I1` | Dictionary containing the objective indices associated with the respective preference classes in `Class1`. |
+| `Class2` | Second set of predicted objective preference classifications obtained using `ANN_1`. |
+| `param2` | Preference-related parameters predicted using `ANN_2` for the second classification set. |
+| `I2` | Dictionary containing the objective indices associated with the respective preference classes in `Class2`. |
+
+The outputs `Class1` and `Class2`, together with their corresponding parameter values and objective-index dictionaries, provide two sets of preference information for subsequent decision-making operations.
+
+**Note:** The precise distinction between the first and second classification sets, including how they are generated and selected, depends on the implementation of `GUESS_SubProblem()`. The descriptions above identify their roles without assuming a particular selection or ranking mechanism.

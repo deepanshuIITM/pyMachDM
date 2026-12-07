@@ -1,6 +1,6 @@
 # **STOM Subproblem**
 
-The `STOM_SubProblem()` function executes the optimization subproblem associated with the STOM interactive MCDM procedure. It uses the current solutions, decision-maker preference information, problem-specific bounding information, and trained artificial neural networks to guide the search toward preferred regions of the objective space.
+The `STOM_SubProblem()` function executes the optimization subproblem associated with the STOM (Satisficing Trade-Off Method) interactive MCDM procedure. It uses the current solutions, objective classifications, preference-related parameters, ideal and nadir points, and trained artificial neural networks to guide the evolutionary search toward solutions that reflect the decision-maker's preferences.
 
 ## 📝 **Function Signature**
 
@@ -29,13 +29,13 @@ STOM_SubProblem(
 | `pop_size` | Population size used by the evolutionary algorithm. |
 | `n_gen` | Number of generations for the optimization process. |
 | `STOM_Start_X` | Decision-variable vectors representing the starting solutions for the STOM subproblem. |
-| `Start_Fa` | Objective vectors corresponding to the starting solutions. |
+| `Start_Fa` | Objective-space information corresponding to the starting solutions, used in formulating the STOM subproblem. |
 | `parameters` | Collection of parameters required by the STOM procedure. |
 | `I` | Objective classification information representing the decision-maker's preferences. |
 | `ideal_point` | Ideal point of the multi-objective optimization problem. |
 | `nadir_point` | Nadir point of the multi-objective optimization problem. |
 | `ANN_1` | Trained artificial neural network used for objective classification prediction. |
-| `ANN_2` | Trained artificial neural network used for preference-related prediction. |
+| `ANN_2` | Trained artificial neural network used for preference-related parameter prediction. |
 | `RNG` | Random number generator used to control stochastic operations. |
 
 ## 🚀 **Calling the Function**
@@ -45,7 +45,7 @@ result = STOM_SubProblem(
     problem=problem,
     pop_size=100,
     n_gen=200,
-    STOM_Start_X=Start_X,
+    STOM_Start_X=STOM_Start_X,
     Start_Fa=Start_Fa,
     parameters=parameters,
     I=I,
@@ -65,17 +65,26 @@ The function returns a tuple containing eight outputs:
 
 ```python
 (
-    result_1,
-    result_2,
-    result_3,
-    result_4,
-    result_5,
-    result_6,
-    result_7,
-    result_8
+    STOM_SubProb_X,
+    STOM_SubProb_F,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
 ) = STOM_SubProblem(...)
 ```
 
-The returned values contain the optimization results and associated solution information generated during the STOM subproblem execution.
+| Output | Description |
+|---|---|
+| `STOM_SubProb_X` | Decision-variable vectors of the solutions obtained from the STOM subproblem. |
+| `STOM_SubProb_F` | Objective-function values corresponding to the returned solutions. |
+| `Class1` | First set of objective classifications predicted using `ANN_1`. |
+| `param1` | Preference-related parameters predicted using `ANN_2` for the first classification set. |
+| `I1` | Dictionary mapping the objective classifications in the first set to their corresponding objective indices. |
+| `Class2` | Second set of objective classifications predicted using `ANN_1`. |
+| `param2` | Preference-related parameters predicted using `ANN_2` for the second classification set. |
+| `I2` | Dictionary mapping the objective classifications in the second set to their corresponding objective indices. |
 
-**Note:** The exact meaning and ordering of the eight return values should be confirmed from the function implementation.
+The returned decision and objective vectors represent the solutions obtained from the STOM optimization subproblem. The remaining outputs provide the predicted preference classifications, their associated parameters, and the corresponding objective-index mappings.

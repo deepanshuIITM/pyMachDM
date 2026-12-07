@@ -1,11 +1,11 @@
 # **NIMBUS Subproblem**
 
-The `NIMBUS_SubProblem()` function executes the optimization subproblem associated with the NIMBUS interactive MCDM procedure. It uses the current solutions, objective classifications, decision-maker preferences, problem-specific bounding information, and trained artificial neural networks to guide the search toward preferred regions of the objective space.
+The `NIM_SubProblem()` function executes the optimization subproblem associated with the NIMBUS interactive multi-criteria decision-making (MCDM) procedure. It uses the current solutions, objective classifications, preference-related parameters, ideal and nadir points, and trained artificial neural networks to guide the evolutionary search toward solutions that reflect the decision-maker's preferences.
 
-### 📝 **Function Signature**
+## 📝 **Function Signature**
 
 ```python
-NIMBUS_SubProblem(
+NIM_SubProblem(
     problem,
     pop_size,
     n_gen,
@@ -21,7 +21,7 @@ NIMBUS_SubProblem(
 )
 ```
 
-### 📥 **Input Parameters**
+## 📥 **Input Parameters**
 
 | Parameter | Description |
 |---|---|
@@ -29,24 +29,24 @@ NIMBUS_SubProblem(
 | `pop_size` | Population size used by the evolutionary algorithm. |
 | `n_gen` | Number of generations for the optimization process. |
 | `NIM_Start_X` | Decision-variable vectors representing the starting solutions for the NIMBUS subproblem. |
-| `NIM_Start_F` | Objective vectors corresponding to the starting solutions. |
+| `NIM_Start_F` | Objective-function values corresponding to the starting solutions. |
 | `parameters` | Collection of parameters required by the NIMBUS procedure. |
 | `I` | Objective classification information representing the decision-maker's preferences. |
 | `ideal_point` | Ideal point of the multi-objective optimization problem. |
 | `nadir_point` | Nadir point of the multi-objective optimization problem. |
 | `ANN_1` | Trained artificial neural network used for objective classification prediction. |
-| `ANN_2` | Trained artificial neural network used for preference-related prediction. |
+| `ANN_2` | Trained artificial neural network used for preference-related parameter prediction. |
 | `RNG` | Random number generator used to control stochastic operations. |
 
-### 🚀 **Function Calling**
+## 🚀 **Calling the Function**
 
 ```python
-result = NIMBUS_SubProblem(
+result = NIM_SubProblem(
     problem=problem,
     pop_size=100,
     n_gen=200,
-    NIM_Start_X=Start_X,
-    NIM_Start_F=Start_F,
+    NIM_Start_X=NIM_Start_X,
+    NIM_Start_F=NIM_Start_F,
     parameters=parameters,
     I=I,
     ideal_point=ideal_point,
@@ -59,97 +59,34 @@ result = NIMBUS_SubProblem(
 
 Replace the example variables with the corresponding inputs from your optimization problem and NIMBUS configuration.
 
-### 📤 **Return Values**
+## 📤 **Return Values**
 
 The function returns a tuple containing nine outputs:
 
 ```python
 (
-    result_1,
-    result_2,
-    result_3,
-    result_4,
-    result_5,
-    result_6,
-    result_7,
-    result_8,
-    result_9
-) = NIMBUS_SubProblem(...)
+    NIM_SubProb_X,
+    NIM_SubProb_F,
+    NIM_SubProb_G,
+    Class1,
+    param1,
+    I1,
+    Class2,
+    param2,
+    I2
+) = NIM_SubProblem(...)
 ```
 
-The returned values contain the optimization results and associated solution information generated during the NIMBUS subproblem execution.
-
-**Note:** The exact meaning and ordering of the nine return values should be confirmed from the function implementation.
-
-## **NIMBUS Intermediate Solutions**
-
-The `NIMBUS_Intermediate()` function generates intermediate solutions for the NIMBUS interactive MCDM procedure. It uses the selected NIMBUS solutions as starting points and generates additional alternatives to facilitate the exploration of trade-offs between the preferred solutions.
-
-### 📝 **Function Signature**
-
-```python
-NIMBUS_Intermediate(
-    problem,
-    pop_size,
-    n_gen,
-    N_Soln,
-    NIM_Sol1_X,
-    NIM_Sol2_X,
-    ideal_point,
-    nadir_point,
-    ANN_1,
-    ANN_2
-)
-```
-
-### 📥 **Input Parameters**
-
-| Parameter | Description |
+| Output | Description |
 |---|---|
-| `problem` | Multi-objective optimization problem definition. |
-| `pop_size` | Population size used by the evolutionary algorithm. |
-| `n_gen` | Number of generations for the optimization process. |
-| `N_Soln` | Number of intermediate solutions to be generated. |
-| `NIM_Sol1_X` | Decision-variable vectors corresponding to the first selected NIMBUS solution. |
-| `NIM_Sol2_X` | Decision-variable vectors corresponding to the second selected NIMBUS solution. |
-| `ideal_point` | Ideal point of the multi-objective optimization problem. |
-| `nadir_point` | Nadir point of the multi-objective optimization problem. |
-| `ANN_1` | Trained artificial neural network used for objective classification prediction. |
-| `ANN_2` | Trained artificial neural network used for preference-related prediction. |
+| `NIM_SubProb_X` | Decision-variable vectors of the solutions obtained from the NIMBUS subproblem. |
+| `NIM_SubProb_F` | Objective-function values corresponding to the returned solutions. |
+| `NIM_SubProb_G` | Constraint-function values corresponding to the returned solutions. |
+| `Class1` | First set of objective classifications predicted using `ANN_1`. |
+| `param1` | Preference-related parameters predicted using `ANN_2` for the first classification set. |
+| `I1` | Dictionary mapping the first set of objective classifications to their corresponding objective indices. |
+| `Class2` | Second set of objective classifications predicted using `ANN_1`. |
+| `param2` | Preference-related parameters predicted using `ANN_2` for the second classification set. |
+| `I2` | Dictionary mapping the second set of objective classifications to their corresponding objective indices. |
 
-### 🚀 **Function Calling**
-
-```python
-result = NIMBUS_Intermediate(
-    problem=problem,
-    pop_size=100,
-    n_gen=200,
-    N_Soln=5,
-    NIM_Sol1_X=Sol1_X,
-    NIM_Sol2_X=Sol2_X,
-    ideal_point=ideal_point,
-    nadir_point=nadir_point,
-    ANN_1=ANN_1,
-    ANN_2=ANN_2
-)
-```
-
-Replace the example variables with the corresponding inputs from your optimization problem and NIMBUS configuration.
-
-### 📤 **Return Values**
-
-The function returns a tuple containing five outputs:
-
-```python
-(
-    intermediate_F,
-    result_2,
-    result_3,
-    result_4,
-    result_5
-) = NIMBUS_Intermediate(...)
-```
-
-The first output, `intermediate_F`, represents the objective vectors of the generated intermediate solutions. The remaining outputs contain additional solution information produced during the intermediate-solution generation process.
-
-**Note:** The exact meaning and ordering of the remaining four return values should be confirmed from the function implementation.
+The first three outputs represent the decision variables, objective-function values, and constraint-function values of the solutions generated by the NIMBUS subproblem. The remaining outputs provide the predicted objective classifications, associated preference-related parameters, and objective-index mappings.

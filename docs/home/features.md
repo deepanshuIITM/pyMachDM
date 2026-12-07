@@ -28,7 +28,7 @@
 
     * [NIMBUS Method](../imcdm/methods/nimbus.md)
     * [STEM Method](../imcdm/methods/stem.md)
-    * [GUESS Method](../imcdm/methods/guess.md)
+    * [GUESS Method](../imcdm/methods/guess.md), [Modified GUESS Method](../imcdm/methods/mod_guess.md)
     * [STOM Method](../imcdm/methods/stom.md)
 </div>
 </div>

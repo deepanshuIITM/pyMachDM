@@ -105,7 +105,8 @@ nav:
       - Scalarization Methods: imcdm/scalarization.md
       - iMCDM Methods:
           - Start Point: imcdm/methods/start_point.md
-          - GUESS: imcdm/methods/guess.md
+          - GUESS: imcdm/methods/guess.md 
+          - Modified GUESS: imcdm/methods/mod_guess.md
           - STEM: imcdm/methods/stem.md
           - STOM: imcdm/methods/stom.md
           - NIMBUS: imcdm/methods/nimbus.md
