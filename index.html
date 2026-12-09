@@ -610,6 +610,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#main-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Main Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#select-imcdms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 Select iMCDMs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2580,6 +2602,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#main-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Main Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#select-imcdms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 Select iMCDMs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2614,6 +2658,12 @@
 <h2 id="big-picture">🔭 <strong>Big Picture</strong></h2>
 <p><img alt="pyMachDM Outline" src="assets/images/MachDM_Outline.png" width="1500" /></p>
 <p><strong>Fig.: Outline of Machine Learning-Based Decision-Makers</strong></p>
+<ul>
+<li><strong>🧠 Class Predictor (ANN1):</strong> Predicts the objective preference classifications for a given Pareto-optimal solution.</li>
+<li><strong>📐 Parameter Predictor (ANN2):</strong> Estimates the preference-related parameters required to formulate the preference-based optimization problem.</li>
+<li><strong>⚙️ iMCDM Procedure:</strong> Uses the predicted classifications and parameters to generate a preferred solution through achievement scalarizing function (ASF)-based optimization.</li>
+<li><strong>🔬 Preference Evaluator (PrEv):</strong> Evaluates the generated preferred solution, updates its preference information, and determines whether the stopping criterion is satisfied.</li>
+</ul>
 <hr />
 <h2 id="news-and-updates">🔔 <strong>News and Updates</strong></h2>
 <p>Furthermore, our framework offers a variety of different features which cover various facets of benchmarking iMCDM methods:</p>
@@ -2638,7 +2688,7 @@
 <hr />
 <p>Main entry point function to run your Machine-DM:</p>
 <ul>
-<li><strong><code>run_machdm</code></strong></li>
+<li><strong><a href="./home/quickstart/#run-machine-dm"><code>run_machdm</code></a></strong></li>
 </ul>
 </li>
 </ul>
@@ -2653,6 +2703,56 @@
 <li>The framework provides a digital platform for interactive MCDM research and development</li>
 <li>We hope to facilitate the design of more effective iMCDM methods for real-world use</li>
 </ul>
+<hr />
+<h2 id="main-function">🚀 <strong>Main Function</strong></h2>
+<p>The following example demonstrates how to run Machine-DM using the GUESS procedure for the welded-beam design problem.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm</span><span class="w"> </span><span class="kn">import</span> <span class="n">run_machdm</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm.problems.problem_factory</span><span class="w"> </span><span class="kn">import</span> <span class="n">Welded_Beam</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1"># Define the initial design</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">x_start</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">,</span> <span class="mf">9.0</span><span class="p">])</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="c1"># Run Machine-DM</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="n">results</span> <span class="o">=</span> <span class="n">run_machdm</span><span class="p">(</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n">problem_name</span><span class="o">=</span><span class="s2">&quot;welded_beam&quot;</span><span class="p">,</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">method</span><span class="o">=</span><span class="s2">&quot;guess&quot;</span><span class="p">,</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n">x_start</span><span class="o">=</span><span class="n">x_start</span><span class="p">,</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">n_iter</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="n">ga_pop</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="n">ga_gen</span><span class="o">=</span><span class="mi">200</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="p">)</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="c1"># Display the results</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Objective values:&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">[</span><span class="s2">&quot;F&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>
+<a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Decision variables:&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">[</span><span class="s2">&quot;Param&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>
+<a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Solution classes:&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">[</span><span class="s2">&quot;Class&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>
+<a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Preference values:&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a><span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">[</span><span class="s2">&quot;Pref_Vals&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>
+<a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Solution ranks:&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a><span class="nb">print</span><span class="p">(</span><span class="n">results</span><span class="p">[</span><span class="s2">&quot;Ranks&quot;</span><span class="p">])</span>
+</code></pre></div>
+<h2 id="select-imcdms">🔄 <strong>Select iMCDMs</strong></h2>
+<p>The <code>method</code> argument determines which Machine-DM procedure is executed.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">methods</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;guess&quot;</span><span class="p">,</span> <span class="s2">&quot;stem&quot;</span><span class="p">,</span> <span class="s2">&quot;stom&quot;</span><span class="p">,</span> <span class="s2">&quot;nimbus&quot;</span><span class="p">,</span> <span class="s2">&quot;mod_guess&quot;</span><span class="p">]</span>
+</code></pre></div>
+<p>For example, to run the NIMBUS procedure:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">results</span> <span class="o">=</span> <span class="n">run_machdm</span><span class="p">(</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">problem_name</span><span class="o">=</span><span class="s2">&quot;welded_beam&quot;</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">method</span><span class="o">=</span><span class="n">methods</span><span class="p">[</span><span class="s2">&quot;nimbus&quot;</span><span class="p">],</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">x_start</span><span class="o">=</span><span class="n">x_start</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="n">n_iter</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="n">ga_pop</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="n">ga_gen</span><span class="o">=</span><span class="mi">200</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">)</span>
+</code></pre></div>
 
 
 
