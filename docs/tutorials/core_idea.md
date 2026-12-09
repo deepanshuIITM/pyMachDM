@@ -1,29 +1,27 @@
-## 🎓 Tutorial: Core Ideas
+# 🎓 **Tutorial: Learning Objectives**
 
-The tutorial is organized around two complementary directions in interactive multi-criteria decision-making (iMCDM):
+This tutorial provides a hands-on introduction to the principles, implementation, and evaluation of interactive multi-criteria decision-making (iMCDM). It is designed to help participants move from understanding existing decision-making procedures to implementing and assessing new approaches.
 
-<div class="grid cards" markdown>
+## 📚 **Understanding iMCDM**
 
--   **📊 Benchmarking Existing iMCDM Methods**
+- Understand the role of decision-maker preferences in multi-objective optimization.
+- Explore different preference articulation and interaction strategies.
+- Examine how preferences guide the search towards desirable Pareto-optimal solutions.
 
-    ---
+## ⚙️ **Practical Implementation**
 
-    Understand and evaluate existing interactive MCDM methods using the Bench-iMCDM framework.
+- Work with benchmark multi-objective optimization problems.
+- Execute interactive MCDM procedures using the available computational tools.
+- Understand how Machine-DM emulates decision-maker preferences through trained neural networks.
+- Implement preference-based optimization workflows.
 
-    - Explore benchmark optimization problems.
-    - Apply existing iMCDM methods.
-    - Use Machine-DM to emulate decision-maker interactions.
-    - Compare methods using performance metrics.
+## 📈 **Performance Assessment and Methodological Development**
 
--   **💡 Developing New iMCDM Methods**
+- Assess the performance of interactive MCDM procedures using quantitative metrics.
+- Analyze the effectiveness and limitations of different decision-making strategies.
+- Develop and integrate new preference-handling mechanisms.
+- Benchmark newly developed approaches against existing methods using Bench-iMCDM.
 
-    ---
+## 🎯 **Expected Outcomes**
 
-    Learn how to design, implement, and evaluate new interactive MCDM approaches.
-
-    - Understand the fundamental principles of interactive decision-making.
-    - Develop new preference-handling strategies.
-    - Integrate new methods into the benchmarking framework.
-    - Evaluate and compare proposed methods against existing approaches.
-
-</div>
+By the end of the tutorial, participants will be able to implement interactive MCDM workflows, systematically evaluate existing approaches, and develop new methods for preference-guided multi-objective optimization.

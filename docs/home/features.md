@@ -87,9 +87,9 @@ Access supporting resources to visualize optimization results and learn how to u
 
     Visualization methods:
 
-    * [Two-dimensional](../visualization/2d_viz.md)
-    * [Three-dimensional](../visualization/3d_viz.md)
-    * [More than three-dimensional](../visualization/pcp.md)
+    * Two-dimensional: [2D Scatter Plot](../visualization/2d_viz.md)
+    * Three-dimensional: [3D Scatter Plot](../visualization/3d_viz.md)
+    * High-dimensional: [PCP](../visualization/pcp.md), [t-SNE](../visualization/t_sne.md), [PCP](../visualization/rda_viz.md)
 </div>
 <div class="grid cards" markdown>
 -   [🎓 <span style="color: inherit !important;"> **Tutorial**</span>](../tutorials/tutorials.md)
