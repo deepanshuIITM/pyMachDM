@@ -20,7 +20,7 @@ Generates random reference directions in objective space. These directions can b
 
 Uses trained machine-learning models to predict objective classification labels and associated preference parameters. These predictions support the emulation of decision-maker preferences during interactive optimization.
 
-[Explore Class and Parameter Prediction](predict_class_parameters.md)
+[Explore Class and Parameter Prediction](predict_params.md)
 
 ### 📊 **Predicting Solution Ranks**
 

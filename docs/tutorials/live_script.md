@@ -4,17 +4,17 @@
 
 To run the Machine-DM demonstration, upload the following six files to the JupyterLite environment, as illustrated in Fig. 1.
 
-1. **`live_script.ipynb`** – Jupyter Notebook for the Machine-DM demonstration. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/live_script.ipynb?download=1)
+1. **`live_script.ipynb`** – Jupyter Notebook for the Machine-DM demonstration. <a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/live_script.ipynb" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
-2. **`ANN1_weights.h5`** – Pre-trained weights of the Class Predictor ANN (\(\mathcal{F}_{CL}\)). [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN1_weights.h5?download=1)
+2. **`ANN1_weights.h5`** – Pre-trained weights of the Class Predictor ANN (\(\mathcal{F}_{CL}\)). <a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/ANN1_weights.h5" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
-3. **`ANN1_structure.json`** – Network architecture of the pre-trained ANN1. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN1_structure.json?download=1)
+3. **`ANN1_structure.json`** – Network architecture of the pre-trained ANN1. <a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/ANN1_structure.json" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
-4. **`ANN2_weights.h5`** – Pre-trained weights of the Parameter Predictor ANN (\(\mathcal{F}_{PP}\)). [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN2_weights.h5?download=1)
+4. **`ANN2_weights.h5`** – Pre-trained weights of the Parameter Predictor ANN (\(\mathcal{F}_{PP}\)). <a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/ANN2_weights.h5" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
-5. **`ANN2_structure.json`** – Network architecture of the pre-trained ANN2. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN2_structure.json?download=1)
+5. **`ANN2_structure.json`** – Network architecture of the pre-trained ANN2.<a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/ANN2_structure.json" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
-6. **`scalers.json`** – Scaling parameters used for data normalization in ANN2. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/scalers.json?download=1)
+6. **`scalers.json`** – Scaling parameters used for data normalization in ANN2. <a href="https://github.com/DeepanshuIITM/pyMachDM/blob/main/docs/tutorials/scalers.json" target="_blank" rel="noopener noreferrer">⬇️ View & Download</a>
 
 ![Machine-DM Files](../assets/images/Demo_files.png){ width="800" }
 

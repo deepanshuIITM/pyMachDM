@@ -28,13 +28,13 @@ A Parallel Coordinate Plot (PCP) represents each solution as a line connecting i
 
 t-distributed Stochastic Neighbor Embedding (t-SNE) projects high-dimensional objective vectors into a two-dimensional representation. It can help explore the neighborhood structure and distribution of solutions in a lower-dimensional space.
 
-[Explore t-SNE Visualization](tsne.md)
+[Explore t-SNE Visualization](t_sne.md)
 
  🔹 **Many-objective Problems: RadViz**
 
 RadViz maps objective values onto a two-dimensional circular representation using objective anchors. It provides an alternative way to examine the distribution of solutions in many-objective problems.
 
-[Explore RadViz Visualization](radviz.md)
+[Explore RadViz Visualization](rad_viz.md)
 
 ## ⚙️ **Selecting a Visualization**
 
