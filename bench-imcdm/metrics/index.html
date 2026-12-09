@@ -1857,6 +1857,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#function-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ Function Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#number-of-dm-calls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1868,10 +1879,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#success-rate" class="md-nav__link">
+  <a href="#success-indicator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎯 Success Rate
+        🎯 Success Indicator
       
     </span>
   </a>
@@ -1879,10 +1890,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#deviation-from-target-class" class="md-nav__link">
+  <a href="#deviation-from-target" class="md-nav__link">
     <span class="md-ellipsis">
       
-        📐 Deviation from Target Class
+        📐 Deviation from Target
       
     </span>
   </a>
@@ -1890,10 +1901,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#number-of-solution-evaluations" class="md-nav__link">
+  <a href="#solution-evaluations" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔢 Number of Solution Evaluations
+        🔢 #Solution Evaluations
       
     </span>
   </a>
@@ -1901,10 +1912,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#preference-evaluator-metric" class="md-nav__link">
+  <a href="#preference-evaluator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🧠 Preference Evaluator Metric
+        🧠 Preference Evaluator
       
     </span>
   </a>
@@ -2440,14 +2451,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tutorials/demo/" class="md-nav__link">
+      <a href="../../tutorials/live_script/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Demo
+    Live Script
   
 
     
@@ -2468,14 +2479,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tutorials/live_script/" class="md-nav__link">
+      <a href="../../tutorials/demo/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Live Script
+    Video Demo
   
 
     
@@ -2550,6 +2561,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#function-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ Function Definition
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#number-of-dm-calls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2561,10 +2583,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#success-rate" class="md-nav__link">
+  <a href="#success-indicator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎯 Success Rate
+        🎯 Success Indicator
       
     </span>
   </a>
@@ -2572,10 +2594,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#deviation-from-target-class" class="md-nav__link">
+  <a href="#deviation-from-target" class="md-nav__link">
     <span class="md-ellipsis">
       
-        📐 Deviation from Target Class
+        📐 Deviation from Target
       
     </span>
   </a>
@@ -2583,10 +2605,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#number-of-solution-evaluations" class="md-nav__link">
+  <a href="#solution-evaluations" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔢 Number of Solution Evaluations
+        🔢 #Solution Evaluations
       
     </span>
   </a>
@@ -2594,10 +2616,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#preference-evaluator-metric" class="md-nav__link">
+  <a href="#preference-evaluator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🧠 Preference Evaluator Metric
+        🧠 Preference Evaluator
       
     </span>
   </a>
@@ -2625,56 +2647,137 @@
 
 
 <h1 id="performance-evaluation-metrics">📊 <strong>Performance Evaluation Metrics</strong></h1>
-<p>This page describes the performance evaluation metrics used to assess the quality and efficiency of Machine-DM across multiple independent experiments.</p>
-<p>Let <span class="arithmatex">\(E\)</span> denote the total number of independent experiments and <span class="arithmatex">\(M\)</span> the number of objectives.</p>
+<p>The <code>Perform_Metric()</code> function evaluates the quality and efficiency of an interactive multi-criteria decision-making (iMCDM) procedure for a single independent experiment. It quantifies the number of decision-maker (DM) interactions, achievement of target objective classifications, deviation from the target classes, computational effort, and preference evaluation.</p>
+<p>Let <span class="arithmatex">\(M\)</span> denote the number of objectives.</p>
+<h2 id="function-definition">⚙️ <strong>Function Definition</strong></h2>
+<p>The <code>Perform_Metric()</code> function evaluates the performance of an interactive multi-criteria decision-making (iMCDM) procedure based on the decision-maker interactions, final objective classifications, and preference evaluation values.</p>
+<ul>
+<li><strong>Usage Example</strong></li>
+</ul>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymachdm</span><span class="w"> </span><span class="kn">import</span> <span class="n">Perform_Metric</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">performance</span> <span class="o">=</span> <span class="n">Perform_Metric</span><span class="p">(</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">results</span><span class="p">,</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">ga_gen</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">ga_pop</span><span class="o">=</span><span class="mi">100</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Decision-maker Calls:&quot;</span><span class="p">,</span> <span class="n">performance</span><span class="p">[</span><span class="s2">&quot;DM_call&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Success Rate:&quot;</span><span class="p">,</span> <span class="n">performance</span><span class="p">[</span><span class="s2">&quot;Success_Rate&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Average Deviation:&quot;</span><span class="p">,</span> <span class="n">performance</span><span class="p">[</span><span class="s2">&quot;Average_Deviation&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Total Evaluations:&quot;</span><span class="p">,</span> <span class="n">performance</span><span class="p">[</span><span class="s2">&quot;N_eval&quot;</span><span class="p">])</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Preference Evaluator:&quot;</span><span class="p">,</span> <span class="n">performance</span><span class="p">[</span><span class="s2">&quot;Pref_evalator&quot;</span><span class="p">])</span>
+</code></pre></div>
+<ul>
+<li><strong>Parameters</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>results</code></td>
+<td>Dictionary containing the results generated by the iMCDM procedure. It must include <code>Class</code> and <code>Pref_Vals</code>.</td>
+</tr>
+<tr>
+<td><code>ga_gen</code></td>
+<td>Number of generations used by the genetic algorithm. Default: <code>200</code>.</td>
+</tr>
+<tr>
+<td><code>ga_pop</code></td>
+<td>Population size used by the genetic algorithm. Default: <code>100</code>.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Return Values</strong></li>
+</ul>
+<p>The function returns a dictionary containing the following performance measures:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DM_call</code></td>
+<td>Total number of decision-maker interactions.</td>
+</tr>
+<tr>
+<td><code>Success_Rate</code></td>
+<td>Returns <code>1</code> if all final objective classifications belong to <code>{3, 4}</code>; otherwise, returns <code>0</code>.</td>
+</tr>
+<tr>
+<td><code>Average_Deviation</code></td>
+<td>Average deviation of the final objective classifications from class <code>3</code>, normalized by <code>2M</code>, where <code>M</code> is the number of objectives.</td>
+</tr>
+<tr>
+<td><code>N_eval</code></td>
+<td>Estimated total number of objective function evaluations, calculated using the number of decision-maker interactions, GA generations, and population size.</td>
+</tr>
+<tr>
+<td><code>Pref_evalator</code></td>
+<td>Preference evaluation value corresponding to the final decision-maker interaction, extracted from <code>results['Pref_Vals']</code>.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="number-of-dm-calls">💬 <strong>Number of DM Calls</strong></h2>
-<p>Let <span class="arithmatex">\(h_e\)</span> be the number of decision-maker (DM) calls required to reach a solution close to the target in experiment <span class="arithmatex">\(e\)</span>. For <span class="arithmatex">\(E\)</span> experiments, the average number of DM calls, <span class="arithmatex">\(h_E\)</span>, is defined as</p>
+<p>The number of DM calls, <span class="arithmatex">\(h\)</span>, represents the total number of decision-maker interactions required to reach a solution close to the target in a single experiment. It is obtained from the number of rows in <code>results['Class']</code>.</p>
 <div class="arithmatex">\[
-h_E = \frac{1}{E}\sum_{e=1}^{E}h_e.
+\boxed{h = \operatorname{row\_count}(\texttt{results[`Class']})}
 \]</div>
-<p>A smaller <span class="arithmatex">\(h_E\)</span> indicates that fewer DM interactions are required to reach the target solution.</p>
-<h2 id="success-rate">🎯 <strong>Success Rate</strong></h2>
-<p>The success rate represents the proportion of experiments in which the target class is achieved. It is defined as</p>
+<p>The corresponding dictionary key is <code>DM_call</code>.</p>
+<p>A smaller <span class="arithmatex">\(h\)</span> indicates that fewer DM interactions are required to reach the target solution.</p>
+<h2 id="success-indicator">🎯 <strong>Success Indicator</strong></h2>
+<p>The success indicator represents whether the target objective classifications are achieved in the experiment. It is defined as</p>
 <div class="arithmatex">\[
-\eta_E =
-\frac{1}{E}\sum_{e=1}^{E}
-\mathbb{1}\left(I_e^T \in \{I^=,I^{\geq}\}\right),
-\qquad \eta_E\in[0,1],
+\boxed{
+\eta =
+\mathbb{1}\left(I_m^T\in\{3,4\},\ \forall m=1,\ldots,M\right)
+}
 \]</div>
-<p>where <span class="arithmatex">\(I_e^T\)</span> represents the final objective-class vector in experiment <span class="arithmatex">\(e\)</span>, and <span class="arithmatex">\(\mathbb{1}(\cdot)\)</span> is the indicator function.</p>
-<h2 id="deviation-from-target-class">📐 <strong>Deviation from Target Class</strong></h2>
-<p>In each independent experiment <span class="arithmatex">\(e\)</span>, the deviation from the ideal target class (<span class="arithmatex">\(I^=\)</span>, corresponding to Class 3) is computed using the absolute difference between each objective class and the ideal class. The deviation is normalized to the interval <span class="arithmatex">\([0,1]\)</span>.</p>
-<p>The objective-class deviation, <span class="arithmatex">\(\phi_e\)</span>, for experiment <span class="arithmatex">\(e\)</span> is calculated as</p>
+<p>where <span class="arithmatex">\(I_m^T\in\{1,2,3,4\}\)</span> represents the final class assigned to objective <span class="arithmatex">\(m\)</span>, corresponding to the classes <span class="arithmatex">\(\{I^{&lt;},I^{\leq},I^=,I^{\geq}\}\)</span>.</p>
+<p>The success indicator is equal to 1 if all final objective classifications belong to Classes 3 and 4; otherwise, it is equal to 0.</p>
+<p>The corresponding dictionary key is <code>Success_Rate</code>.</p>
+<h2 id="deviation-from-target">📐 <strong>Deviation from Target</strong></h2>
+<p>The deviation from the ideal target class (<span class="arithmatex">\(I^=\)</span>, corresponding to Class 3) is computed using the absolute difference between each final objective classification and the ideal class. The deviation is normalized to the interval <span class="arithmatex">\([0,1]\)</span>.</p>
+<p>The objective-class deviation, <span class="arithmatex">\(\phi\)</span>, is calculated as</p>
 <div class="arithmatex">\[
-\phi_e =
+\boxed{
+\phi =
 \frac{1}{2M}
 \sum_{m=1}^{M}
-\left|3-I_m^{T,e}\right|,
-\qquad I_m^{T,e}\in\{1,2,3,4\}.
+\left|3-I_m^T\right|
+}
 \]</div>
-<p>Here, <span class="arithmatex">\(I_m^{T,e}\)</span> denotes the class of objective <span class="arithmatex">\(m\)</span> in the final preferred solution of experiment <span class="arithmatex">\(e\)</span>.</p>
-<p>The average deviation across <span class="arithmatex">\(E\)</span> experiments is</p>
+<p>where <span class="arithmatex">\(I_m^T\in\{1,2,3,4\}\)</span> denotes the final class assigned to objective <span class="arithmatex">\(m\)</span>.</p>
+<p>A smaller <span class="arithmatex">\(\phi\)</span> indicates that the final preferred solution is closer to the ideal target class.</p>
+<p>The corresponding dictionary key is <code>Average_Deviation</code>.</p>
+<h2 id="solution-evaluations">🔢 <strong>#Solution Evaluations</strong></h2>
+<p>The total number of solution evaluations is estimated as</p>
 <div class="arithmatex">\[
-\Phi_E =
-\frac{1}{E}\sum_{e=1}^{E}\phi_e,
-\qquad \Phi_E\in[0,1].
-\]</div>
-<p>A smaller <span class="arithmatex">\(\Phi_E\)</span> indicates that the final preferred solutions are, on average, closer to the ideal target class.</p>
-<h2 id="number-of-solution-evaluations">🔢 <strong>Number of Solution Evaluations</strong></h2>
-<p>The total number of solution evaluations across <span class="arithmatex">\(E\)</span> experiments is estimated as</p>
-<div class="arithmatex">\[
-N_{\mathrm{evl}}^E
+\boxed{
+N_{\mathrm{eval}}
 =
-Gen\times pop\times(h_E+1),
+Gen\times pop\times(h+1)
+}
 \]</div>
 <p>where:</p>
 <ul>
-<li><span class="arithmatex">\(Gen\)</span> is the number of generations.</li>
-<li><span class="arithmatex">\(pop\)</span> is the population size of the real-coded genetic algorithm (RGA) used to solve the achievement scalarizing function (ASF) problem.</li>
-<li><span class="arithmatex">\(h_E\)</span> is the average number of DM calls.</li>
+<li><span class="arithmatex">\(Gen\)</span> is the number of generations used by the real-coded genetic algorithm (RGA).</li>
+<li><span class="arithmatex">\(pop\)</span> is the population size of the RGA used to solve the achievement scalarizing function (ASF) problem.</li>
+<li><span class="arithmatex">\(h\)</span> is the total number of DM calls.</li>
 </ul>
-<p>An additional RGA run is included to account for the initial feasible starting point. Therefore, the total number of RGA runs is <span class="arithmatex">\(h_E+1\)</span>.</p>
-<h2 id="preference-evaluator-metric">🧠 <strong>Preference Evaluator Metric</strong></h2>
+<p>An additional RGA run is included to account for the initial feasible starting point. Therefore, the total number of RGA runs is <span class="arithmatex">\(h+1\)</span>.</p>
+<p>The corresponding dictionary key is <code>N_eval</code>.</p>
+<p>The default values are <code>ga_gen=200</code> and <code>ga_pop=100</code>, which can be modified when calling the function.</p>
+<h2 id="preference-evaluator">🧠 <strong>Preference Evaluator</strong></h2>
 <p>The Preference Evaluator metric, <span class="arithmatex">\(\mathcal{M}_{PE}\)</span>, measures the deviation of a preferred solution from the target preference specification. It is defined as</p>
 <div class="arithmatex">\[
 \begin{aligned}
@@ -2717,7 +2820,7 @@ Gen\times pop\times(h_E+1),
 <li><span class="arithmatex">\(f_j^{*}\)</span> denotes the ideal objective value used for normalizing the allowable deterioration.</li>
 </ul>
 <p>The first term measures the maximum deviation of the objective classes from the ideal class (Class 3). The second term accounts for the maximum normalized deviation within Classes <span class="arithmatex">\(I^{\leq}\)</span> and <span class="arithmatex">\(I^{\geq}\)</span>.</p>
-<p>A smaller <span class="arithmatex">\(\mathcal{M}_{PE}\)</span> indicates a solution closer to the target preference specification. This metric can therefore be used to rank and compare preferred (PO) solutions.</p>
+<p>A smaller <span class="arithmatex">\(\mathcal{M}_{PE}\)</span> indicates a solution closer to the target preference specification.</p>
 
 
 
@@ -2794,7 +2897,7 @@ Gen\times pop\times(h_E+1),
   
     <div class="md-copyright__highlight">
       Copyright &copy; 2026 Deepanshu Yadav.  All rights reserved. <span style="margin-left: 15px;">
-  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.2-blue.svg" style="vertical-align: middle;" alt="Version"></a>
   <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
 </span>
 

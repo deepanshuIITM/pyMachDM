@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://deepanshuIITM.github.io/pyMachDM/tutorials/live_script/">
       
       
-        <link rel="prev" href="../demo/">
+        <link rel="prev" href="../core_idea/">
       
       
-        <link rel="next" href="../../references/">
+        <link rel="next" href="../demo/">
       
       
         
@@ -2335,34 +2335,6 @@
                 
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../demo/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Demo
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
     
   
   
@@ -2374,6 +2346,24 @@
       
         
       
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Live Script
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -2392,6 +2382,75 @@
 
       </a>
       
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#uploading-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📂 Uploading Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jupyterlite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💻 JupyterLite
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Video Demo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2451,6 +2510,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#uploading-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📂 Uploading Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jupyterlite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💻 JupyterLite
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -2469,7 +2558,34 @@
   
 
 
-<h1 id="live-script"><span style="color: #1e85ca !important;"><strong>Live Script</strong></span></h1>
+<h1 id="live-script">📜 <span style="color: #1e85ca !important;"><strong>Live Script</strong></span></h1>
+<h2 id="uploading-files">📂 <strong>Uploading Files</strong></h2>
+<p>To run the Machine-DM demonstration, upload the following six files to the JupyterLite environment, as illustrated in Fig. 1.</p>
+<ol>
+<li>
+<p><strong><code>live_script.ipynb</code></strong> – Jupyter Notebook for the Machine-DM demonstration.  <a href="../tutorials/live_script.ipynb" download="live_script.ipynb">⬇️ Download</a></p>
+</li>
+<li>
+<p><strong><code>ANN1_weights.h5</code></strong> – Pre-trained weights of the Class Predictor ANN (<span class="arithmatex">\(\mathcal{F}_{CL}\)</span>).  <a href="../tutorials/ANN1_weights.h5" download="ANN1_weights.h5">⬇️ Download</a></p>
+</li>
+<li>
+<p><strong><code>ANN1_structure.json</code></strong> – Network architecture of the pre-trained ANN1.  <a href="../tutorials/ANN1_structure.json" download="ANN1_structure.json">⬇️ Download</a></p>
+</li>
+<li>
+<p><strong><code>ANN2_weights.h5</code></strong> – Pre-trained weights of the Parameter Predictor ANN (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>).  <a href="../tutorials/ANN2_weights.h5" download="ANN2_weights.h5">⬇️ Download</a></p>
+</li>
+<li>
+<p><strong><code>ANN2_structure.json</code></strong> – Network architecture of the pre-trained ANN2.  <a href="../tutorials/ANN2_structure.json" download="ANN2_structure.json">⬇️ Download</a></p>
+</li>
+<li>
+<p><strong><code>scalers.json</code></strong> – Scaling parameters used for data normalization in ANN2.  <a href="../tutorials/scalers.json" download="scalers.json">⬇️ Download</a></p>
+</li>
+</ol>
+<p><img alt="Machine-DM Files" src="../../assets/images/Demo_files.png" width="800" /></p>
+<p><strong>Fig. 1.</strong> Files required for the Machine-DM live script.</p>
+<p><strong>Note:</strong> Upload all six files to the JupyterLite environment before executing the notebook. </p>
+<hr />
+<h2 id="jupyterlite">💻 <strong>JupyterLite</strong></h2>
 <p><iframe
   src='https://jupyterlite.github.io/demo/lab/index.html?fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/live_script.ipynb&fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/ANN1_structure.json&fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/ANN1_weights.h5&fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/ANN2_structure.json&fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/ANN2_weights.h5&fromURL=https://raw.githubusercontent.com/deepanshuIITM/pyMachDM/main/docs/tutorials/scalers.json'
   width="120%"
@@ -2516,7 +2632,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../demo/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Demo">
+          <a href="../core_idea/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Core Idea">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2526,20 +2642,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Demo
+                Core Idea
               </div>
             </div>
           </a>
         
         
           
-          <a href="../../references/" class="md-footer__link md-footer__link--next" aria-label="Next: References">
+          <a href="../demo/" class="md-footer__link md-footer__link--next" aria-label="Next: Video Demo">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                References
+                Video Demo
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -2557,7 +2673,7 @@
   
     <div class="md-copyright__highlight">
       Copyright &copy; 2026 Deepanshu Yadav.  All rights reserved. <span style="margin-left: 15px;">
-  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.2-blue.svg" style="vertical-align: middle;" alt="Version"></a>
   <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
 </span>
 

@@ -82,7 +82,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#defining-bounding-parameters" class="md-skip">
+        <a href="#training-ann2" class="md-skip">
           Skip to content
         </a>
       
@@ -1516,6 +1516,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1558,6 +1560,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1566,32 +1570,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#defining-bounding-parameters" class="md-nav__link">
+  <a href="#ann2-as-surrogate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Defining Bounding Parameters
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-preperation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Data Preperation
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#training-ann2-mathcalf_pp" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Training ANN2: \(\mathcal{F}_{PP}\)
+        🔍 ANN2 as Surrogate
       
     </span>
   </a>
@@ -1602,7 +1584,18 @@
   <a href="#ann2-architecture" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ANN2 Architecture
+        🏗️ ANN2 Architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trainable-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧮 Trainable Parameters
       
     </span>
   </a>
@@ -2425,14 +2418,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tutorials/demo/" class="md-nav__link">
+      <a href="../../tutorials/live_script/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Demo
+    Live Script
   
 
     
@@ -2453,14 +2446,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../tutorials/live_script/" class="md-nav__link">
+      <a href="../../tutorials/demo/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Live Script
+    Video Demo
   
 
     
@@ -2525,6 +2518,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -2533,32 +2528,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#defining-bounding-parameters" class="md-nav__link">
+  <a href="#ann2-as-surrogate" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Defining Bounding Parameters
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-preperation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Data Preperation
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#training-ann2-mathcalf_pp" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Training ANN2: \(\mathcal{F}_{PP}\)
+        🔍 ANN2 as Surrogate
       
     </span>
   </a>
@@ -2569,7 +2542,18 @@
   <a href="#ann2-architecture" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ANN2 Architecture
+        🏗️ ANN2 Architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trainable-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧮 Trainable Parameters
       
     </span>
   </a>
@@ -2596,28 +2580,115 @@
   
 
 
-  <h1>Parameter Predictor ANN</h1>
-
-<h3 id="defining-bounding-parameters">Defining Bounding Parameters</h3>
-<h3 id="data-preperation">Data Preperation</h3>
-<h3 id="training-ann2-mathcalf_pp"><strong>Training ANN2: <span class="arithmatex">\(\mathcal{F}_{PP}\)</span></strong></h3>
-<p>Parameter Predictor ML (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>) takes Pareto-optimal solution <span class="arithmatex">\((\mathbf{x}^*)\)</span> as input and predicts the bounding parameters <span class="arithmatex">\((\bar{z}, \varepsilon)\)</span>.</p>
-<hr />
+<h1 id="training-ann2">🧠 <strong>Training ANN2</strong></h1>
+<p>The <strong>Parameter Predictor ANN (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>)</strong> takes a Pareto-optimal solution <span class="arithmatex">\((\mathbf{x}^*)\)</span> as input and predicts the corresponding bounding parameters <span class="arithmatex">\((\bar{z},\varepsilon)\)</span> for the objectives. These parameters are used to define the preference-based bounds in the subsequent optimization process.</p>
+<p>The parameter predictor learns the following mapping:</p>
+<div class="arithmatex">\[
+\mathcal{F}_{PP}: {\mathbf{x}^*}^{[1\times n]}
+\overset{\mathcal{F}_{PP}}{\longrightarrow}
+\mathbf{p}^{[1\times M]},
+\]</div>
+<p>where the predicted parameter vector is defined as</p>
+<div class="arithmatex">\[
+p_m =
+\begin{cases}
+\bar{z}_i, &amp; \text{if } I_i=I^{\leq},\\
+\varepsilon_j, &amp; \text{if } I_j=I^{\geq},\\
+0, &amp; \text{if } I_m\in\{I^{&lt;},I^{=}\}.
+\end{cases}
+\]</div>
 <p><img alt="Neural Network Structure" src="../../assets/images/ANN2_new.png" width="450" /></p>
-<p><strong>Fig. Training Parameter Predictor ML (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>)</strong></p>
+<p><strong>Fig. 1.</strong> Architecture of the Parameter Predictor ANN (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>).</p>
+<p>Here, <span class="arithmatex">\(i\)</span> and <span class="arithmatex">\(j\)</span> denote the objective indices belonging to the corresponding preference classes. Thus, the network predicts <span class="arithmatex">\(\bar{z}_i\)</span> for objectives classified as <span class="arithmatex">\(I^{\leq}\)</span>, <span class="arithmatex">\(\varepsilon_j\)</span> for objectives classified as <span class="arithmatex">\(I^{\geq}\)</span>, and zero for objectives classified as <span class="arithmatex">\(I^{&lt;}\)</span> or <span class="arithmatex">\(I^{=}\)</span>.</p>
 <hr />
-<ul>
-<li>
-<p><span class="arithmatex">\(\mathcal{F}_{PL}: {\mathbf{x}^*}^{[1 \times n]} \overset{\mathcal{F}_{CL}}{\longrightarrow} (\bar{z}_i, \varepsilon_j, 0)^{[1 \times M]}\)</span></p>
-</li>
-<li>
-<p><span class="arithmatex">\(\quad i \in I^{\leq}, j \in I^{\geq}, ~\text{and}~ 0 \in \{I^&lt;, I^{=}\}\)</span></p>
-</li>
-</ul>
+<h2 id="ann2-as-surrogate">🔍 <strong>ANN2 as Surrogate</strong></h2>
+<p>ANN2 acts as a surrogate model for predicting the preference-related bounding parameters. Once trained, it estimates these parameters directly from a Pareto-optimal solution, avoiding the need to execute the original parameter-generation procedure for every new input.</p>
+<p><img alt="Surrogate Classifier" src="../../assets/images/Surr_Class2.png" width="400" /></p>
+<p><strong>Fig. 2.</strong> Parameter Predictor ANN (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>) as a surrogate model.</p>
 <hr />
-<p><img alt="Suurogate Classifier" src="../../assets/images/Surr_Class2.png" width="400" /></p>
-<p><strong>Fig. Parameter Predictor ML (<span class="arithmatex">\(\mathcal{F}_{PP}\)</span>) as surrogate model and classifier</strong></p>
-<h3 id="ann2-architecture">ANN2 Architecture</h3>
+<h2 id="ann2-architecture">🏗️ <strong>ANN2 Architecture</strong></h2>
+<p>ANN2 consists of four hidden fully connected (dense) layers with a fixed architecture of <strong>[128, 64, 32, 16]</strong>, followed by <span class="arithmatex">\(M\)</span> individual output neurons, one for each objective.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Layer Type</th>
+<th style="text-align: center;">Output Shape</th>
+<th style="text-align: right;">Number of Parameters</th>
+<th style="text-align: left;">Connected To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Input Layer</td>
+<td style="text-align: center;"><span class="arithmatex">\(n\)</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: left;">---</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dense Layer 1</td>
+<td style="text-align: center;">128</td>
+<td style="text-align: right;"><span class="arithmatex">\(128(n+1)\)</span></td>
+<td style="text-align: left;">Input Layer</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dense Layer 2</td>
+<td style="text-align: center;">64</td>
+<td style="text-align: right;">8,256</td>
+<td style="text-align: left;">Dense Layer 1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dense Layer 3</td>
+<td style="text-align: center;">32</td>
+<td style="text-align: right;">2,080</td>
+<td style="text-align: left;">Dense Layer 2</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dense Layer 4</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: right;">528</td>
+<td style="text-align: left;">Dense Layer 3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output Layer 1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">Dense Layer 4</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(\vdots\)</span></td>
+<td style="text-align: left;"><span class="arithmatex">\(\vdots\)</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Output Layer <span class="arithmatex">\(M\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">Dense Layer 4</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Total Trainable Parameters</strong></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"><strong><span class="arithmatex">\(128n+10,992+17M\)</span></strong></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trainable-parameters">🧮 <strong>Trainable Parameters</strong></h2>
+<p>For a fully connected dense layer, the number of trainable parameters is</p>
+<div class="arithmatex">\[
+P=(N_{\mathrm{in}}+1)N_{\mathrm{out}},
+\]</div>
+<p>where <span class="arithmatex">\(N_{\mathrm{in}}\)</span> and <span class="arithmatex">\(N_{\mathrm{out}}\)</span> denote the numbers of input and output neurons, respectively. The additional parameter accounts for the bias associated with each output neuron.</p>
+<p>Accordingly, the total number of trainable parameters in ANN2 is</p>
+<div class="arithmatex">\[
+\begin{aligned}
+P_{\mathrm{total}}
+&amp;=128(n+1)+8,256+2,080+528+17M\\
+&amp;=\boxed{128n+10,992+17M}.
+\end{aligned}
+\]</div>
+<p>💡 <strong>Key point:</strong> ANN2 has <span class="arithmatex">\(M\)</span> output neurons, with each neuron predicting one scalar parameter for its corresponding objective. Depending on the objective's preference classification, the predicted value represents either <span class="arithmatex">\(\bar{z}_i\)</span>, <span class="arithmatex">\(\varepsilon_j\)</span>, or zero.</p>
 
 
 
@@ -2694,7 +2765,7 @@
   
     <div class="md-copyright__highlight">
       Copyright &copy; 2026 Deepanshu Yadav.  All rights reserved. <span style="margin-left: 15px;">
-  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+  <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.2-blue.svg" style="vertical-align: middle;" alt="Version"></a>
   <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
 </span>
 
