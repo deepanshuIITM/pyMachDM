@@ -4,17 +4,17 @@
 
 To run the Machine-DM demonstration, upload the following six files to the JupyterLite environment, as illustrated in Fig. 1.
 
-1. **`live_script.ipynb`** – Jupyter Notebook for the Machine-DM demonstration.  <a href="../tutorials/live_script.ipynb" download="live_script.ipynb">⬇️ Download</a>
+1. **`live_script.ipynb`** – Jupyter Notebook for the Machine-DM demonstration. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/live_script.ipynb?download=1)
 
-2. **`ANN1_weights.h5`** – Pre-trained weights of the Class Predictor ANN (\(\mathcal{F}_{CL}\)).  <a href="../tutorials/ANN1_weights.h5" download="ANN1_weights.h5">⬇️ Download</a>
+2. **`ANN1_weights.h5`** – Pre-trained weights of the Class Predictor ANN (\(\mathcal{F}_{CL}\)). [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN1_weights.h5?download=1)
 
-3. **`ANN1_structure.json`** – Network architecture of the pre-trained ANN1.  <a href="../tutorials/ANN1_structure.json" download="ANN1_structure.json">⬇️ Download</a>
+3. **`ANN1_structure.json`** – Network architecture of the pre-trained ANN1. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN1_structure.json?download=1)
 
-4. **`ANN2_weights.h5`** – Pre-trained weights of the Parameter Predictor ANN (\(\mathcal{F}_{PP}\)).  <a href="../tutorials/ANN2_weights.h5" download="ANN2_weights.h5">⬇️ Download</a>
+4. **`ANN2_weights.h5`** – Pre-trained weights of the Parameter Predictor ANN (\(\mathcal{F}_{PP}\)). [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN2_weights.h5?download=1)
 
-5. **`ANN2_structure.json`** – Network architecture of the pre-trained ANN2.  <a href="../tutorials/ANN2_structure.json" download="ANN2_structure.json">⬇️ Download</a>
+5. **`ANN2_structure.json`** – Network architecture of the pre-trained ANN2. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/ANN2_structure.json?download=1)
 
-6. **`scalers.json`** – Scaling parameters used for data normalization in ANN2.  <a href="../tutorials/scalers.json" download="scalers.json">⬇️ Download</a>
+6. **`scalers.json`** – Scaling parameters used for data normalization in ANN2. [⬇️ Download](https://github.com/DeepanshuIITM/pyMachDM/raw/refs/heads/main/docs/tutorials/scalers.json?download=1)
 
 ![Machine-DM Files](../assets/images/Demo_files.png){ width="800" }
 
