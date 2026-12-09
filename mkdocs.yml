@@ -70,7 +70,7 @@ markdown_extensions:
 copyright: >
   Copyright &copy; 2026 Deepanshu Yadav.  All rights reserved.
   <span style="margin-left: 15px;">
-    <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.1-blue.svg" style="vertical-align: middle;" alt="Version"></a>
+    <a href="https://github.com/deepanshuIITM/pyMachDM" target="_blank"><img src="https://img.shields.io/badge/version-0.1.2-blue.svg" style="vertical-align: middle;" alt="Version"></a>
     <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" style="vertical-align: middle; margin-left: 5px;" alt="License"></a>
   </span>
 
@@ -144,6 +144,6 @@ nav:
   - Tutorials: 
       - Overview: tutorials/tutorials.md
       - Core Idea: tutorials/core_idea.md
-      - Demo: tutorials/demo.md
       - Live Script: tutorials/live_script.md
+      - Video Demo: tutorials/demo.md
   - References: references.md

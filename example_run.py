@@ -2,6 +2,9 @@
 
 import numpy as np
 from pymachdm import run_machdm
+from pymachdm.ann.multioutput_class import MultiOutputANN
+from pymachdm.ann.multioutput_reg import MultiOutputANNRegressor, R2_Score
+from pymachdm.machdm_imcdm.perform_metrics import Perform_Metric
 from pymachdm.problems.problem_factory import (WATER, WAVY_2Obj, Welded_Beam, OSY_2Obj, FLOWER_3Obj, MW8_Problem, Car_Side, C2DTLZ2_5Obj, Clutch_Brake,
                                                DTLZ7, FLOW_3Obj, C2DTLZ2_5Obj, River, DPF4_Example, Clutch_Brake)
 from pymachdm.plots import plot_scatter_3D
@@ -13,7 +16,7 @@ from pymachdm.plots.plot_tsne import plot_tsne_highD
 ## Running Machine-DM
 
 # Start Point
-Start_X = np.array([0.35,0.35])
+Start_X = np.array([0.010, 0.51, 0.51, 0.51, 0.51])
 
 # Select interactive MCDM method
 # methods = ["guess", "stom", "stem", "nimbus", "mod_guess"]
@@ -34,7 +37,7 @@ for method in methods:
     print(f"{'='*55}")
 
     results = run_machdm(
-        problem_name="river_ex2",
+        problem_name="wavy_2obj_2",
         method=method,
         x_start=Start_X,
         n_iter=15,
@@ -81,4 +84,13 @@ for method in methods:
             plot_radviz_highD(MachDM, results["F0"], results["SubF"], [], figsize=(4, 4))
 
 print("\nAll Machine-DM methods completed.")
+
+metric = Perform_Metric(results, ga_gen=200, ga_pop=100)
+
+print("\nPerformance Metrics:", metric)
+
+
+# print("ANN1 Predict:", MultiOutputANN.predict_with_prob(MachDM.ANN_1, results["X0"]))
+# print("ANN2 Predict:", MultiOutputANNRegressor.predict(MachDM.ANN_2, results["X0"]))
+
 

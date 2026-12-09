@@ -5,7 +5,7 @@ from .problems import problem_factory, symbolic_problem_factory
 from .run_machdm import run_machdm
 from .pareto import pareto_analyser
 from .ann import multioutput_class, multioutput_reg
-from .machdm_imcdm import machdm_all, machine_dm
+from .machdm_imcdm import machdm_all, machine_dm, perform_metrics
 from .imcdm_methods import( 
     guess_start, guess_sub, 
     stom_start, stom_sub, 
@@ -37,6 +37,7 @@ __all__ = [
     "multioutput_reg",
     "machdm_all",
     "machine_dm",
+    "Perform_Metric",
     "guess_start",
     "guess_sub",    
     "stom_start",

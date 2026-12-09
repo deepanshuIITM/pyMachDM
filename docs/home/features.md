@@ -1,6 +1,13 @@
 # <span style="color: #1e85ca !important;">**Key Features**</span>
 
+The `pyMachDM` package provides an integrated environment for interactive multi-criteria decision-making, machine-based decision support, and systematic benchmarking. Its key features are organized into three main categories: **Problems & Methods**, **Frameworks**, and **Assistance**.
+
 ## 🧩 **Problems & Methods**
+
+Explore a collection of benchmark optimization problems and interactive MCDM methods supported by `pyMachDM`.
+
+- Access benchmark problems with different numbers of objectives and varying problem characteristics.
+- Apply established interactive MCDM methods to incorporate decision-maker preferences into the optimization process.
 
 <div class="grid card" markdown>
 
@@ -34,6 +41,12 @@
 </div>
 
 ## 🏗️ **Frameworks**
+
+Discover the core frameworks that enable machine-based decision-making and systematic evaluation of interactive MCDM methods.
+
+- **Machine-DM:** Uses trained machine-learning models to emulate decision-maker preferences and support interactive optimization.
+- **Bench-iMCDM:** Provides a benchmarking environment to evaluate and compare the performance of interactive MCDM methods.
+
 <div class="grid card" markdown>
 <div class="grid cards" markdown>
 -   [:robot: <span style="color: inherit !important;"> **Machine-DM**</span>](../mach-dm/machdm.md)
@@ -61,9 +74,14 @@
 
 ## 🤝 **Assistance**
 
+Access supporting resources to visualize optimization results and learn how to use the package through tutorials and practical demonstrations.
+
+- **Visualization:** Explore solutions and understand objective-space relationships using different visualization techniques.
+- **Tutorials:** Learn the fundamental concepts and practical implementation of `pyMachDM` through guided examples and scripts.
+
 <div class="grid card" markdown>
 <div class="grid cards" markdown>
--   [📊 <span style="color: inherit !important;">  **Visualization**</span>](../visualization/overview.md.md)
+-   [📊 <span style="color: inherit !important;"> **Visualization**</span>](../visualization/overview.md)
 
     ---
 
@@ -85,3 +103,7 @@
     * [Live Script](../tutorials/live_script.md)
 </div>
 </div>
+
+## ⚠️ **Disclaimer**
+
+Machine-DM is not intended to fully replicate human decision-making; rather, it provides a digital platform for the systematic benchmarking of interactive MCDM methods and aims to facilitate the development of more effective iMCDM approaches for real-world applications.
