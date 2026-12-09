@@ -99,8 +99,8 @@ Access supporting resources to visualize optimization results and learn how to u
     Tutorial on Basics:
 
     * [Core Idea](../tutorials/core_idea.md)
-    * [Demo](../tutorials/demo.md)
     * [Live Script](../tutorials/live_script.md)
+    * [Video Demo](../tutorials/demo.md)
 </div>
 </div>
 
