@@ -155,6 +155,7 @@ pyMachDM/
 Detailed documentation, examples, and usage instructions are available at:
 
 Will be provided after acceptance of the paper.
+
 <!-- [**pyMachDM Documentation**](https://deepanshuiitm.github.io/pyMachDM/) -->
 
 ## 🔧 Dependencies
