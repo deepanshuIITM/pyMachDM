@@ -130,13 +130,17 @@ results = run_machdm(
 pyMachDM/
 │
 ├── pymachdm/
+│   ├── ANN_weights/
 │   ├── ann/
-│   ├── machdm_imcdm/
 │   ├── imcdm_methods/
-│   ├── problems/
+│   ├── machdm_imcdm/
 │   ├── pareto/
+│   ├── plots/
+│   ├── problems/
+│   ├── soo_aasf/
 │   ├── utils/
-│   └── ANN_weights/
+│   ├── __init__.py
+│   └── run_machdm.py
 │
 ├── docs/
 ├── mkdocs.yml
