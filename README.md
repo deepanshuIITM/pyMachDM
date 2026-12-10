@@ -152,9 +152,7 @@ pyMachDM/
 
 ## 📚 Documentation
 
-Detailed documentation, examples, and usage instructions are available at:
-
-[**pyMachDM Documentation**](https://deepanshuiitm.github.io/pyMachDM/)
+Detailed documentation, examples, and usage instructions will be provided after acceptance of the paper.
 
 ## 🔧 Dependencies
 
@@ -178,12 +176,12 @@ If you use `pyMachDM` in your research, please cite the associated research publ
 
 ## 👨‍💻 Author
 
-**Deepanshu Yadav and Kalyanmoy Deb**
+**Anonymous Authors**
 
 For further information, collaborations, or queries, please visit:
 
-- [Personal Website](https://deepanshuiitm.github.io/webpage/)
-- [GitHub Repository](https://github.com/DeepanshuIITM/pyMachDM)
+- [Personal Website]
+- [GitHub Repository]
 
 ## 📄 License
 
